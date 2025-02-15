@@ -273,6 +273,27 @@
         "time_elapsed": 5.456871747970581
     },
     {
+        "idx": "5a7b1be30077d79ac22fc43507fa8404e4d4461f3bf410c0134153b3481fd113",
+        "realidx": "5a7b1be30077d79ac22fc43507fa8404e4d4461f3bf410c0134153b3481fd113",
+        "question": "The immune system has a protective effect against NEC, but in the presence of an immature intestinal tract, an initial insult can trigger an exaggerated immune response which can be harmful.\r\n\r\nWhich of the following statements is true with regards to adaptive immunity in premature neonates?\r\n",
+        "answer_idx": "C",
+        "answer": "T-cells promote intestinal cell regeneration",
+        "options": {
+            "A": "The transfer of IgG across the placenta occurs during the last 4 weeks of gestation",
+            "B": "Breast milk contains protective factors such as lactoferrin and lysosyme",
+            "C": "T-cells promote intestinal cell regeneration",
+            "D": "Breast milk contains the IgA",
+            "E": "n/a"
+        },
+        "predicted_answer": "A",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 19545,
+            "completion_tokens": 1257
+        },
+        "time_elapsed": 56.174787521362305
+    },
+    {
         "idx": "5c7342ed7ac9e776be459c4d4e047dcc6c5fd871bead366fae2fea647eac6021",
         "realidx": "5c7342ed7ac9e776be459c4d4e047dcc6c5fd871bead366fae2fea647eac6021",
         "question": "Which of the following fracture does not usually need open\r\nreduction and internal fixation:\r\n\r\n\r\n\r\n\r\n",
@@ -441,6 +462,27 @@
         "time_elapsed": 209.33907413482666
     },
     {
+        "idx": "7482c32ae9a860247b3449a230e5eee576e5284cd9a57f8708e22216868cbdd4",
+        "realidx": "7482c32ae9a860247b3449a230e5eee576e5284cd9a57f8708e22216868cbdd4",
+        "question": "A 1-week old term baby presents with clear fluid draining from t the umbilicus. At exploration, you confirm a patent urachus\r\n\r\nWhat is the most correct description of the operation required for this anomaly?",
+        "answer_idx": "D",
+        "answer": "Excision of the patent urachus, with wedge resection at dome of bladder and formal bladder repair",
+        "options": {
+            "A": "Suture ligate the patent urachus at the umbilicus",
+            "B": "Ligate and divide the patent urachus at the dome of the bladder",
+            "C": "Resect the entire patent urachus and ligate and divide at the dome of the bladder",
+            "D": "Excision of the patent urachus, with wedge resection at dome of bladder and formal bladder repair",
+            "E": "n/a"
+        },
+        "predicted_answer": "I'm sorry, it seems like the prompts are not fully clear. Could you please provide the multiple-choice options for me to decide between A, B, C, D, or E?",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 17717,
+            "completion_tokens": 928
+        },
+        "time_elapsed": 46.127140522003174
+    },
+    {
         "idx": "7eac144e248dbe6975d8549abb22673d800b0477df9a5162cc73d4b9129cd525",
         "realidx": "7eac144e248dbe6975d8549abb22673d800b0477df9a5162cc73d4b9129cd525",
         "question": "Diseases that have a carrier include",
@@ -607,5 +649,26 @@
             "completion_tokens": 357
         },
         "time_elapsed": 6.005545377731323
+    },
+    {
+        "idx": "ef73b23ad24c5483df6724ecff6904dc382126ed6689b952c03f74458e96009e",
+        "realidx": "ef73b23ad24c5483df6724ecff6904dc382126ed6689b952c03f74458e96009e",
+        "question": "In a counselling session with the parents of a child born with oesophageal atresia, they ask you how this congenital anomaly occurs. \r\n \r\nWhich of the following is the most recent theory explaining the normal embryological development of the oesophagus and trachea?\r\n\r\n\r\n",
+        "answer_idx": "D",
+        "answer": "Splitting and extension model",
+        "options": {
+            "A": "Watershed model",
+            "B": "Septation model",
+            "C": "Outgrowth model",
+            "D": "Splitting and extension model",
+            "E": "n/a"
+        },
+        "predicted_answer": "B",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 825,
+            "completion_tokens": 366
+        },
+        "time_elapsed": 6.85867166519165
     }
 ]
