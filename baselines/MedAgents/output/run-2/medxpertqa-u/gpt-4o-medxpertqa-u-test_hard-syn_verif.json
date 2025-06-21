@@ -2136,6 +2136,30 @@
         "time_elapsed": 47.57135629653931
     },
     {
+        "id": 89,
+        "realidx": 89,
+        "question": "What is the most commonly reported concern by patients under the care of an orthopedic surgeon?\nAnswer Choices: (A) Lack of attention to patient concerns during consultations (B) Long waits for patient visits (C) Refusal to refill narcotic prescriptions (D) Delays in scheduling surgeries (E) Lack of empathy by provider (F) Poor communication regarding treatment options (G) Overemphasis on surgery as the only treatment option (H) Insufficient explanation of surgical risks (I) Limited availability of follow-up appointments (J) Failure to address non-surgical management options?",
+        "options": {
+            "A": "Lack of attention to patient concerns during consultations",
+            "B": "Long waits for patient visits",
+            "C": "Refusal to refill narcotic prescriptions",
+            "D": "Delays in scheduling surgeries",
+            "E": "Lack of empathy by provider",
+            "F": "Poor communication regarding treatment options",
+            "G": "Overemphasis on surgery as the only treatment option",
+            "H": "Insufficient explanation of surgical risks",
+            "I": "Limited availability of follow-up appointments",
+            "J": "Failure to address non-surgical management options"
+        },
+        "predicted_answer": "F",
+        "answer_idx": "E",
+        "token_usage": {
+            "prompt_tokens": 16376,
+            "completion_tokens": 3484
+        },
+        "time_elapsed": 36.07021713256836
+    },
+    {
         "id": 90,
         "realidx": 90,
         "question": "On average, where does the radial nerve transition from the posterior compartment of the arm to the anterior compartment?\nAnswer Choices: (A) 10 cm proximal to radiocapitellar joint (B) Through the triangular interval (C) 8 cm proximal to the lateral epicondyle (D) Through the supinator canal (E) Spiral groove of the humerus (F) At the lateral intermuscular septum (G) At the arcuate ligament of Osborne (H) 5 cm distal to the lateral epicondyle (I) Between brachialis and brachioradialis (J) At the cubital fossa?",

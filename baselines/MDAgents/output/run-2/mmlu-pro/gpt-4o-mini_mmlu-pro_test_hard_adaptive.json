@@ -382,6 +382,32 @@
         "time_elapsed": 11.378491401672363
     },
     {
+        "idx": 6052,
+        "realidx": 6052,
+        "question": "Which of the following statements about protein structure is correct?\n Options: (H) All proteins have the same primary structure (C) All proteins have the same secondary structure (I) Cross-links formed by oxidation of -SH groups of cysteine to form disulphide bridges render the amino acid unavailable to digestion. (D) The arrangement of amino acids in a protein is its secondary structure (G) Cross-links between the &epsiv;-amino group of lysine and the carboxyl group of glutamate render the amino acid(s) unavailable for digestion. (B) Cross-links between the &epsiv;-amino group of lysine and the carboxyl group of aspartate render the amino acid(s) unavailable for digestion. (A) Cross-links formed by reduction of -SH groups of cysteine to form disulphide bridges render the amino acid unavailable to digestion. (E) The sequence of amino acids in a protein is its quaternary structure (J) The sequence of amino acids in a protein is its tertiary structure (F) All proteins have the same tertiary structure",
+        "answer_idx": "G",
+        "answer": "Cross-links between the &epsiv;-amino group of lysine and the carboxyl group of glutamate render the amino acid(s) unavailable for digestion.",
+        "options": {
+            "A": "Cross-links formed by reduction of -SH groups of cysteine to form disulphide bridges render the amino acid unavailable to digestion.",
+            "B": "Cross-links between the &epsiv;-amino group of lysine and the carboxyl group of aspartate render the amino acid(s) unavailable for digestion.",
+            "C": "All proteins have the same secondary structure",
+            "D": "The arrangement of amino acids in a protein is its secondary structure",
+            "E": "The sequence of amino acids in a protein is its quaternary structure",
+            "F": "All proteins have the same tertiary structure",
+            "G": "Cross-links between the &epsiv;-amino group of lysine and the carboxyl group of glutamate render the amino acid(s) unavailable for digestion.",
+            "H": "All proteins have the same primary structure",
+            "I": "Cross-links formed by oxidation of -SH groups of cysteine to form disulphide bridges render the amino acid unavailable to digestion.",
+            "J": "The sequence of amino acids in a protein is its tertiary structure"
+        },
+        "predicted_answer": "I",
+        "difficulty": "advanced",
+        "token_usage": {
+            "prompt_tokens": 17263,
+            "completion_tokens": 2675
+        },
+        "time_elapsed": 144.36805701255798
+    },
+    {
         "idx": 6054,
         "realidx": 6054,
         "question": "Which of the following is not a reason for increased risk of vitamin or mineral deficiencies among older people in high income countries?\n Options: (B) High nutrient requirements for tissue turnover (C) Increased intrinsic factor in the stomach (F) Decreased nutrient requirements due to aging (E) Decreased intrinsic factor in the stomach (G) Decreased mobility and little time spend outdoors in the sunshine (D) Low income so decreased ability to purchase nutrient-rich foods (A) Regular physical activity and outdoor exposure (H) Increased absorption of vitamins and minerals due to medication",
@@ -429,6 +455,58 @@
         "time_elapsed": 9.907723665237427
     },
     {
+        "idx": 6059,
+        "realidx": 6059,
+        "question": "Water transport can occur from the lumen of the intestine to the blood stream, or from the blood stream to the intestinal lumen. Which single statement about this phenomenon, below, is actually correct?\n Options: (J) Water movement in the small intestine is always lesser than dietary intake of water (E) Water is mostly absorbed by movement between the cells lining the gut (enterocytes) via tight junctions (G) Water transport from the intestine to the blood stream does not occur during digestion (F) Water transport from the blood stream to the intestinal lumen only occurs during digestion (H) A \"flip-flop\" mechanism efficiently transports water directly across the enterocyte membrane (C) Water flows out of the gut from the mucosa, during digestion of starch and protein, in order to increase luminal osmolality (I) Water is mostly absorbed by the cells lining the gut (enterocytes) via osmosis (B) Water flows into the gut from the mucosa, during digestion of starch and protein, in order to reduce luminal osmolality (D) Water is primarily transported by movement within the cells lining the gut (enterocytes) (A) Dietary intake of water is always greater than water movement in the small intestine",
+        "answer_idx": "B",
+        "answer": "Water flows into the gut from the mucosa, during digestion of starch and protein, in order to reduce luminal osmolality",
+        "options": {
+            "A": "Dietary intake of water is always greater than water movement in the small intestine",
+            "B": "Water flows into the gut from the mucosa, during digestion of starch and protein, in order to reduce luminal osmolality",
+            "C": "Water flows out of the gut from the mucosa, during digestion of starch and protein, in order to increase luminal osmolality",
+            "D": "Water is primarily transported by movement within the cells lining the gut (enterocytes)",
+            "E": "Water is mostly absorbed by movement between the cells lining the gut (enterocytes) via tight junctions",
+            "F": "Water transport from the blood stream to the intestinal lumen only occurs during digestion",
+            "G": "Water transport from the intestine to the blood stream does not occur during digestion",
+            "H": "A \"flip-flop\" mechanism efficiently transports water directly across the enterocyte membrane",
+            "I": "Water is mostly absorbed by the cells lining the gut (enterocytes) via osmosis",
+            "J": "Water movement in the small intestine is always lesser than dietary intake of water"
+        },
+        "predicted_answer": "I",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 54451,
+            "completion_tokens": 2167
+        },
+        "time_elapsed": 65.6959547996521
+    },
+    {
+        "idx": 6061,
+        "realidx": 6061,
+        "question": "Which of these factors increases the risk for lung cancer?\n Options: (B) High fiber diet (A) Saturated fat (E) Lack of physical activity (D) Alcohol (F) Low protein intake (G) Vitamin D deficiency (C) Eating citrus fruits (I) High dose \u00df-carotene supplements (H) Obesity (J) Drinking green tea",
+        "answer_idx": "I",
+        "answer": "High dose \u00df-carotene supplements",
+        "options": {
+            "A": "Saturated fat",
+            "B": "High fiber diet",
+            "C": "Eating citrus fruits",
+            "D": "Alcohol",
+            "E": "Lack of physical activity",
+            "F": "Low protein intake",
+            "G": "Vitamin D deficiency",
+            "H": "Obesity",
+            "I": "High dose \u00df-carotene supplements",
+            "J": "Drinking green tea"
+        },
+        "predicted_answer": "I",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 383737,
+            "completion_tokens": 8705
+        },
+        "time_elapsed": 157.9495415687561
+    },
+    {
         "idx": 6062,
         "realidx": 6062,
         "question": "Which of these factors increases the risk for lung cancer?\n Options: (B) High fiber diet (A) Saturated fat (F) Low protein intake (I) High dose \u00df-carotene supplements (D) Alcohol (C) Eating citrus fruits (J) Drinking green tea (G) Vitamin D deficiency (H) Obesity (E) Lack of physical activity",
@@ -453,6 +531,31 @@
             "completion_tokens": 1716
         },
         "time_elapsed": 43.64624333381653
+    },
+    {
+        "idx": 6064,
+        "realidx": 6064,
+        "question": "Which diseases are not less frequent among vegetarians?\n Options: (H) Obesity (C) Kidney stones (E) Respiratory diseases (G) Ischaemic heart disease (F) Stroke (I) Diverticular disease (A) Colorectal cancer (B) Hypertension (D) Diabetes",
+        "answer_idx": "E",
+        "answer": "Respiratory diseases",
+        "options": {
+            "A": "Colorectal cancer",
+            "B": "Hypertension",
+            "C": "Kidney stones",
+            "D": "Diabetes",
+            "E": "Respiratory diseases",
+            "F": "Stroke",
+            "G": "Ischaemic heart disease",
+            "H": "Obesity",
+            "I": "Diverticular disease"
+        },
+        "predicted_answer": "C",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 324963,
+            "completion_tokens": 7752
+        },
+        "time_elapsed": 479.2884020805359
     },
     {
         "idx": 6067,
@@ -625,6 +728,32 @@
         "time_elapsed": 13.482048511505127
     },
     {
+        "idx": 6087,
+        "realidx": 6087,
+        "question": "Which of these features suggest that a pulsation in the neck is arterial? Options: (J) Pressure in the mid-section reduces the impulse (E) The pulsation is felt on both sides of the neck (H) A waggling earlobe (F) Pulsation increases with physical activity (I) Pressure in the root of the neck reduces the impulse (B) Pulsation can be visually seen through the skin (A) Positive for hepatojugular reflux (C) The pulsation is erratic and inconsistent (G) No variation with breathing (D) No variation with posture",
+        "answer_idx": "D",
+        "answer": "No variation with posture",
+        "options": {
+            "A": "Positive for hepatojugular reflux",
+            "B": "Pulsation can be visually seen through the skin",
+            "C": "The pulsation is erratic and inconsistent",
+            "D": "No variation with posture",
+            "E": "The pulsation is felt on both sides of the neck",
+            "F": "Pulsation increases with physical activity",
+            "G": "No variation with breathing",
+            "H": "A waggling earlobe",
+            "I": "Pressure in the root of the neck reduces the impulse",
+            "J": "Pressure in the mid-section reduces the impulse"
+        },
+        "predicted_answer": "F",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 56899,
+            "completion_tokens": 2421
+        },
+        "time_elapsed": 70.59740924835205
+    },
+    {
         "idx": 6092,
         "realidx": 6092,
         "question": "With respect to job training, younger workers Options: (E) Always learn faster than older workers (I) Perform better on the job than trained older workers (G) Receive more opportunities than older workers (C) Are less open to feedback than older workers (A) Have less experience and therefore need more training (F) Always perform worse on the job than trained older workers (H) Are not interested in job training (B) Do not benefit from training as much as older workers do (J) Prefer online training over traditional classroom learning (D) Prefer to have classes by themselves",
@@ -649,6 +778,32 @@
             "completion_tokens": 6007
         },
         "time_elapsed": 147.1342122554779
+    },
+    {
+        "idx": 6093,
+        "realidx": 6093,
+        "question": "Older adults are most likely to be involved in a traffic accident when they are Options: (B) Driving during peak traffic hours (D) On a highway (G) A passenger in a younger person's car (C) In a parking lot (J) Driving in a new location (E) Driving at night (F) On foot (I) Driving a new vehicle (A) Alone (H) Riding a bicycle",
+        "answer_idx": "F",
+        "answer": "On foot",
+        "options": {
+            "A": "Alone",
+            "B": "Driving during peak traffic hours",
+            "C": "In a parking lot",
+            "D": "On a highway",
+            "E": "Driving at night",
+            "F": "On foot",
+            "G": "A passenger in a younger person's car",
+            "H": "Riding a bicycle",
+            "I": "Driving a new vehicle",
+            "J": "Driving in a new location"
+        },
+        "predicted_answer": "J",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 259276,
+            "completion_tokens": 5401
+        },
+        "time_elapsed": 127.5002703666687
     },
     {
         "idx": 6104,
@@ -701,6 +856,32 @@
             "completion_tokens": 1230
         },
         "time_elapsed": 106.1993145942688
+    },
+    {
+        "idx": 6108,
+        "realidx": 6108,
+        "question": "A 30-year-old woman, gravida 2, para 0, aborta 1, at 28 weeks' gestation comes to the office for a prenatal visit. She has had one previous pregnancy resulting in a spontaneous abortion at 12 weeks' gestation. Today, her vital signs are within normal limits. Physical examination shows a uterus consistent in size with a 28-week gestation. Fetal ultrasonography shows a male fetus with no abnormalities. Her blood group is O, Rh-negative. The father's blood group is B, Rh-positive. The physician recommends administration of Rho Options: (I) Formation of antibodies to RhC (H) Development of anemia (D) Formation of antibodies to RhO (J) Development of natural killer cells (A) Development of polycythemia (F) Development of leukocytosis (G) Formation of antibodies to RhD (B) Formation of antibodies to RhB (E) immune globulin to the patient. This treatment is most likely to prevent which of the following in this mother? (C) Development of lymphocytosis",
+        "answer_idx": "A",
+        "answer": "Development of polycythemia",
+        "options": {
+            "A": "Development of polycythemia",
+            "B": "Formation of antibodies to RhB",
+            "C": "Development of lymphocytosis",
+            "D": "Formation of antibodies to RhO",
+            "E": "immune globulin to the patient. This treatment is most likely to prevent which of the following in this mother?",
+            "F": "Development of leukocytosis",
+            "G": "Formation of antibodies to RhD",
+            "H": "Development of anemia",
+            "I": "Formation of antibodies to RhC",
+            "J": "Development of natural killer cells"
+        },
+        "predicted_answer": "G",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 31787,
+            "completion_tokens": 1851
+        },
+        "time_elapsed": 44.258973121643066
     },
     {
         "idx": 6109,
@@ -932,6 +1113,32 @@
         "time_elapsed": 10.018559217453003
     },
     {
+        "idx": 6154,
+        "realidx": 6154,
+        "question": "The term \"senescence\" refers to Options: (D) Biological aging (C) The development of disease (B) The process of cellular division (J) The increase in physical strength (E) The process of becoming older (F) The acquisition of knowledge and wisdom (G) The loss of mental abilities (A) The loss of physical abilities (I) An increased vulnerability (H) The process of physical growth",
+        "answer_idx": "I",
+        "answer": "An increased vulnerability",
+        "options": {
+            "A": "The loss of physical abilities",
+            "B": "The process of cellular division",
+            "C": "The development of disease",
+            "D": "Biological aging",
+            "E": "The process of becoming older",
+            "F": "The acquisition of knowledge and wisdom",
+            "G": "The loss of mental abilities",
+            "H": "The process of physical growth",
+            "I": "An increased vulnerability",
+            "J": "The increase in physical strength"
+        },
+        "predicted_answer": "D",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 5081,
+            "completion_tokens": 485
+        },
+        "time_elapsed": 24.281370401382446
+    },
+    {
         "idx": 6157,
         "realidx": 6157,
         "question": "Research from Moshe Szyf and colleagues has provided significant findings on the epigenetic influences of prenatal maternal stress. This work has been labelled ______. Options: (J) in utero epigenetics (C) fetal epigenetics (F) maternal epigenetics (H) gestational epigenetics (E) social epigenetics (A) maternal stress epigenetics (I) developmental epigenetics (G) biological epigenetics (D) prenatal epigenetics (B) behavioral epigenetics",
@@ -1139,6 +1346,26 @@
         "time_elapsed": 131.73118805885315
     },
     {
+        "idx": 6183,
+        "realidx": 6183,
+        "question": "A 29-year-old woman comes to the emergency department because she has had increasingly severe lower abdominal pain and nausea for the past 2 days. She is sexually active and does not use any contraception. Her last menstrual period ended 6 days ago. Temperature is 38.3\u00b0C (101.0\u00b0F). Physical examination discloses abdominal tenderness in the lower quadrants bilaterally with rebound and guarding. Pelvic examination discloses leukorrhea at the cervical os and tenderness of the uterus to palpation. The adnexal areas are tender but no masses are palpable. Which of the following is the most appropriate diagnostic study? Options: (D) Serum \u03b2-hCG concentration (B) Culdocentesis (C) Laparoscopy (A) Cervical culture",
+        "answer_idx": "A",
+        "answer": "Cervical culture",
+        "options": {
+            "A": "Cervical culture",
+            "B": "Culdocentesis",
+            "C": "Laparoscopy",
+            "D": "Serum \u03b2-hCG concentration"
+        },
+        "predicted_answer": "D",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 58915,
+            "completion_tokens": 2370
+        },
+        "time_elapsed": 66.4874165058136
+    },
+    {
         "idx": 6184,
         "realidx": 6184,
         "question": "A placebo-controlled clinical trial is conducted to assess whether a new antihypertensive drug is more effective than standard therapy. A total of 5000 patients with essential hypertension are enrolled and randomly assigned to one of two groups: 2500 patients receive the new drug and 2500 patients receive placebo. If the alpha is set at 0.01 instead of 0.05, which of the following is the most likely result? Options: (D) The study will be less reliable (A) The study will have less power (E) Significant findings can be reported with greater confidence (C) There is an increased likelihood of statistically significant findings (B) The study will require fewer participants (H) There is a decreased likelihood of statistically significant findings (G) The study will have more power (F) The placebo effect will be more pronounced",
@@ -1315,6 +1542,58 @@
             "completion_tokens": 1397
         },
         "time_elapsed": 145.89499068260193
+    },
+    {
+        "idx": 6201,
+        "realidx": 6201,
+        "question": "Under conditions of metabolic or other stress, which of the following amino acids generally regarded as being dispensable may be required in greater amount than can readily be synthesised in the body?\n Options: (B) Tyrosine (H) Cysteine (E) Arginine (A) Glutamate (G) Proline (D) Glutamine (I) Aspartate (F) Glycine (J) Serine (C) Alanine",
+        "answer_idx": "F",
+        "answer": "Glycine",
+        "options": {
+            "A": "Glutamate",
+            "B": "Tyrosine",
+            "C": "Alanine",
+            "D": "Glutamine",
+            "E": "Arginine",
+            "F": "Glycine",
+            "G": "Proline",
+            "H": "Cysteine",
+            "I": "Aspartate",
+            "J": "Serine"
+        },
+        "predicted_answer": "D",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 29552,
+            "completion_tokens": 1730
+        },
+        "time_elapsed": 48.51312756538391
+    },
+    {
+        "idx": 6203,
+        "realidx": 6203,
+        "question": "Which of the following is closest to the amount of retinol formed from \u00df-carotene?\n Options: (C) 0.05 mol retinol /mol \u00df-carotene (I) 2 mol retinol /mol \u00df-carotene (J) 0.1 mol retinol /mol \u00df-carotene (A) 0.2 mol retinol /mol \u00df-carotene (F) 3 mol retinol /mol \u00df-carotene (H) 0.75 mol retinol /mol \u00df-carotene (G) 1 mol retinol /mol \u00df-carotene (B) 0.25 mol retinol /mol \u00df-carotene (E) 0.5 mol retinol /mol \u00df-carotene (D) 0.15 mol retinol /mol \u00df-carotene",
+        "answer_idx": "D",
+        "answer": "0.15 mol retinol /mol \u00df-carotene",
+        "options": {
+            "A": "0.2 mol retinol /mol \u00df-carotene",
+            "B": "0.25 mol retinol /mol \u00df-carotene",
+            "C": "0.05 mol retinol /mol \u00df-carotene",
+            "D": "0.15 mol retinol /mol \u00df-carotene",
+            "E": "0.5 mol retinol /mol \u00df-carotene",
+            "F": "3 mol retinol /mol \u00df-carotene",
+            "G": "1 mol retinol /mol \u00df-carotene",
+            "H": "0.75 mol retinol /mol \u00df-carotene",
+            "I": "2 mol retinol /mol \u00df-carotene",
+            "J": "0.1 mol retinol /mol \u00df-carotene"
+        },
+        "predicted_answer": "E",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 543046,
+            "completion_tokens": 10480
+        },
+        "time_elapsed": 187.627827167511
     },
     {
         "idx": 6208,
@@ -1759,6 +2038,32 @@
         "time_elapsed": 10.862854480743408
     },
     {
+        "idx": 6269,
+        "realidx": 6269,
+        "question": "The Worldwide HIV/AIDS campaigns have made significant progress over the last years. The HIV infection rates in Europe\n Options: (D) Have been unchanged (I) Are inconsistent across different countries (C) Have been increasing (J) Have been decreasing in some areas and increasing in others (F) Are unknown (E) Have been significantly increasing in certain age groups (G) Are currently at their highest rates ever (A) Have been sporadically fluctuating (B) Have been steadily decreasing in the past but recently started increasing (H) Have been significantly decreasing",
+        "answer_idx": "D",
+        "answer": "Have been unchanged",
+        "options": {
+            "A": "Have been sporadically fluctuating",
+            "B": "Have been steadily decreasing in the past but recently started increasing",
+            "C": "Have been increasing",
+            "D": "Have been unchanged",
+            "E": "Have been significantly increasing in certain age groups",
+            "F": "Are unknown",
+            "G": "Are currently at their highest rates ever",
+            "H": "Have been significantly decreasing",
+            "I": "Are inconsistent across different countries",
+            "J": "Have been decreasing in some areas and increasing in others"
+        },
+        "predicted_answer": "J",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 447962,
+            "completion_tokens": 9031
+        },
+        "time_elapsed": 210.1345419883728
+    },
+    {
         "idx": 6270,
         "realidx": 6270,
         "question": "What is the prevalence of alcoholic myopathy in alcoholics\n Options: (E) 10 to 30% (F) 20 to 40% (D) 30 to 50% (H) 50 to 70% (C) 80 to 100% (G) More than 90% (A) 70 to 90% (J) Less than 10% (I) 60 to 80% (B) 40 to 60%",
@@ -1783,6 +2088,32 @@
             "completion_tokens": 9009
         },
         "time_elapsed": 169.5242223739624
+    },
+    {
+        "idx": 6272,
+        "realidx": 6272,
+        "question": "Which of the following statements about the protein:energy ratio of the requirement is correct?\n Options: (F) Teenagers are most susceptible to protein deficient diets (D) Adults in their middle age need the most protein dense food (G) The elderly are most susceptible to protein deficient diets (H) The elderly need the most protein dense food (A) Infants and children need the most protein dense food (I) Children are most susceptible to protein deficient diets (J) Pregnant women need the most protein dense food (B) Young adults need the most protein dense food (C) Infants are most susceptible to protein deficient diets (E) Toddlers need the most protein dense food",
+        "answer_idx": "H",
+        "answer": "The elderly need the most protein dense food",
+        "options": {
+            "A": "Infants and children need the most protein dense food",
+            "B": "Young adults need the most protein dense food",
+            "C": "Infants are most susceptible to protein deficient diets",
+            "D": "Adults in their middle age need the most protein dense food",
+            "E": "Toddlers need the most protein dense food",
+            "F": "Teenagers are most susceptible to protein deficient diets",
+            "G": "The elderly are most susceptible to protein deficient diets",
+            "H": "The elderly need the most protein dense food",
+            "I": "Children are most susceptible to protein deficient diets",
+            "J": "Pregnant women need the most protein dense food"
+        },
+        "predicted_answer": "G",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 448310,
+            "completion_tokens": 10048
+        },
+        "time_elapsed": 174.05493640899658
     },
     {
         "idx": 6274,
@@ -1960,6 +2291,32 @@
         "time_elapsed": 132.32120823860168
     },
     {
+        "idx": 6291,
+        "realidx": 6291,
+        "question": "Which of the following age differences could be, in part, a cohort effect? Differences in Options: (E) Depression (D) Diabetes (G) Dementia (A) Heart Disease (H) Asthma (J) Hypertension (C) Suicide (F) Schizophrenia (I) Obesity (B) Alcoholism",
+        "answer_idx": "B",
+        "answer": "Alcoholism",
+        "options": {
+            "A": "Heart Disease",
+            "B": "Alcoholism",
+            "C": "Suicide",
+            "D": "Diabetes",
+            "E": "Depression",
+            "F": "Schizophrenia",
+            "G": "Dementia",
+            "H": "Asthma",
+            "I": "Obesity",
+            "J": "Hypertension"
+        },
+        "predicted_answer": "E",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 270529,
+            "completion_tokens": 5250
+        },
+        "time_elapsed": 123.84548497200012
+    },
+    {
         "idx": 6293,
         "realidx": 6293,
         "question": "One reason that older adults may have difficulty in retrieving memories is that Options: (G) Long-term memory often discards older and unused memories (D) Older adults intentionally suppress certain memories (A) There are many more memories to search through to find the one that is sought (B) The aging brain is less capable of accessing long-term memory (H) Memory retrieval is often affected by external distractions faced by older adults (F) Older adults are less capable of forming new memories (I) The process of memory retrieval slows down significantly with age (J) Older adults quit searching because they have more important things to do (C) Memory is less well organized as we grow older and finding a memory can be quite difficult (E) Memory retrieval is physically tiring for older adults",
@@ -2088,6 +2445,32 @@
             "completion_tokens": 9916
         },
         "time_elapsed": 170.21229004859924
+    },
+    {
+        "idx": 6301,
+        "realidx": 6301,
+        "question": "A pulse may be felt on a patient's face where the Options: (B) superficial temporal artery crosses the mandible. (C) maxillary artery crosses the mandible. (J) facial artery crosses the mandible. (H) maxillary artery crosses the orbital rim. (G) facial artery crosses the zygomatic arch. (D) superficial temporal artery crosses the orbital rim. (E) facial artery crosses the orbital rim. (A) superficial temporal artery crosses the zygomatic arch. (F) superficial temporal artery crosses the maxilla. (I) facial artery crosses the maxilla.",
+        "answer_idx": "J",
+        "answer": "facial artery crosses the mandible.",
+        "options": {
+            "A": "superficial temporal artery crosses the zygomatic arch.",
+            "B": "superficial temporal artery crosses the mandible.",
+            "C": "maxillary artery crosses the mandible.",
+            "D": "superficial temporal artery crosses the orbital rim.",
+            "E": "facial artery crosses the orbital rim.",
+            "F": "superficial temporal artery crosses the maxilla.",
+            "G": "facial artery crosses the zygomatic arch.",
+            "H": "maxillary artery crosses the orbital rim.",
+            "I": "facial artery crosses the maxilla.",
+            "J": "facial artery crosses the mandible."
+        },
+        "predicted_answer": "B",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 32199,
+            "completion_tokens": 1974
+        },
+        "time_elapsed": 45.995951652526855
     },
     {
         "idx": 6305,

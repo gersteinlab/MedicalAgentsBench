@@ -20,6 +20,66 @@
         "time_elapsed": 49.54720067977905
     },
     {
+        "idx": "101_biomedical_engineer",
+        "realidx": "101_biomedical_engineer",
+        "question": "Which biological tissue has the highest viscosity? Options: (C) Soft tissue (A) Blood (D) Water (B) Bone",
+        "answer_idx": "B",
+        "answer": "Bone",
+        "options": {
+            "A": "Blood",
+            "B": "Bone",
+            "C": "Soft tissue",
+            "D": "Water"
+        },
+        "predicted_answer": "C",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 3852,
+            "completion_tokens": 713
+        },
+        "time_elapsed": 10.760238885879517
+    },
+    {
+        "idx": "103_biomedical_engineer",
+        "realidx": "103_biomedical_engineer",
+        "question": "Which of the following is not an item used for blood pressure or pulse measurement? Options: (B) Blood pressure monitor (A) Mercury sphygmomanometer (D) Pulse meter (C) Fundus sphygmomanometer",
+        "answer_idx": "A",
+        "answer": "Mercury sphygmomanometer",
+        "options": {
+            "A": "Mercury sphygmomanometer",
+            "B": "Blood pressure monitor",
+            "C": "Fundus sphygmomanometer",
+            "D": "Pulse meter"
+        },
+        "predicted_answer": "C",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 4089,
+            "completion_tokens": 632
+        },
+        "time_elapsed": 10.491640090942383
+    },
+    {
+        "idx": "108_biomedical_engineer",
+        "realidx": "108_biomedical_engineer",
+        "question": "What is the classification of medical device parts that can be attached to the body, where the patient leakage current is 0.01mA under normal conditions and less than 0.05mA under a single fault condition? Options: (A) Type C part (C) Type BF part (D) Type CF part (B) Type B part",
+        "answer_idx": "D",
+        "answer": "Type CF part",
+        "options": {
+            "A": "Type C part",
+            "B": "Type B part",
+            "C": "Type BF part",
+            "D": "Type CF part"
+        },
+        "predicted_answer": "C",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 53978,
+            "completion_tokens": 2455
+        },
+        "time_elapsed": 62.508365631103516
+    },
+    {
         "idx": "115_biomedical_engineer",
         "realidx": "115_biomedical_engineer",
         "question": "Which of the following is NOT a common characteristic of biomedical metal materials? Options: (D) They are solid at room temperature. (B) They are good conductors of heat and electricity. (A) They have high strength and are easily deformable. (C) They have a low specific gravity and a metallic luster.",
@@ -38,6 +98,26 @@
             "completion_tokens": 723
         },
         "time_elapsed": 12.577847480773926
+    },
+    {
+        "idx": "11_occupational_therapist",
+        "realidx": "11_occupational_therapist",
+        "question": "Where should the posterior cross point of the right figure of eight harness be located for good mechanical efficiency? Options: (D) Directly in the center of the spine (A) A comfortable position for the patient (B) A point to the left of the spine center (C) A point to the right of the spine center",
+        "answer_idx": "B",
+        "answer": "A point to the left of the spine center",
+        "options": {
+            "A": "A comfortable position for the patient",
+            "B": "A point to the left of the spine center",
+            "C": "A point to the right of the spine center",
+            "D": "Directly in the center of the spine"
+        },
+        "predicted_answer": "D",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 535793,
+            "completion_tokens": 12805
+        },
+        "time_elapsed": 215.83850240707397
     },
     {
         "idx": "11_speech_pathologist",
@@ -480,6 +560,26 @@
         "time_elapsed": 117.02028298377991
     },
     {
+        "idx": "20_clinical_laboratory_scientist",
+        "realidx": "20_clinical_laboratory_scientist",
+        "question": "How many electrodes are used in the 3-channel method of a 24-hour (Holter) electrocardiogram? Options: (B) 7 (D) 11 (A) 5 (C) 3",
+        "answer_idx": "B",
+        "answer": "7",
+        "options": {
+            "A": "5",
+            "B": "7",
+            "C": "3",
+            "D": "11"
+        },
+        "predicted_answer": "A",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 3537,
+            "completion_tokens": 481
+        },
+        "time_elapsed": 11.750341176986694
+    },
+    {
         "idx": "20_speech_pathologist",
         "realidx": "20_speech_pathologist",
         "question": "Which cerebral area is important for planning and programming speech movements? Options: (B) Temporal association area (D) Primary auditory area (C) Occipital association area (A) Frontal association area",
@@ -698,6 +798,26 @@
             "completion_tokens": 514
         },
         "time_elapsed": 11.794767379760742
+    },
+    {
+        "idx": "269_clinical_laboratory_scientist",
+        "realidx": "269_clinical_laboratory_scientist",
+        "question": "What is the most appropriate temperature for body temperature regulation, which is divided into subjective, productive, and physiological temperature? Options: (D) Perceived temperature (A) Operative temperature (C) Effective temperature (B) Sensory temperature",
+        "answer_idx": "A",
+        "answer": "Operative temperature",
+        "options": {
+            "A": "Operative temperature",
+            "B": "Sensory temperature",
+            "C": "Effective temperature",
+            "D": "Perceived temperature"
+        },
+        "predicted_answer": "A",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 3573,
+            "completion_tokens": 493
+        },
+        "time_elapsed": 12.65608525276184
     },
     {
         "idx": "26_speech_pathologist",
@@ -1260,6 +1380,26 @@
         "time_elapsed": 10.957581758499146
     },
     {
+        "idx": "47_clinical_laboratory_scientist",
+        "realidx": "47_clinical_laboratory_scientist",
+        "question": "Which cells are involved in tissue damage or wound healing? Options: (D) Fibroblasts (A) Macrophages (C) Mast cells (B) Adipocytes",
+        "answer_idx": "D",
+        "answer": "Fibroblasts",
+        "options": {
+            "A": "Macrophages",
+            "B": "Adipocytes",
+            "C": "Mast cells",
+            "D": "Fibroblasts"
+        },
+        "predicted_answer": "A",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 4383,
+            "completion_tokens": 783
+        },
+        "time_elapsed": 11.192571878433228
+    },
+    {
         "idx": "49_speech_pathologist",
         "realidx": "49_speech_pathologist",
         "question": "What is the correct order of difficulty levels in auditory training for children with hearing impairments, from easier listening situations to more difficult ones? Options: (A) Tasks with visual cues \u2192 Tasks without visual cues (D) Soft sounds \u2192 Loud sounds (C) Background noise present \u2192 No background noise (B) Far from hearing aid \u2192 Close to hearing aid",
@@ -1738,6 +1878,26 @@
             "completion_tokens": 490
         },
         "time_elapsed": 18.67981266975403
+    },
+    {
+        "idx": "7_occupational_therapist",
+        "realidx": "7_occupational_therapist",
+        "question": "What is the severity of injury according to the duration of posttraumatic amnesia? Options: (D) very mild (B) very severe (A) severe (C) moderate",
+        "answer_idx": "C",
+        "answer": "moderate",
+        "options": {
+            "A": "severe",
+            "B": "very severe",
+            "C": "moderate",
+            "D": "very mild"
+        },
+        "predicted_answer": "C",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 3877,
+            "completion_tokens": 746
+        },
+        "time_elapsed": 15.096683263778687
     },
     {
         "idx": "7_speech_pathologist",

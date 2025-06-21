@@ -40,6 +40,26 @@
         "time_elapsed": 9.613682270050049
     },
     {
+        "idx": "103_biomedical_engineer",
+        "realidx": "103_biomedical_engineer",
+        "question": "Which of the following is not an item used for blood pressure or pulse measurement? Options: (D) Pulse meter (C) Fundus sphygmomanometer (A) Mercury sphygmomanometer (B) Blood pressure monitor",
+        "answer_idx": "A",
+        "answer": "Mercury sphygmomanometer",
+        "options": {
+            "A": "Mercury sphygmomanometer",
+            "B": "Blood pressure monitor",
+            "C": "Fundus sphygmomanometer",
+            "D": "Pulse meter"
+        },
+        "predicted_answer": "C",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 3851,
+            "completion_tokens": 616
+        },
+        "time_elapsed": 11.579905986785889
+    },
+    {
         "idx": "108_biomedical_engineer",
         "realidx": "108_biomedical_engineer",
         "question": "What is the classification of medical device parts that can be attached to the body, where the patient leakage current is 0.01mA under normal conditions and less than 0.05mA under a single fault condition? Options: (D) Type CF part (C) Type BF part (A) Type C part (B) Type B part",
@@ -380,6 +400,26 @@
         "time_elapsed": 42.586161375045776
     },
     {
+        "idx": "177_occupational_therapist",
+        "realidx": "177_occupational_therapist",
+        "question": "What is the remedial approach? Options: (C) Changing the texture of food (D) Electrical stimulation therapy (A) Modifying the size of food bolus (B) Lowering the jaw",
+        "answer_idx": "D",
+        "answer": "Electrical stimulation therapy",
+        "options": {
+            "A": "Modifying the size of food bolus",
+            "B": "Lowering the jaw",
+            "C": "Changing the texture of food",
+            "D": "Electrical stimulation therapy"
+        },
+        "predicted_answer": "C",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 26346,
+            "completion_tokens": 1710
+        },
+        "time_elapsed": 49.92455196380615
+    },
+    {
         "idx": "17_biomedical_engineer",
         "realidx": "17_biomedical_engineer",
         "question": "What is the correct sequence of inflammatory response around the damaged wound tissue caused by the insertion of biomaterials? Options: (C) Capillary dilation \u2192 Cell infiltration \u2192 Epithelialization \u2192 Regeneration \u2192 Disintegration (B) Capillary dilation \u2192 Cell infiltration \u2192 Regeneration \u2192 Epithelialization \u2192 Disintegration (A) Capillary dilation \u2192 Cell infiltration \u2192 Extraction \u2192 Disintegration \u2192 Epithelialization (D) Capillary dilation \u2192 Cell infiltration \u2192 Disintegration \u2192 Extraction \u2192 Epithelialization",
@@ -560,6 +600,26 @@
         "time_elapsed": 13.782825231552124
     },
     {
+        "idx": "211_clinical_laboratory_scientist",
+        "realidx": "211_clinical_laboratory_scientist",
+        "question": "Which of the following is a correct physical or chemical change that occurs in a urine specimen left at room temperature for more than 2 hours after opening? Options: (B) Increase in bilirubin (C) Decrease in odor (A) Increase in cells and casts (D) Decrease in ketone bodies",
+        "answer_idx": "D",
+        "answer": "Decrease in ketone bodies",
+        "options": {
+            "A": "Increase in cells and casts",
+            "B": "Increase in bilirubin",
+            "C": "Decrease in odor",
+            "D": "Decrease in ketone bodies"
+        },
+        "predicted_answer": "D",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 25946,
+            "completion_tokens": 2055
+        },
+        "time_elapsed": 50.38898539543152
+    },
+    {
         "idx": "21_speech_pathologist",
         "realidx": "21_speech_pathologist",
         "question": "What is a distinguishing communication characteristic of patients with traumatic brain injury as opposed to aphasia? Options: (C) Deficits in turn-taking and maintaining the topic (A) Deficits in using grammatical morphemes (B) Deficits in auditory comprehension (D) Good comprehension of sentences with implied meanings",
@@ -618,6 +678,26 @@
             "completion_tokens": 533
         },
         "time_elapsed": 10.051717281341553
+    },
+    {
+        "idx": "23_speech_pathologist",
+        "realidx": "23_speech_pathologist",
+        "question": "Which of the following is correct regarding the use of scripts for language intervention in children with language disorders? Options: (B) Include activities that violate the script in the first session. (C) In the early stages of intervention, use a new script for each session. (D) Use less situational language within script activities. (A) The lower the cognitive ability, the fewer the number of sub-behaviors performed.",
+        "answer_idx": "B",
+        "answer": "Include activities that violate the script in the first session.",
+        "options": {
+            "A": "The lower the cognitive ability, the fewer the number of sub-behaviors performed.",
+            "B": "Include activities that violate the script in the first session.",
+            "C": "In the early stages of intervention, use a new script for each session.",
+            "D": "Use less situational language within script activities."
+        },
+        "predicted_answer": "A",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 26457,
+            "completion_tokens": 1905
+        },
+        "time_elapsed": 49.104012966156006
     },
     {
         "idx": "24_occupational_therapist",
@@ -698,6 +778,26 @@
             "completion_tokens": 638
         },
         "time_elapsed": 10.418926000595093
+    },
+    {
+        "idx": "266_clinical_laboratory_scientist",
+        "realidx": "266_clinical_laboratory_scientist",
+        "question": "What is the minimum agglutinin titer of the anti-D reagent used in Rh blood typing? Options: (D) 32-fold (C) 256-fold (A) 64-fold (B) 16-fold",
+        "answer_idx": "D",
+        "answer": "32-fold",
+        "options": {
+            "A": "64-fold",
+            "B": "16-fold",
+            "C": "256-fold",
+            "D": "32-fold"
+        },
+        "predicted_answer": "A",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 3796,
+            "completion_tokens": 510
+        },
+        "time_elapsed": 11.800580501556396
     },
     {
         "idx": "269_clinical_laboratory_scientist",
@@ -1200,6 +1300,26 @@
         "time_elapsed": 55.49106574058533
     },
     {
+        "idx": "41_speech_pathologist",
+        "realidx": "41_speech_pathologist",
+        "question": "What is the condition called when food goes below the vocal cords but does not cause coughing symptoms? Options: (B) silent aspiration (A) symptomatic aspiration (D) symptomatic penetration (C) dry swallow",
+        "answer_idx": "D",
+        "answer": "symptomatic penetration",
+        "options": {
+            "A": "symptomatic aspiration",
+            "B": "silent aspiration",
+            "C": "dry swallow",
+            "D": "symptomatic penetration"
+        },
+        "predicted_answer": "B",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 4173,
+            "completion_tokens": 602
+        },
+        "time_elapsed": 11.566966772079468
+    },
+    {
         "idx": "42_speech_pathologist",
         "realidx": "42_speech_pathologist",
         "question": "Which of the following is the correct voice disorder and its treatment approach? Options: (D) Traumatic laryngitis \u2013 Elimination of abuse (B) Conversion aphonia \u2013 Confidential voice (C) Vocal nodules \u2013 Occlusion (A) Muscle tension dysphonia \u2013 Pushing approach",
@@ -1418,6 +1538,26 @@
             "completion_tokens": 677
         },
         "time_elapsed": 9.831773281097412
+    },
+    {
+        "idx": "55_speech_pathologist",
+        "realidx": "55_speech_pathologist",
+        "question": "Which device can be used to improve signal-to-noise ratio (SNR) in hearing assistance? Options: (C) Artificial middle ear (A) FM system (B) Glasses-type hearing aid (D) Air-conduction hearing aid",
+        "answer_idx": "B",
+        "answer": "Glasses-type hearing aid",
+        "options": {
+            "A": "FM system",
+            "B": "Glasses-type hearing aid",
+            "C": "Artificial middle ear",
+            "D": "Air-conduction hearing aid"
+        },
+        "predicted_answer": "A",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 27571,
+            "completion_tokens": 1789
+        },
+        "time_elapsed": 50.78311491012573
     },
     {
         "idx": "56_speech_pathologist",
@@ -1738,6 +1878,26 @@
             "completion_tokens": 523
         },
         "time_elapsed": 10.168824434280396
+    },
+    {
+        "idx": "7_occupational_therapist",
+        "realidx": "7_occupational_therapist",
+        "question": "What is the severity of injury according to the duration of posttraumatic amnesia? Options: (C) moderate (B) very severe (A) severe (D) very mild",
+        "answer_idx": "C",
+        "answer": "moderate",
+        "options": {
+            "A": "severe",
+            "B": "very severe",
+            "C": "moderate",
+            "D": "very mild"
+        },
+        "predicted_answer": "A",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 3701,
+            "completion_tokens": 640
+        },
+        "time_elapsed": 13.11716341972351
     },
     {
         "idx": "7_speech_pathologist",

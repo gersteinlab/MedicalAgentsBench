@@ -54,6 +54,24 @@
         "time_elapsed": 42.532153367996216
     },
     {
+        "id": 3,
+        "realidx": 3,
+        "question": "What is the most important part of the HIS that digitizes the series of processes centered around patient visits?",
+        "options": {
+            "A": "EMR",
+            "B": "LIS",
+            "C": "CDS",
+            "D": "OCS"
+        },
+        "predicted_answer": "A",
+        "answer_idx": "D",
+        "token_usage": {
+            "prompt_tokens": 11774,
+            "completion_tokens": 3194
+        },
+        "time_elapsed": 32.23272347450256
+    },
+    {
         "id": 4,
         "realidx": 4,
         "question": "What type of hypersensitivity, a pathological antigen-antibody reaction, is caused by specific memory to implants or biomaterials?",
@@ -106,6 +124,24 @@
             "completion_tokens": 3478
         },
         "time_elapsed": 38.11399483680725
+    },
+    {
+        "id": 7,
+        "realidx": 7,
+        "question": "Which biological tissue has the highest viscosity?",
+        "options": {
+            "A": "Blood",
+            "B": "Bone",
+            "C": "Soft tissue",
+            "D": "Water"
+        },
+        "predicted_answer": "D",
+        "answer_idx": "B",
+        "token_usage": {
+            "prompt_tokens": 22968,
+            "completion_tokens": 5597
+        },
+        "time_elapsed": 65.71147775650024
     },
     {
         "id": 8,

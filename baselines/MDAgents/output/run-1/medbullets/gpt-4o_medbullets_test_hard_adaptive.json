@@ -1,5 +1,26 @@
 [
     {
+        "idx": 0,
+        "realidx": 0,
+        "question": "A 64-year-old man presents to the emergency room with a headache and nausea. He reports that he was rocking his grandson to sleep when the symptoms began. He states the pain is constant and is primarily located on his right side. When asked to indicate the area of pain, he says that it surrounds his eye and upper forehead. He had one episode of vomiting. The patient also reports difficulty seeing out of his right eye, which he attributes to excessive tearing. The patient\u2019s past medical history is significant for hypertension. His medications include hydrochlorothiazide. His temperature is 98.6\u00b0F (37\u00b0C), blood pressure is 135/91 mmHg, pulse is 72/min, and respirations are 12/min. The patient\u2019s right eye is shown in Figure A. Upon physical examination, the right pupil is minimally responsive to light and the globe feels firm. A right-sided carotid bruit is appreciated. Which of the following is the most appropriate prophylaxis for this patient\u2019s condition? Options: (C) Clopidogrel (D) Epinephrine (B) Amitriptyline (A) Acetazolamide (E) Verapamil",
+        "answer_idx": "A",
+        "answer": "Acetazolamide",
+        "options": {
+            "A": "Acetazolamide",
+            "B": "Amitriptyline",
+            "C": "Clopidogrel",
+            "D": "Epinephrine",
+            "E": "Verapamil"
+        },
+        "predicted_answer": "A",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 55607,
+            "completion_tokens": 2098
+        },
+        "time_elapsed": 44.70411920547485
+    },
+    {
         "idx": 5,
         "realidx": 5,
         "question": "A 9-year-old girl presents to the emergency department with a fever and a change in her behavior. She presented with similar symptoms 6 weeks ago and was treated for an Escherchia coli infection. She also was treated for a urinary tract infection 10 weeks ago. Her mother says that last night her daughter felt ill, and her condition has been worsening. Her daughter experienced a severe headache and had a stiff neck. This morning she was minimally responsive, vomited several times, and produced a small amount of dark cloudy urine. The patient was born at 39 weeks and met all her developmental milestones. She is currently up to date on her vaccinations and did not have infections during early childhood. Her parents are divorced and her father has noted she does not seem to get sick when he takes care of her. Her temperature is 99.5\u00b0F (37.5\u00b0C), blood pressure is 60/35 mmHg, pulse is 190/min, respirations are 33/min, and oxygen saturation is 98% on room air. The patient is started on intravenous fluids, vasopressors, and broad-spectrum antibiotics. Which of the following is the most appropriate underlying explanation for this patient's presentation? Options: (E) Urinary tract infection (C) Intentional contamination (B) Immunodeficiency (A) Gastroenteritis (D) Meningitis",
@@ -19,6 +40,27 @@
             "completion_tokens": 1984
         },
         "time_elapsed": 52.86371111869812
+    },
+    {
+        "idx": 8,
+        "realidx": 8,
+        "question": "A 67-year-old man presents to the emergency department after fainting. He was outside tending to his lawn for several hours in the heat, when he stood up suddenly from pulling weeds and fainted. He denies any preceding symptoms and returned to baseline within 1 minute. The patient is not aware of any medical problems and just started seeing a primary care physician last week. He recently used a friend's prescription for ondansetron for nausea. His temperature is 99.3\u00b0F (37.4\u00b0C), blood pressure is 142/88 mmHg, pulse is 107/min, respirations are 14/min, and oxygen saturation is 99% on room air. Physical exam reveals intact cranial nerves, normal strength and sensation, and a stable gait. His abdomen is soft and nontender. An ECG is performed as seen in Figure A. Which of the following is the most likely diagnosis based on this patient\u2019s ECG? Options: (C) Intermittent torsades des pointes (D) Previous myocardial ischemia (A) Acute myocardial infarction (E) Pulmonary embolism (B) Hypokalemia",
+        "answer_idx": "D",
+        "answer": "Previous myocardial ischemia",
+        "options": {
+            "A": "Acute myocardial infarction",
+            "B": "Hypokalemia",
+            "C": "Intermittent torsades des pointes",
+            "D": "Previous myocardial ischemia",
+            "E": "Pulmonary embolism"
+        },
+        "predicted_answer": "C",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 8893,
+            "completion_tokens": 1287
+        },
+        "time_elapsed": 19.087616682052612
     },
     {
         "idx": 9,
@@ -84,6 +126,48 @@
         "time_elapsed": 51.8835608959198
     },
     {
+        "idx": 22,
+        "realidx": 22,
+        "question": "A 25-year-old woman is brought to the emergency department by her family. They found her somnolent next to her computer with an empty pill bottle around 3 hours ago. The family cannot recall the types of pill bottles that they found and did not bring them to the ED. The patient's medical history is notable for anxiety, obesity, hypertension, and polycystic ovarian syndrome. She is currently not on any medications. She was given an exercise program but she has not been compliant with these exercises. Her temperature is 99.5\u00b0F (37.5\u00b0C), pulse is 82/min, blood pressure is 125/85 mmHg, respirations are 11/min, and oxygen saturation is 97% on room air. Physical exam is within normal limits. The patient begins communicating with the physician and states that she did take acetaminophen but it was only a few pills. Her parents are certain the bottle was new. Which of the following is the most appropriate next step in management? Options: (B) Charcoal (D) N-acetylcysteine (A) Blood acetaminophen levels (E) Syrup of ipecac (C) Lactated ringer bolus",
+        "answer_idx": "D",
+        "answer": "N-acetylcysteine",
+        "options": {
+            "A": "Blood acetaminophen levels",
+            "B": "Charcoal",
+            "C": "Lactated ringer bolus",
+            "D": "N-acetylcysteine",
+            "E": "Syrup of ipecac"
+        },
+        "predicted_answer": "A",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 7459,
+            "completion_tokens": 978
+        },
+        "time_elapsed": 12.86558222770691
+    },
+    {
+        "idx": 23,
+        "realidx": 23,
+        "question": "A 22-year-old woman presents to the emergency department with shortness of breath. She was hiking when she suddenly felt unable to breathe and had to take slow deep breaths to improve her symptoms. The patient is a Swedish foreign exchange student and does not speak any English. Her medical history and current medications are unknown. Her temperature is 99.5\u00b0F (37.5\u00b0C), blood pressure is 127/68 mmHg, pulse is 120/min, respirations are 22/min, and oxygen saturation is 90% on room air. Physical exam is notable for poor air movement bilaterally and tachycardia. The patient is started on treatment. Which of the following parameters including forced expiratory volume in 1 second (FEV1), forced vital capacity (FVC), and diffusing capacity of carbon monoxide (DLCO) most appropriately describes this patient's underlying pathology? Options: (D) Increased FVC (C) Increased FEV1/FVC (E) Normal DLCO (B) Increased FEV1 (A) Decreased airway tone",
+        "answer_idx": "E",
+        "answer": "Normal DLCO",
+        "options": {
+            "A": "Decreased airway tone",
+            "B": "Increased FEV1",
+            "C": "Increased FEV1/FVC",
+            "D": "Increased FVC",
+            "E": "Normal DLCO"
+        },
+        "predicted_answer": "A",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 54783,
+            "completion_tokens": 2383
+        },
+        "time_elapsed": 44.381696939468384
+    },
+    {
         "idx": 29,
         "realidx": 29,
         "question": "A 56-year-old woman presents to the emergency department with muscle weakness. Her symptoms have progressively worsened over the course of 2 weeks and are most significant in her lower extremities. She also notices increased urinary frequency. Approximately 1 month ago, she was diagnosed with calcium phosphate nephrolithiasis. Medical history is significant for rheumatoid arthritis diagnosed approximately 10 years ago and treated with methotrexate as well as type 2 diabetes mellitus treated with metformin. Her temperature is 98.6\u00b0F (37\u00b0C), blood pressure is 138/92 mmHg, pulse is 92/min, and respirations are 17/min. On physical exam, there is mild tenderness to palpation of the metacarpophalangeal and proximal interphalangeal joints. There is 4/5 power throughout the lower extremity. Laboratory testing is shown. Serum: Na+: 137 mEq/L Cl-: 106 mEq/L K+: 2.9 mEq/L HCO3-: 18 mEq/L Glucose: 115 mg/dL Creatinine: 1.0 mg/dL Urine pH: 5.6 Which of the following is the most appropriate next step in management? Options: (E) Increase methotrexate dose (D) Begin potassium replacement therapy with dextrose (A) Administer hydrochlorothiazide (B) Administer intravenous insulin (C) Administer intravenous sodium bicarbonate",
@@ -103,6 +187,27 @@
             "completion_tokens": 2343
         },
         "time_elapsed": 56.16802740097046
+    },
+    {
+        "idx": 35,
+        "realidx": 35,
+        "question": "A 55-year-old male bodybuilder presents to the emergency department with weakness of his right arm. The patient states he has experienced these symptoms for a few weeks; however, today his hand felt so weak he dropped his cup of tea. The patient has a medical history of diabetes. He drinks 2-7 alcoholic drinks per day and has smoked 2 packs of cigarettes per day since he was 25. The patient uses anabolic steroids. He has lost 17 pounds since he last came to the emergency department 1 month ago. His temperature is 99.5\u00b0F (37.5\u00b0C), blood pressure is 177/108 mmHg, pulse is 90/min, respirations are 17/min, and oxygen saturation is 98% on room air. Physical exam reveals decreased sensation in the right arm and 2/5 strength in the right arm and 5/5 strength in in the left arm. The patient states that he is experiencing a dull aching and burning pain in his right arm during the exam. Symptoms are not changed with changes in head and neck position. Which of the following is the most likely diagnosis? Options: (E) Subclavian steal syndrome (B) Brachial plexopathy (A) Apical lung tumor (C) Cerebral infarction (D) Scalenus anticus syndrome",
+        "answer_idx": "A",
+        "answer": "Apical lung tumor",
+        "options": {
+            "A": "Apical lung tumor",
+            "B": "Brachial plexopathy",
+            "C": "Cerebral infarction",
+            "D": "Scalenus anticus syndrome",
+            "E": "Subclavian steal syndrome"
+        },
+        "predicted_answer": "B",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 127238,
+            "completion_tokens": 3830
+        },
+        "time_elapsed": 76.18897986412048
     },
     {
         "idx": 39,
@@ -168,6 +273,48 @@
         "time_elapsed": 22.0573410987854
     },
     {
+        "idx": 46,
+        "realidx": 46,
+        "question": "A 5-year-old girl presents to the emergency room due to difficulty walking. She has been complaining of pain in her right leg for the last few days. Her neighbor\u2019s cat bit her last week and her parents attributed the pain to her healing bite. At the time of the bite, they cleaned the wound and irrigated it with sterile saline water from a first aid kit. She has no medical history and has never been hospitalized. Her temperature is 102.2\u00b0F (39\u00b0C), blood pressure is 118/78 mmHg, pulse is 90/min, respirations are 21/min, and pulse oximetry is 99% on room air. The open wound remains present on the thigh with surrounding erythema and edema. MRI is consistent with osteomyelitis. Which of the following is the most appropriate next step in management? Options: (E) Vancomycin (D) Flucanozole (C) Doxycycline (A) Amoxicillin and clavulanate (B) Ampicillin and sulbactam",
+        "answer_idx": "B",
+        "answer": "Ampicillin and sulbactam",
+        "options": {
+            "A": "Amoxicillin and clavulanate",
+            "B": "Ampicillin and sulbactam",
+            "C": "Doxycycline",
+            "D": "Flucanozole",
+            "E": "Vancomycin"
+        },
+        "predicted_answer": "A",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 7078,
+            "completion_tokens": 995
+        },
+        "time_elapsed": 13.44421648979187
+    },
+    {
+        "idx": 54,
+        "realidx": 54,
+        "question": "A 39-year-old man presents to his doctor for a wellness checkup. He is concerned about a rash that does not seem to be improving. He was recently exposed to his grandfather who has vesicular lesions on his skin and is being treated. He has a family history of skin cancer, colon cancer, and ovarian cancer. The patient has a medical history of asthma and seasonal allergies. His temperature is 98.6\u00b0F (37.0\u00b0C), blood pressure is 137/98 mmHg, pulse is 90/min, respirations are 14/min, and oxygen saturation is 98% on room air. Physical exam reveals the finding in Figure A. Which of the following describes this patient's most likely diagnosis? Options: (A) Benign capillary proliferation (E) Viral infection (B) Edema of the epidermis (D) Malignant blood vessel proliferation (C) Healthy dermatologic development",
+        "answer_idx": "A",
+        "answer": "Benign capillary proliferation",
+        "options": {
+            "A": "Benign capillary proliferation",
+            "B": "Edema of the epidermis",
+            "C": "Healthy dermatologic development",
+            "D": "Malignant blood vessel proliferation",
+            "E": "Viral infection"
+        },
+        "predicted_answer": "E",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 36692,
+            "completion_tokens": 1862
+        },
+        "time_elapsed": 42.97049379348755
+    },
+    {
         "idx": 60,
         "realidx": 60,
         "question": "A 3-year-old boy presents with his parents to a pediatrician for a new patient visit. The child was recently adopted and little is known about his medical or family history. The child seems to be doing well, but the patient is much larger than any of the other 3-year-olds in his preschool class. He eats a varied diet at home and with limited juice and snack foods. His temperature is 98.6\u00b0F (37\u00b0C), blood pressure is 101/67 mmHg, pulse is 110/min, and respirations are 24/min. On physical exam, the patient is in the 73rd percentile for weight, 99th percentile for height, and 86th percentile for head circumference. He appears mildly developmentally delayed. He has a fair complexion and tall stature with a prominent sternum. The patient also has joint hypermobility and hyperelastic skin. He appears to have poor visual acuity and is referred to an ophthalmologist, who finds downward lens subluxation of the right eye. This child is most likely to develop which of the following complications? Options: (B) Medullary thyroid cancer (C) Osteoarthritis (E) Wilms tumor (D) Thromboembolic stroke (A) Aortic dissection",
@@ -208,6 +355,27 @@
             "completion_tokens": 2122
         },
         "time_elapsed": 53.93466854095459
+    },
+    {
+        "idx": 70,
+        "realidx": 70,
+        "question": "A 21-year-old man presents to the emergency room with right lower quadrant pain that started this afternoon at his wrestling match. He also endorses loss of appetite and subjective fever. He has had vague, mild discomfort in the right upper quadrant since the start of this wrestling season. He endorses a history of unprotected sex with multiple partners and intravenous drug use during a recent vacation to Mexico but has no other significant medical history. He drinks socially and has never smoked. His temperature is 98.6\u00b0F (37\u00b0C), blood pressure is 119/72 mmHg, pulse is 102/min, and respirations are 12/min. Physical exam demonstrates pain on palpation of the right lower quadrant and mild pain in the right upper quadrant. He has significant acne on his face, chest, and back. A CT of the abdomen confirms appendicitis. The scan also shows a large liver mass measuring 6 cm as seen in Figure A. Aside from addressing his appendicitis, which of the following is the most appropriate next step in management? Options: (A) Administer metronidazole (E) Perform liver mass resection (B) Administer sofosbuvir (D) Perform liver mass biopsy (C) Obtain follow-up CT of the abdomen in 3 months",
+        "answer_idx": "E",
+        "answer": "Perform liver mass resection",
+        "options": {
+            "A": "Administer metronidazole",
+            "B": "Administer sofosbuvir",
+            "C": "Obtain follow-up CT of the abdomen in 3 months",
+            "D": "Perform liver mass biopsy",
+            "E": "Perform liver mass resection"
+        },
+        "predicted_answer": "D",
+        "difficulty": "advanced",
+        "token_usage": {
+            "prompt_tokens": 17270,
+            "completion_tokens": 1616
+        },
+        "time_elapsed": 139.11190724372864
     },
     {
         "idx": 76,
@@ -252,6 +420,69 @@
         "time_elapsed": 52.982943534851074
     },
     {
+        "idx": 79,
+        "realidx": 79,
+        "question": "A 7-year-old adopted boy presents to the emergency department after fainting. He just switched from being home-schooled to public school and joined the basketball team. He has fainted several times during basketball practices. He did not sustain any injuries or have any prodromes prior to these episodes. He is usually unconscious for less than a minute. He is otherwise healthy and has met all developmental milestones. He does not currently take any medications. His temperature is 97.6\u00b0F (36.4\u00b0C), blood pressure is 104/54 mmHg, pulse is 100/min, respirations are 19/min, and oxygen saturation is 98% on room air. Physical exam reveals a well-appearing and playful boy. An ECG is performed as seen in Figure A. An echocardiogram is ordered and pending. Which of the following is the most likely diagnosis? Options: (A) Arrhythmogenic right ventricular dysplasia (E) Wolff Parkinson White syndrome (C) Hypertrophic obstructive cardiomyopathy (D) QT prolongation (B) Brugada syndrome",
+        "answer_idx": "A",
+        "answer": "Arrhythmogenic right ventricular dysplasia",
+        "options": {
+            "A": "Arrhythmogenic right ventricular dysplasia",
+            "B": "Brugada syndrome",
+            "C": "Hypertrophic obstructive cardiomyopathy",
+            "D": "QT prolongation",
+            "E": "Wolff Parkinson White syndrome"
+        },
+        "predicted_answer": "C",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 34504,
+            "completion_tokens": 2239
+        },
+        "time_elapsed": 49.58750653266907
+    },
+    {
+        "idx": 86,
+        "realidx": 86,
+        "question": "A 72-year-old man presents to his primary care physician for a general checkup. The patient works as a farmer and has no concerns about his health. He has a medical history of hypertension and obesity. His current medications include lisinopril and metoprolol. His temperature is 99.5\u00b0F (37.5\u00b0C), blood pressure is 177/108 mmHg, pulse is 90/min, respirations are 17/min, and oxygen saturation is 98% on room air. Physical exam is notable for a murmur after S2 over the left sternal border. The patient demonstrates a stable gait and 5/5 strength in his upper and lower extremities. Which of the following is another possible finding in this patient? Options: (E) Wedge pressure lower than expected (D) Rumbling heard at the cardiac apex (A) Audible click heard at the cardiac apex (C) Murmur that radiates to the carotids during systole (B) Femoral artery murmur",
+        "answer_idx": "B",
+        "answer": "Femoral artery murmur",
+        "options": {
+            "A": "Audible click heard at the cardiac apex",
+            "B": "Femoral artery murmur",
+            "C": "Murmur that radiates to the carotids during systole",
+            "D": "Rumbling heard at the cardiac apex",
+            "E": "Wedge pressure lower than expected"
+        },
+        "predicted_answer": "C",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 157540,
+            "completion_tokens": 3824
+        },
+        "time_elapsed": 78.55101537704468
+    },
+    {
+        "idx": 89,
+        "realidx": 89,
+        "question": "A 77-year-old man presents to the emergency department acutely obtunded. The patient lives alone and was found unresponsive by his son. Generally, the patient manages his own finances, medications, and works part-time. He has not been responding to phone calls for the past 3 days. The patient is unable to offer a history. He has a past medical history of hypothyroidism, depression, and diabetes. His temperature is 88.0\u00b0F (31.1\u00b0C), blood pressure is 92/62 mmHg, pulse is 35/min, respirations are 9/min, and oxygen saturation is 92% on room air. The patient is cold to the touch and moves all extremities to painful stimuli. His pupils are reactive and sluggish, and he does not follow commands. There are no signs of trauma or skin infections. The patient is started on IV fluids and hydrocortisone, is externally warmed, and is started on a norepinephrine drip. An ECG is performed as seen in Figure A. Which of the following is the most appropriate next step in management? Options: (D) Thyroid stimulating hormone level (A) Free T4 level (C) Thyroid stimulating hormone and free T4 level (E) Triiodothyronine administration (B) Levothyroxine administration",
+        "answer_idx": "B",
+        "answer": "Levothyroxine administration",
+        "options": {
+            "A": "Free T4 level",
+            "B": "Levothyroxine administration",
+            "C": "Thyroid stimulating hormone and free T4 level",
+            "D": "Thyroid stimulating hormone level",
+            "E": "Triiodothyronine administration"
+        },
+        "predicted_answer": "B",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 38614,
+            "completion_tokens": 1935
+        },
+        "time_elapsed": 46.38538599014282
+    },
+    {
         "idx": 90,
         "realidx": 90,
         "question": "A 39-year-old man presents to his doctor for a wellness checkup. He is concerned about a rash that does not seem to be improving. He was recently exposed to his grandfather who has vesicular lesions on his skin and is being treated. He has a family history of skin cancer, colon cancer, and ovarian cancer. The patient has a medical history of asthma and seasonal allergies. His temperature is 98.6\u00b0F (37.0\u00b0C), blood pressure is 137/98 mmHg, pulse is 90/min, respirations are 14/min, and oxygen saturation is 98% on room air. Physical exam reveals the finding in Figure A. Which of the following describes this patient's most likely diagnosis? Options: (E) Viral infection (D) Malignant blood vessel proliferation (A) Benign capillary proliferation (B) Edema of the epidermis (C) Healthy dermatologic development",
@@ -271,6 +502,27 @@
             "completion_tokens": 971
         },
         "time_elapsed": 14.391793251037598
+    },
+    {
+        "idx": 94,
+        "realidx": 94,
+        "question": "A 54-year-old man is brought to the emergency department following a skiing accident. The patient lost control of his skis and collided with a tree. He lost consciousness for about 30 seconds. When he woke up, he was mildly confused but able to ski down the rest of the mountain. The patient initially denied medical treatment but his wife convinced him to be taken by ambulance to the emergency department for evaluation. The paramedics report that at the scene the patient had a Glasgow Coma Score (GCS) of 15. During the ride, he became gradually more somnolent. His medical history is significant for hypertension, hyperlipidemia, coronary artery disease, and a prior transient ischemic attack. His medications include atorvastatin and lisinopril. In the emergency department, his temperature is 97.8\u00b0F (36.6\u00b0C), blood pressure is 141/84 mmHg, pulse is 71/min, and respirations are 16/min. He is difficult to arouse with a GCS of 7. A head CT is performed and can be seen in Figure A. Which of the following is the most likely cause of this patient\u2019s presentation? Options: (B) Damage to the sphenoid bone (A) Damage to the cerebral bridging veins (C) Occlusion of cerebral small penetrating arteries (D) Ruptured cerebral aneurysm (E) Secondary hemorrhage into prior area of infarction",
+        "answer_idx": "B",
+        "answer": "Damage to the sphenoid bone",
+        "options": {
+            "A": "Damage to the cerebral bridging veins",
+            "B": "Damage to the sphenoid bone",
+            "C": "Occlusion of cerebral small penetrating arteries",
+            "D": "Ruptured cerebral aneurysm",
+            "E": "Secondary hemorrhage into prior area of infarction"
+        },
+        "predicted_answer": "B",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 36188,
+            "completion_tokens": 1949
+        },
+        "time_elapsed": 39.17655277252197
     },
     {
         "idx": 95,
@@ -313,6 +565,27 @@
             "completion_tokens": 1086
         },
         "time_elapsed": 15.619642972946167
+    },
+    {
+        "idx": 100,
+        "realidx": 100,
+        "question": "A 55-year-old man presents to the emergency department with worsening dyspnea over the past 48 hours. He recently had a cold that kept him home from work for the past week. He has a past medical history of diabetes, obesity, and hypertension. He had his Achilles tendon repaired 4 weeks ago and he has been less mobile. His temperature is 99.2\u00b0F (37.3\u00b0C), blood pressure is 150/85 mmHg, pulse is 82/min, respirations are 16/min, and oxygen saturation is 100% on room air. Physical exam is notable for dyspnea provoked by walking short distances. Jugular venous distension is noted on exam. The patient\u2019s blood pressure is 130/70 mmHg during inspiration. A bedside echocardiogram demonstrates impaired diastolic filling with normal ventricular contractility. An ECG is performed as seen in Figure A. Which of the following is the most likely diagnosis? Options: (D) Pulmonary embolism (E) Restrictive cardiomyopathy (A) Cardiac tamponade (B) Constrictive pericarditis (C) Myocardial infarction",
+        "answer_idx": "B",
+        "answer": "Constrictive pericarditis",
+        "options": {
+            "A": "Cardiac tamponade",
+            "B": "Constrictive pericarditis",
+            "C": "Myocardial infarction",
+            "D": "Pulmonary embolism",
+            "E": "Restrictive cardiomyopathy"
+        },
+        "predicted_answer": "E",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 38799,
+            "completion_tokens": 1847
+        },
+        "time_elapsed": 46.30791616439819
     },
     {
         "idx": 104,
@@ -483,6 +756,27 @@
         "time_elapsed": 20.7514591217041
     },
     {
+        "idx": 145,
+        "realidx": 145,
+        "question": "A 32-year-old man presents to the emergency department for evaluation of headache. His symptoms started last night and have persisted. He occasionally has migraine headaches, but he has not had a headache like this in the past. He reports associated nausea, vomiting, fevers, and neck pain. He has a medical history of asthma. His temperature is 100.4\u00b0F (38.0\u00b0C), blood pressure is 110/60 mmHg, pulse is 95/min, respirations are 17/min, and oxygen saturation is 98% on room air. On physical exam, he appears uncomfortable. Neurologic exam reveals no focal deficits. There is pain with passive neck flexion. No edema or rashes are noted. Lungs are clear to auscultation bilaterally. Lumbar puncture is performed and CSF results are obtained as shown below. Cerebrospinal fluid (CSF): Cell count: 175/mm^3 RBCs: 0/mm^3 Cl-: 119 mEq/L Glucose: 49 mg/dL Pressure: 150 mmH2O Total protein: 55 mg/dL Based on these results, which of the following is the most appropriate treatment regimen for this patient? Options: (B) Amphotericin and 5-flucytosine (C) Ceftriaxone and vancomycin (A) Acyclovir (E) Supportive care and monitoring (D) Ceftriaxone, vancomycin and steroids",
+        "answer_idx": "E",
+        "answer": "Supportive care and monitoring",
+        "options": {
+            "A": "Acyclovir",
+            "B": "Amphotericin and 5-flucytosine",
+            "C": "Ceftriaxone and vancomycin",
+            "D": "Ceftriaxone, vancomycin and steroids",
+            "E": "Supportive care and monitoring"
+        },
+        "predicted_answer": "C",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 39330,
+            "completion_tokens": 2019
+        },
+        "time_elapsed": 40.928345680236816
+    },
+    {
         "idx": 147,
         "realidx": 147,
         "question": "A 71-year-old woman arrives to clinic with sudden vision loss. She was in her usual state of health until waking up this morning unable to see out of her right eye. She denies pain, but reports her right eye \u201cfeels funny.\u201d The patient\u2019s medical history is significant for a previous myocardial infarction, hypertension, and osteoporosis. Her current medications include aspirin, metoprolol, rosuvastatin, lisinopril, and alendronate. Her temperature is 98\u00b0F (36.7\u00b0C), blood pressure is 145/86 mmHg, pulse is 62/min, and respirations are 12/min with an oxygen saturation of 98% on room air. The patient's pupils are symmetric in size and equally reactive to light with accommodation. A fundoscopic exam of the right eye is shown in Figure A. The left optic fundus is unremarkable. Which of the following is the most likely diagnosis? Options: (D) Retinal detachment (B) Closed angle glaucoma (A) Central retinal artery occlusion (E) Retinal vein occlusion (C) Papilledema",
@@ -609,6 +903,69 @@
         "time_elapsed": 15.990551948547363
     },
     {
+        "idx": 173,
+        "realidx": 173,
+        "question": "A 33-year-old man presents to the emergency department with dizziness. He states he has a constant sensation that the room is spinning. He is now having trouble walking and has been vomiting intermittently. He has no past medical history and takes no medications. His temperature is 98.0\u00b0F (36.7\u00b0C), blood pressure is 122/84 mmHg, pulse is 80/min, respirations are 16/min, and oxygen saturation is 98% on room air. Physical exam reveals a young man who is vomiting. His gait is ataxic and he exhibits rightward nystagmus. His dizziness is constant and unchanged with performance of the Dix-Hallpike maneuver. The head impulse test reveals a corrective saccade and there is no skew deviation. Which of the following is the most appropriate next step in management? Options: (E) Tissue plasminogen activator (D) Prednisone (C) MRI brain (A) CT head (B) Epley maneuver",
+        "answer_idx": "D",
+        "answer": "Prednisone",
+        "options": {
+            "A": "CT head",
+            "B": "Epley maneuver",
+            "C": "MRI brain",
+            "D": "Prednisone",
+            "E": "Tissue plasminogen activator"
+        },
+        "predicted_answer": "D",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 8351,
+            "completion_tokens": 994
+        },
+        "time_elapsed": 21.13789439201355
+    },
+    {
+        "idx": 175,
+        "realidx": 175,
+        "question": "A 70-year-old woman is brought to the emergency department by ambulance. She was found on the floor of her apartment after her neighbor called 911. She is confused and is unable to provide any history, but complains of generalized pain. Her temperature is 99.2\u00b0F (37.3\u00b0C), blood pressure is 129/64 mmHg, pulse is 63/min, respirations are 13/min, and oxygen saturation is 99% on room air. Physical exam reveals, a confused, ill-appearing woman. Lungs are clear to auscultation bilaterally. An electrocardiogram is obtained as shown in Figure A. Dipstick urinalysis is notable for 4+ blood and dark colored urine. Which of the following is the most appropriate next step in management? Options: (C) Insulin, glucose, and IV fluid resuscitation (D) IV fluid resuscitation (E) Sodium polystyrene sulfonate (A) Albuterol and IV fluid resuscitation (B) Calcium gluconate",
+        "answer_idx": "B",
+        "answer": "Calcium gluconate",
+        "options": {
+            "A": "Albuterol and IV fluid resuscitation",
+            "B": "Calcium gluconate",
+            "C": "Insulin, glucose, and IV fluid resuscitation",
+            "D": "IV fluid resuscitation",
+            "E": "Sodium polystyrene sulfonate"
+        },
+        "predicted_answer": "D",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 7590,
+            "completion_tokens": 1251
+        },
+        "time_elapsed": 18.315255641937256
+    },
+    {
+        "idx": 181,
+        "realidx": 181,
+        "question": "A 25-year-old man presents to his primary care provider for a routine appointment. He feels well and has no complaints. His medical and surgical history is significant for the reconstruction of a torn anterior cruciate ligament in his right knee. His family history is significant for a mother with \u201cthyroid problems\u201d and a father with coronary artery disease. The patient is an information technology specialist at a local company. He is sexually active with men. His temperature is 98.6\u00b0F (37.0\u00b0C), blood pressure is 124/82 mmHg, pulse is 71/min, and respirations are 12/min. On physical exam, the patient is tall and slender with a BMI of 21 kg/m2. A single nodule can be palpated on the patient\u2019s thyroid. He has palpable cervical lymphadenopathy. On cardiac exam, he has a normal S1/S2 with no murmurs, rubs, or gallops, and his lungs are clear bilaterally. His abdomen is soft and non-tender without hepatosplenomegaly. A physical exam of the perioral region can be seen in Figure A. Which of the following additional findings is most likely to be found in this patient? Options: (E) Positive fecal occult blood test (D) Fasting hypoglycemia (A) Elevated plasma metanephrines (C) Elevated serum prolactin level (B) Elevated serum calcium level",
+        "answer_idx": "A",
+        "answer": "Elevated plasma metanephrines",
+        "options": {
+            "A": "Elevated plasma metanephrines",
+            "B": "Elevated serum calcium level",
+            "C": "Elevated serum prolactin level",
+            "D": "Fasting hypoglycemia",
+            "E": "Positive fecal occult blood test"
+        },
+        "predicted_answer": "A",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 39846,
+            "completion_tokens": 2339
+        },
+        "time_elapsed": 53.060887575149536
+    },
+    {
         "idx": 197,
         "realidx": 197,
         "question": "A 55-year-old man presents to the emergency department with chest pressure and diaphoresis. His symptoms started at work when he was lifting boxes. He states that he currently feels crushing pressure over his chest. He is given aspirin and an ECG is performed in triage, as seen in Figure A. His past medical history is notable for diabetes and obesity. He has smoked 1 pack of cigarettes per day for the past 30 years. His temperature is 97.9\u00b0F (36.6\u00b0C), blood pressure is 155/99 mmHg, pulse is 110/min, respirations are 22/min, and oxygen saturation is 98% on room air. Physical exam reveals an uncomfortable, diaphoretic man. His heart and breath sounds are unremarkable. A repeat ECG in the emergency department is performed, also seen in Figure A. The patient\u2019s chest pain is worse when the ECG in the emergency department is taken, compared to the one taken in triage. He is given nitroglycerin, with minimal improvement in his symptoms. A troponin level is drawn. Which of the following is the most appropriate next step in management? Options: (B) Chest radiograph (D) Heparin (A) Cardiac catheterization (E) Repeat ECG in 10 minutes (C) CK-MB level",
@@ -649,6 +1006,27 @@
             "completion_tokens": 1045
         },
         "time_elapsed": 28.084718227386475
+    },
+    {
+        "idx": 204,
+        "realidx": 204,
+        "question": "A 27-year-old man presents to the emergency department with altered mental status. He was running a marathon but became confused halfway through the race. He arrives unable to coherently answer questions and is not sure where he is. He has a history of a seizure disorder. His temperature is 105\u00b0F (40.6\u00b0C), blood pressure is 116/68 mmHg, pulse is 167/min, respirations are 29/min, and oxygen saturation is 99% on room air. Physical exam reveals a confused man who is moving all 4 extremities and is protecting his airway. During the exam, he develops a tonic-clonic seizure, which lasts 1 minute and then terminates on its own. The patient is given intravenous fluids, and basic laboratory studies are drawn and pending. A urine dipstick is positive for red blood cells. Which of the following is most likely to be seen on laboratory testing? Options: (B) Hyperphosphatemia (E) Hyponatremia (A) Hyperkalemia (D) Hypocalcemia (C) Hyperuricemia",
+        "answer_idx": "D",
+        "answer": "Hypocalcemia",
+        "options": {
+            "A": "Hyperkalemia",
+            "B": "Hyperphosphatemia",
+            "C": "Hyperuricemia",
+            "D": "Hypocalcemia",
+            "E": "Hyponatremia"
+        },
+        "predicted_answer": "A",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 37430,
+            "completion_tokens": 2110
+        },
+        "time_elapsed": 43.79074835777283
     },
     {
         "idx": 219,
@@ -819,6 +1197,27 @@
         "time_elapsed": 51.658270835876465
     },
     {
+        "idx": 244,
+        "realidx": 244,
+        "question": "A 57-year-old man presents to the emergency department with several days of malaise, weakness, and night sweats. Today, he experienced a headache with blurry vision, thus prompting his presentation. The patient has a history of diabetes and is followed closely by an endocrinologist. Otherwise, he has lost 10 pounds over the past month. His temperature is 100\u00b0F (37.8\u00b0C), blood pressure is 122/90 mmHg, pulse is 84/min, respirations are 16/min, and oxygen saturation is 99% on room air. Physical exam is notable for a thin man but is otherwise unremarkable. His visual acuity is 20/100 in both eyes, though he says that he normally has 20/20 vision. His gait is mildly ataxic as well, but his neurological exam is otherwise nonfocal. Laboratory studies are ordered as seen below.\n\nHemoglobin: 10 g/dL\nHematocrit: 31%\nLeukocyte count: 57,500/mm^3 with 35% blasts\nPlatelet count: 109,000/mm^3\n\nSerum:\nNa+: 139 mEq/L\nCl-: 100 mEq/L\nK+: 4.1 Eq/L\nHCO3-: 22 mEq/L\nBUN: 20 mg/dL\nGlucose: 99 mg/dL\nCreatinine: 1.1 mg/dL\nCalcium: 10.0 mEq/L\n\nWhich of the following is the most likely diagnosis? Options: (B) Acute myelogenous leukemia (A) Acute lymphoblastic leukemia (C) Chronic lymphocytic leukemia (D) Chronic myelogenous leukemia (E) Multiple myeloma",
+        "answer_idx": "D",
+        "answer": "Chronic myelogenous leukemia",
+        "options": {
+            "A": "Acute lymphoblastic leukemia",
+            "B": "Acute myelogenous leukemia",
+            "C": "Chronic lymphocytic leukemia",
+            "D": "Chronic myelogenous leukemia",
+            "E": "Multiple myeloma"
+        },
+        "predicted_answer": "B",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 7697,
+            "completion_tokens": 1053
+        },
+        "time_elapsed": 12.184555292129517
+    },
+    {
         "idx": 252,
         "realidx": 252,
         "question": "A 33-year-old man presents to the emergency department after slamming his finger in the car door 5 hours ago. He initially experienced pain which is currently well controlled with acetaminophen. The patient is otherwise healthy and does not take any medications. His temperature is 98.5\u00b0F (36.9\u00b0C), blood pressure is 123/79 mmHg, pulse is 90/min, respirations are 11/min, and oxygen saturation is 97% on room air. Physical exam is notable for the finding in Figure A. A radiograph of the affected digits shows a smooth cortex without disruption of the bone. Which of the following is the most appropriate management for this patient? Options: (A) Excision and histological examination (D) Operative repair (B) Fingernail removal (E) Trephination (C) Observation",
@@ -838,6 +1237,27 @@
             "completion_tokens": 981
         },
         "time_elapsed": 13.534098386764526
+    },
+    {
+        "idx": 257,
+        "realidx": 257,
+        "question": "A 26-year-old medical student presents to occupational health after sustaining a needlestick injury. She was drawing blood from an HIV-positive patient when she stuck herself percutaneously while capping the needle. She immediately washed the puncture wound with saline. The medical student has had a negative HIV serology from the beginning of medical school 2 years ago. She is monogamous with one male partner and denies any intravenous drug use. The source patient was recently diagnosed with HIV and has a CD4 count of 550 cells/\u00b5L. His most recent viral load is 1,800,000 copies/mL, and he was started on HAART 3 days ago. Which of the following is the most appropriate next step in management? Options: (D) Repeat HIV serology and initiate triple antiretroviral therapy if positive (A) Immediately initiate triple antiretroviral therapy (C) Repeat HIV serology and initiate triple antiretroviral therapy if negative (B) Perform genotype testing on source patient and initiate antiretroviral therapy tailored to results (E) Repeat HIV serology and initiate triple antiretroviral therapy immediately",
+        "answer_idx": "E",
+        "answer": "Repeat HIV serology and initiate triple antiretroviral therapy immediately",
+        "options": {
+            "A": "Immediately initiate triple antiretroviral therapy",
+            "B": "Perform genotype testing on source patient and initiate antiretroviral therapy tailored to results",
+            "C": "Repeat HIV serology and initiate triple antiretroviral therapy if negative",
+            "D": "Repeat HIV serology and initiate triple antiretroviral therapy if positive",
+            "E": "Repeat HIV serology and initiate triple antiretroviral therapy immediately"
+        },
+        "predicted_answer": "A",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 7993,
+            "completion_tokens": 978
+        },
+        "time_elapsed": 17.090181589126587
     },
     {
         "idx": 264,
@@ -882,6 +1302,27 @@
         "time_elapsed": 17.96182131767273
     },
     {
+        "idx": 274,
+        "realidx": 274,
+        "question": "A 25-year-old woman presents to her primary care physician with joint and muscle pain. She has a general aching/pain in her joints that lasts all day. The pain is constant and is not relieved by rest or activity. She also has pain in her hands at times and occasionally notices trouble swallowing when she is eating. She has a medical history of anxiety and is not currently taking any medications. Her temperature is 98.6\u00b0F (37\u00b0C), blood pressure is 115/72 mmHg, pulse is 74/min, and respirations are 11/min. On physical exam, the patient is a healthy young woman with a sunburn. Her hands are mildly edematous with the findings in Figure A. Laboratory values are below:\n\nSerum:\nNa+: 145 mEq/L\nK+: 4.4 mEq/L\nCl-: 100 mEq/L\nHCO3-: 24 mEq/L\nBUN: 9 mg/dL\nGlucose: 70 mg/dL\nCreatinine: .7 mg/dL\nCa2+: 10 mg/dL\nMg2+: 1.8 mEq/L\n\nWhich of the following antibodies is most likely to aid in making the diagnosis in this patient? Options: (B) Anti-IgG Fc region (E) Anti-Ro (C) Anti-nuclear antibody (D) Anti-ribonuleoprotein (A) Anti-dsDNA",
+        "answer_idx": "D",
+        "answer": "Anti-ribonuleoprotein",
+        "options": {
+            "A": "Anti-dsDNA",
+            "B": "Anti-IgG Fc region",
+            "C": "Anti-nuclear antibody",
+            "D": "Anti-ribonuleoprotein",
+            "E": "Anti-Ro"
+        },
+        "predicted_answer": "D",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 7543,
+            "completion_tokens": 1180
+        },
+        "time_elapsed": 15.59266996383667
+    },
+    {
         "idx": 275,
         "realidx": 275,
         "question": "A 32-year-old man presents to the emergency department for evaluation of headache. His symptoms started last night and have persisted. He occasionally has migraine headaches, but he has not had a headache like this in the past. He reports associated nausea, vomiting, fevers, and neck pain. He has a medical history of asthma. His temperature is 100.4\u00b0F (38.0\u00b0C), blood pressure is 110/60 mmHg, pulse is 95/min, respirations are 17/min, and oxygen saturation is 98% on room air. On physical exam, he appears uncomfortable. Neurologic exam reveals no focal deficits. There is pain with passive neck flexion. No edema or rashes are noted. Lungs are clear to auscultation bilaterally. Lumbar puncture is performed and CSF results are obtained as shown below. Cerebrospinal fluid (CSF): Cell count: 175/mm^3 RBCs: 0/mm^3 Cl-: 119 mEq/L Glucose: 49 mg/dL Pressure: 150 mmH2O Total protein: 55 mg/dL Based on these results, which of the following is the most appropriate treatment regimen for this patient? Options: (B) Amphotericin and 5-flucytosine (A) Acyclovir (C) Ceftriaxone and vancomycin (D) Ceftriaxone, vancomycin and steroids (E) Supportive care and monitoring",
@@ -924,6 +1365,48 @@
         "time_elapsed": 19.65579581260681
     },
     {
+        "idx": 279,
+        "realidx": 279,
+        "question": "A 31-year-old man presents to the emergency department for fever, malaise, and cough. For the last week, his cough has been progressively worsening, and he has been noticing blood in his sputum. He denies any recent travel or sick contacts and infrequently smokes cigarettes. Approximately 5 weeks ago, he presented with similar symptoms and was found to have a right upper lobe lung infiltrate, a CD4 count of 40/mm^3, and an HIV viral load of 115,000 copies/mL. He was appropriately treated and discharged home. Four weeks after initiation of treatment, his CD4 count was over 400/mm^3 and HIV viral load was negligible. His temperature today is 102\u00b0F (38.9\u00b0C), blood pressure is 130/90 mmHg, pulse is 100/min, and respirations are 20/min. A radiograph of the chest demonstrates new nodules in the left upper lobe and hilar adenopathy. Which of the following is the most appropriate next step in management? Options: (D) Obtain a D-dimer level (C) Discontinue antimicrobial treatment (B) Determine drug sensitivities against the patient\u2019s pulmonary infection (E) Start high-dose glucocorticoid treatment and discontinue antiretroviral therapy (A) Continue current anti-retroviral treatment, antimicrobial, and anti-tuberculoid therapies",
+        "answer_idx": "A",
+        "answer": "Continue current anti-retroviral treatment, antimicrobial, and anti-tuberculoid therapies",
+        "options": {
+            "A": "Continue current anti-retroviral treatment, antimicrobial, and anti-tuberculoid therapies",
+            "B": "Determine drug sensitivities against the patient\u2019s pulmonary infection",
+            "C": "Discontinue antimicrobial treatment",
+            "D": "Obtain a D-dimer level",
+            "E": "Start high-dose glucocorticoid treatment and discontinue antiretroviral therapy"
+        },
+        "predicted_answer": "A",
+        "difficulty": "advanced",
+        "token_usage": {
+            "prompt_tokens": 19360,
+            "completion_tokens": 2156
+        },
+        "time_elapsed": 155.4620921611786
+    },
+    {
+        "idx": 280,
+        "realidx": 280,
+        "question": "A 57-year-old woman presents to her primary care physician with weakness for the past 6 months with symptoms that have worsened recently. She feels fatigued, depressed, and has gained 10 pounds which she attributes to feeling too weak to go to the gym. She was recently treated for an ear infection with an antibiotic which she completed 3 weeks ago, and experienced a rash which she believes was an allergic reaction to her treatment. The patient has a medical history of diabetes mellitus that is well-controlled with insulin and metformin. She has been admitted multiple times for hypoglycemia secondary to missing meals. Her temperature is 99.5\u00b0F (37.5\u00b0C), blood pressure is 127/68 mmHg, pulse is 80/min, respirations are 17/min, and oxygen saturation is 98% on room air. Physical exam is notable for 2/5 strength in the patient's upper and lower extremities, sparse fine hair on her body, and a rash on her face and arms. Laboratory values are ordered as seen below. Serum: Na+: 139 mEq/L K+: 3.3 mEq/L Cl-: 100 mEq/L HCO3-: 25 mEq/L BUN: 20 mg/dL Glucose: 70 mg/dL Creatinine: 1.1 mg/dL Ca2+: 10.2 mg/dL AST: 12 U/L ALT: 10 U/L A muscle biopsy is obtained as seen in Figure A. Which of the following is the most likely explanation for this patient's presentation? Options: (D) Inclusion body myositis (C) Hypothyroidism (A) Dermatomyositis (E) Polymyositis (B) Hypokalemia",
+        "answer_idx": "D",
+        "answer": "Inclusion body myositis",
+        "options": {
+            "A": "Dermatomyositis",
+            "B": "Hypokalemia",
+            "C": "Hypothyroidism",
+            "D": "Inclusion body myositis",
+            "E": "Polymyositis"
+        },
+        "predicted_answer": "A",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 71274,
+            "completion_tokens": 2532
+        },
+        "time_elapsed": 60.18963289260864
+    },
+    {
         "idx": 284,
         "realidx": 284,
         "question": "A 24-year-old man presents to the emergency department with abdominal pain, nausea, and vomiting. The symptoms began towards the end of running a marathon and persisted after finishing the race. The patient is otherwise healthy and has no other medical problems. His temperature is 98.0\u00b0F (36.7\u00b0C), blood pressure is 105/71 mmHg, pulse is 113/min, respirations are 19/min, and oxygen saturation is 98% on room air. Physical exam reveals a distended and tender abdomen. A radiograph is performed as seen in Figure A. Which of the following is the most likely diagnosis? Options: (D) Sigmoid volvulus (B) Ileus (E) Small bowel obstruction (A) Cecal volvulus (C) Ogilvie syndrome",
@@ -943,6 +1426,48 @@
             "completion_tokens": 1077
         },
         "time_elapsed": 14.984112977981567
+    },
+    {
+        "idx": 290,
+        "realidx": 290,
+        "question": "A 45-year-old African American woman presents to her primary care physician for not feeling well. She states she has had a cough for the past week. She also has abdominal pain and trouble focusing that has been worsening and has lost 5 pounds recently. Her gastroesophageal reflux disease (GERD) has been poorly controlled recently. The patient is a non-smoker and has a history of GERD for which she takes antacids. Her temperature is 98.6\u00b0F (37\u00b0C), blood pressure is 115/71 mmHg, pulse is 72/min, and respirations are 12/min. A physical exam is within normal limits. Laboratory studies are ordered and are below:\n\nSerum:\nNa+: 139 mEq/L\nK+: 4.1 mEq/L\nCl-: 101 mEq/L\nHCO3-: 24 mEq/L\nUrea nitrogen: 12 mg/dL\nGlucose: 70 mg/dL\nCreatinine: 0.9 mg/dL\nCa2+: 12.5 mg/dL\nAlkaline phosphatase: 150 U/L\nPhosphorus: 2.0 mg/dL\n\nUrine:\nColor: amber\nNitrites: negative\nSodium: 5 mmol/24 hours\nRed blood cells: 0/hpf\n\nWhich of the following is the most likely explanation of this patient's current presentation? Options: (E) Viral illness (A) Antacid overuse (D) Malignancy (C) Increased parathyroid hormone (B) Increased 1,25-dihydroxyvitamin D",
+        "answer_idx": "C",
+        "answer": "Increased parathyroid hormone",
+        "options": {
+            "A": "Antacid overuse",
+            "B": "Increased 1,25-dihydroxyvitamin D",
+            "C": "Increased parathyroid hormone",
+            "D": "Malignancy",
+            "E": "Viral illness"
+        },
+        "predicted_answer": "B",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 488492,
+            "completion_tokens": 8759
+        },
+        "time_elapsed": 152.44856309890747
+    },
+    {
+        "idx": 293,
+        "realidx": 293,
+        "question": "A 68-year-old woman presents to her primary care provider for dizziness. She often feels lightheaded and like she may \u201cpass out\u201d but never actually loses consciousness. She denies dyspnea on exertion or orthopnea. The patient had a myocardial infarction 6 months ago, and she now has multiple drug-eluting stents. Her ECG upon discharge from that hospitalization was normal. The patient has been taking all of her medications as instructed. Her medical history is otherwise significant for rheumatoid arthritis and migraines. Her home medications include methotrexate, atorvastatin, clopidogrel, and aspirin. Her temperature is 98.6\u00b0F (37\u00b0C), blood pressure is 118/75 mmHg, pulse is 92/min, and respirations are 12/min. On physical exam, she has an irregular heartbeat with normal cardiac sounds. Her abdomen is non-distended and she has mild lower extremity edema. Her current ECG can be seen in Figure A. Which component of the cardiac conduction system is most likely affected in this patient? Options: (B) Bundle branches (A) Atrioventricular node (D) Purkinje fibers (E) Sinoatrial node (C) Bundle of His",
+        "answer_idx": "A",
+        "answer": "Atrioventricular node",
+        "options": {
+            "A": "Atrioventricular node",
+            "B": "Bundle branches",
+            "C": "Bundle of His",
+            "D": "Purkinje fibers",
+            "E": "Sinoatrial node"
+        },
+        "predicted_answer": "A",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 111226,
+            "completion_tokens": 3554
+        },
+        "time_elapsed": 72.62680864334106
     },
     {
         "idx": 294,

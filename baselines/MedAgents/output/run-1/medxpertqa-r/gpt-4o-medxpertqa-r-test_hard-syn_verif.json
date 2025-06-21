@@ -960,6 +960,30 @@
         "time_elapsed": 37.572965145111084
     },
     {
+        "id": 40,
+        "realidx": 40,
+        "question": "A 71-year-old male with chronic kidney disease (baseline creatinine 2.0 mg/dL), hypertension, and diabetes presents to emergency care with headache and visual disturbances. He reports non-compliance with antihypertensive medications for the past two weeks. Initial assessment reveals:\n- Heart rate: 90 beats/minute\n- Blood pressure: 200/120 mm Hg\n- Oxygen saturation: 98% on room air\n- Current creatinine: 3.0 mg/dL\n\nWhich antihypertensive medication would be most appropriate for this patient's condition?\nAnswer Choices: (A) Enalapril (B) Metoprolol (C) Nicardipine (D) Nitroprusside (E) Clevidipine (F) Labetalol (G) Hydralazine (H) Amlodipine (I) Nitroglycerin (J) Fenoldopam?",
+        "options": {
+            "A": "Enalapril",
+            "B": "Metoprolol",
+            "C": "Nicardipine",
+            "D": "Nitroprusside",
+            "E": "Clevidipine",
+            "F": "Labetalol",
+            "G": "Hydralazine",
+            "H": "Amlodipine",
+            "I": "Nitroglycerin",
+            "J": "Fenoldopam"
+        },
+        "predicted_answer": "C",
+        "answer_idx": "J",
+        "token_usage": {
+            "prompt_tokens": 19748,
+            "completion_tokens": 4370
+        },
+        "time_elapsed": 43.53798174858093
+    },
+    {
         "id": 41,
         "realidx": 41,
         "question": "A 52-year-old African American male presents to his primary care physician reporting leg swelling that started approximately two weeks ago without any identifiable trigger. He also mentions joint pain, headaches, frothy urine, and tingling in his fingers and toes, though he does not believe these symptoms are related to the swelling. He denies shortness of breath, back pain, or skull pain. His medical history includes well-controlled rheumatoid arthritis, diabetes, and hypertension. On physical examination, there is 3+ pitting edema in both legs. A chest radiograph shows mild cardiac enlargement. Urinalysis reveals 3+ proteinuria and casts with a cross-like appearance under polarized light. Renal biopsy demonstrates a characteristic finding visible only under polarized light. Which of the following is most associated with the likely cause of this patient\u2019s edema?\nAnswer Choices: (A) Elevated levels of IL-6 (B) Elevated levels of hemoglobin A1c (C) Antibodies to phospholipase A2 receptor (D) Increased serum TNF-alpha levels (E) Abnormally shaped red blood cells (F) Elevated serum complement levels (G) Decreased serum albumin with normal globulins (H) Anti-nuclear antibodies with homogeneous pattern (I) Altered kappa to lambda ratio (J) Elevated rheumatoid factor titers?",
@@ -1270,6 +1294,54 @@
             "completion_tokens": 5318
         },
         "time_elapsed": 66.66156935691833
+    },
+    {
+        "id": 54,
+        "realidx": 54,
+        "question": "A 68-year-old man with a decade-long history of COPD presents with worsening chronic cough producing sputum and increasing shortness of breath. He denies any changes in the appearance of his phlegm. Currently, he is unable to climb a single flight of stairs without experiencing severe dyspnea. His beta natriuretic peptide (BNP) level is normal, and a transthoracic echocardiogram from three months ago shows no change, with an ejection fraction of 30%. Which of the following is the most appropriate treatment?\nAnswer Choices: (A) Start azithromycin and observe for 72 hours (B) Start furosemide and monitor daily weights (C) Start inhaled corticosteroids (D) Add tiotropium to current regimen (E) Add oral prednisone for 5 days (F) Add a long-acting beta-agonist (LABA) (G) Initiate pulmonary rehabilitation program (H) Initiate non-invasive positive pressure ventilation (I) Increase dose of Ipratropium and albuterol and observe for 72 hours (J) Start levofloxacin and observe for 72 hours?",
+        "options": {
+            "A": "Start azithromycin and observe for 72 hours",
+            "B": "Start furosemide and monitor daily weights",
+            "C": "Start inhaled corticosteroids",
+            "D": "Add tiotropium to current regimen",
+            "E": "Add oral prednisone for 5 days",
+            "F": "Add a long-acting beta-agonist (LABA)",
+            "G": "Initiate pulmonary rehabilitation program",
+            "H": "Initiate non-invasive positive pressure ventilation",
+            "I": "Increase dose of Ipratropium and albuterol and observe for 72 hours",
+            "J": "Start levofloxacin and observe for 72 hours"
+        },
+        "predicted_answer": "E",
+        "answer_idx": "J",
+        "token_usage": {
+            "prompt_tokens": 36285,
+            "completion_tokens": 5826
+        },
+        "time_elapsed": 91.52241396903992
+    },
+    {
+        "id": 55,
+        "realidx": 55,
+        "question": "A 33-year-old male construction worker is brought to the emergency department with acute confusion after being found unconscious at his worksite. His medical history includes seizure disorder and schizophrenia, for which he takes haloperidol. He underwent an appendectomy two months ago. On examination, his vital signs show: temperature 105\u00b0F (40.6\u00b0C), blood pressure 120/84 mmHg, heart rate 150/min, respiratory rate 19/min, and oxygen saturation 99% on room air. The patient is confused and non-communicative, with sweat-soaked clothing. While he shows no clear focal neurologic deficits, he lacks purposeful movement of his extremities. What is the most likely diagnosis?\nAnswer Choices: (A) Anticholinergic toxicity (B) Exertional heat stroke (C) Malignant hyperthermia (D) Neuroleptic malignant syndrome (E) Central nervous system infection (F) Drug-induced hyperthermia (G) Septic shock (H) Nonexertional heat stroke (I) Thyroid storm (J) Status epilepticus?",
+        "options": {
+            "A": "Anticholinergic toxicity",
+            "B": "Exertional heat stroke",
+            "C": "Malignant hyperthermia",
+            "D": "Neuroleptic malignant syndrome",
+            "E": "Central nervous system infection",
+            "F": "Drug-induced hyperthermia",
+            "G": "Septic shock",
+            "H": "Nonexertional heat stroke",
+            "I": "Thyroid storm",
+            "J": "Status epilepticus"
+        },
+        "predicted_answer": "D",
+        "answer_idx": "B",
+        "token_usage": {
+            "prompt_tokens": 18170,
+            "completion_tokens": 3649
+        },
+        "time_elapsed": 41.01431608200073
     },
     {
         "id": 56,

@@ -280,6 +280,46 @@
         "time_elapsed": 11.038738250732422
     },
     {
+        "idx": 207,
+        "realidx": 207,
+        "question": "Proprioceptive nerve endings in synovial joints are located in Options: (A) articular cartilage and synovial membrane. (D) ligaments and articular discs. (C) capsule and ligaments. (B) synovial membrane and capsule.",
+        "answer_idx": "D",
+        "answer": "ligaments and articular discs.",
+        "options": {
+            "A": "articular cartilage and synovial membrane.",
+            "B": "synovial membrane and capsule.",
+            "C": "capsule and ligaments.",
+            "D": "ligaments and articular discs."
+        },
+        "predicted_answer": "C",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 5153,
+            "completion_tokens": 554
+        },
+        "time_elapsed": 11.51840877532959
+    },
+    {
+        "idx": 229,
+        "realidx": 229,
+        "question": "During swallowing the Options: (D) gag reflex is suspended. (A) auditory tube opens. (B) cricopharyngeus muscle contracts. (C) rima glottis opens.",
+        "answer_idx": "A",
+        "answer": "auditory tube opens.",
+        "options": {
+            "A": "auditory tube opens.",
+            "B": "cricopharyngeus muscle contracts.",
+            "C": "rima glottis opens.",
+            "D": "gag reflex is suspended."
+        },
+        "predicted_answer": "A",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 847080,
+            "completion_tokens": 16175
+        },
+        "time_elapsed": 261.05585765838623
+    },
+    {
         "idx": 491,
         "realidx": 491,
         "question": "In what situation are closed pouches applied? Options: (D) The patient has a urostomy. (B) The patient has a colostomy. (A) The patient has a semi-formed or liquid output. (C) In the immediate post-operative period.",
@@ -418,6 +458,26 @@
             "completion_tokens": 473
         },
         "time_elapsed": 10.330029487609863
+    },
+    {
+        "idx": 552,
+        "realidx": 552,
+        "question": "In hypovolaemic shock, what percentage of blood can be lost before it is reflected in changes in heart rate and blood pressure? Options: (A) 5% (B) 10% (D) 30% (C) 20%",
+        "answer_idx": "D",
+        "answer": "30%",
+        "options": {
+            "A": "5%",
+            "B": "10%",
+            "C": "20%",
+            "D": "30%"
+        },
+        "predicted_answer": "C",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 5499,
+            "completion_tokens": 601
+        },
+        "time_elapsed": 12.883778810501099
     },
     {
         "idx": 568,
@@ -778,6 +838,26 @@
             "completion_tokens": 589
         },
         "time_elapsed": 12.93898868560791
+    },
+    {
+        "idx": 1210,
+        "realidx": 1210,
+        "question": "A patient comes into the ER looking extremely agitated. They are acting aggressive, and claiming they need medication or \u201cbad things will happen\u201d. What is the likely state of this patient\u2019s dopamine system? Options: (A) There is decreased dopamine in the synaptic cleft. (B) There are decreased dopamine receptors on the post-synaptic membrane. (C) There is cell death in the areas with high dopamine cells. (D) There is seizure-like activity in the dopamine brain areas.",
+        "answer_idx": "B",
+        "answer": "There are decreased dopamine receptors on the post-synaptic membrane.",
+        "options": {
+            "A": "There is decreased dopamine in the synaptic cleft.",
+            "B": "There are decreased dopamine receptors on the post-synaptic membrane.",
+            "C": "There is cell death in the areas with high dopamine cells.",
+            "D": "There is seizure-like activity in the dopamine brain areas."
+        },
+        "predicted_answer": "D",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 48825,
+            "completion_tokens": 2088
+        },
+        "time_elapsed": 61.478923082351685
     },
     {
         "idx": 1211,

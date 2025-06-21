@@ -228,6 +228,108 @@
         "time_elapsed": 11.443936109542847
     },
     {
+        "idx": 6039,
+        "realidx": 6039,
+        "question": "A 78-year-old male presents to the office\u00a0with the complaint of severe neck pain. He rates the pain as a 7\u00a0on a scale of 0 to 10 scale. He denies any trauma but reports that he had been doing a lot of painting over the past week. He denies any radicular pain or numbness. Cervical range of motion is moderately limited in all fields. He is treated with articulatory springing technique. Four hours later the physician receives a call from the local emergency department, where the patient presented confused, nauseated, and vertiginous. The physician may be found liable if Options: (J) the motion barrier was met with a vectored force from the direction of ease (F) the patient was not properly instructed on aftercare following the treatment (B) the treatment was performed without first conducting a thorough physical examination (C) the treatment was performed without prior consent from the patient (D) the physician failed to recognize the patient's age as a risk factor for complications (A) the neck was treated in simultaneous hyperrotation and extension (E) the patient was previously treated for osteoarthritis of the cervical spine (I) the motion barrier was articulated more than 3 times (G) the physician did not ask about any pre-existing conditions before treatment (H) the patient was not advised of potential risks before the treatment",
+        "answer_idx": "A",
+        "answer": "the neck was treated in simultaneous hyperrotation and extension",
+        "options": {
+            "A": "the neck was treated in simultaneous hyperrotation and extension",
+            "B": "the treatment was performed without first conducting a thorough physical examination",
+            "C": "the treatment was performed without prior consent from the patient",
+            "D": "the physician failed to recognize the patient's age as a risk factor for complications",
+            "E": "the patient was previously treated for osteoarthritis of the cervical spine",
+            "F": "the patient was not properly instructed on aftercare following the treatment",
+            "G": "the physician did not ask about any pre-existing conditions before treatment",
+            "H": "the patient was not advised of potential risks before the treatment",
+            "I": "the motion barrier was articulated more than 3 times",
+            "J": "the motion barrier was met with a vectored force from the direction of ease"
+        },
+        "predicted_answer": "D",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 31172,
+            "completion_tokens": 1982
+        },
+        "time_elapsed": 50.45764636993408
+    },
+    {
+        "idx": 6042,
+        "realidx": 6042,
+        "question": "A 25-year-old man is brought to the emergency department because of a 6-day history of fever, severe muscle pain, and diffuse, painful swelling of his neck, underarms, and groin area. The symptoms began after returning from a camping trip in New Mexico. He appears ill and lethargic and can barely answer questions. His temperature is 39.2\u00b0C (102.5\u00b0F), pulse is 120/min, respirations are 22/min, and blood pressure is 110/70 mm Hg. Physical examination shows generalized scattered black maculae. Examination of the right upper extremity shows an erythematous, solid, tender mass on the underside of the upper extremity just above the elbow; the mass is draining blood and necrotic material. The most effective antibiotic for this patient\u2019s disorder will interfere with which of the following cellular processes or enzymes? Options: (J) Phospholipase function (H) Cell wall synthesis (G) RNA polymerase activity (F) Lipid synthesis (B) Ribosomal assembly (D) Glucuronosyltransferase (I) Proteasomal degradation (C) Mitochondrial ATP synthesis (E) Topoisomerase II activity (A) DNA helicase",
+        "answer_idx": "B",
+        "answer": "Ribosomal assembly",
+        "options": {
+            "A": "DNA helicase",
+            "B": "Ribosomal assembly",
+            "C": "Mitochondrial ATP synthesis",
+            "D": "Glucuronosyltransferase",
+            "E": "Topoisomerase II activity",
+            "F": "Lipid synthesis",
+            "G": "RNA polymerase activity",
+            "H": "Cell wall synthesis",
+            "I": "Proteasomal degradation",
+            "J": "Phospholipase function"
+        },
+        "predicted_answer": "B",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 5909,
+            "completion_tokens": 820
+        },
+        "time_elapsed": 10.296615839004517
+    },
+    {
+        "idx": 6045,
+        "realidx": 6045,
+        "question": "A 57-year-old man comes to the emergency department because of cramping in his hands and feet and numbness and tingling around his lips and in his fingers; these symptoms occurred intermittently for 6 months but have been progressively severe during the past 2 weeks. He also has had a 13-kg (30-lb) weight loss and bulky, foul-smelling stools that do not flush easily. He has a 10-year history of drinking 8 to 10 beers daily. He has been hospitalized twice for severe abdominal pain 4 and 6 years ago. His pulse is 80/min, and blood pressure is 105/65 mm Hg. He appears cachectic and chronically ill. The abdomen is nontender. Deep tendon reflexes are 4+ bilaterally. Chvostek and Trousseau signs are present. His serum calcium concentration is 6.5 mg/dL. Which of the following is the most likely diagnosis? Options: (G) Alcohol Withdrawal Syndrome (F) Hyperparathyroidism (A) Hypercalcemia (H) Pernicious Anemia (E) Vitamin D deficiency (B) Hypokalemia (D) Chronic Pancreatitis (C) Osteomalacia",
+        "answer_idx": "E",
+        "answer": "Vitamin D deficiency",
+        "options": {
+            "A": "Hypercalcemia",
+            "B": "Hypokalemia",
+            "C": "Osteomalacia",
+            "D": "Chronic Pancreatitis",
+            "E": "Vitamin D deficiency",
+            "F": "Hyperparathyroidism",
+            "G": "Alcohol Withdrawal Syndrome",
+            "H": "Pernicious Anemia"
+        },
+        "predicted_answer": "D",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 32625,
+            "completion_tokens": 2430
+        },
+        "time_elapsed": 54.474695920944214
+    },
+    {
+        "idx": 6049,
+        "realidx": 6049,
+        "question": "What proportion of vegans is likely to be deficient in vitamin B12?\n Options: (A) 66% (F) 75% (E) 10% (J) 32% (H) 20% (I) 5% (C) 3% (B) 50% (D) 85% (G) 15%",
+        "answer_idx": "J",
+        "answer": "32%",
+        "options": {
+            "A": "66%",
+            "B": "50%",
+            "C": "3%",
+            "D": "85%",
+            "E": "10%",
+            "F": "75%",
+            "G": "15%",
+            "H": "20%",
+            "I": "5%",
+            "J": "32%"
+        },
+        "predicted_answer": "B",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 5476,
+            "completion_tokens": 651
+        },
+        "time_elapsed": 9.990347623825073
+    },
+    {
         "idx": 6050,
         "realidx": 6050,
         "question": "Which of the following is a function of biotin?\n Options: (I) Carboxylation of pyruvate to oxaloacetate (D) Synthesis of purine nucleotides (J) Synthesis of methylene tetrahydrofolate (C) Synthesis of methionine from homocysteine (A) Oxidation of glucose to carbon dioxide and water (F) Synthesis of fatty acids from acetyl-CoA (G) Conversion of phenylalanine to tyrosine (H) Conversion of glucose to glycogen (E) Decarboxylation of amino acids to form amine neurotransmitters (B) Conversion of pyruvate to lactate",
@@ -379,6 +481,83 @@
         "time_elapsed": 45.43317222595215
     },
     {
+        "idx": 6061,
+        "realidx": 6061,
+        "question": "Which of these factors increases the risk for lung cancer?\n Options: (E) Lack of physical activity (B) High fiber diet (J) Drinking green tea (A) Saturated fat (H) Obesity (C) Eating citrus fruits (G) Vitamin D deficiency (F) Low protein intake (I) High dose \u00df-carotene supplements (D) Alcohol",
+        "answer_idx": "I",
+        "answer": "High dose \u00df-carotene supplements",
+        "options": {
+            "A": "Saturated fat",
+            "B": "High fiber diet",
+            "C": "Eating citrus fruits",
+            "D": "Alcohol",
+            "E": "Lack of physical activity",
+            "F": "Low protein intake",
+            "G": "Vitamin D deficiency",
+            "H": "Obesity",
+            "I": "High dose \u00df-carotene supplements",
+            "J": "Drinking green tea"
+        },
+        "predicted_answer": "H",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 29221,
+            "completion_tokens": 1628
+        },
+        "time_elapsed": 46.631449460983276
+    },
+    {
+        "idx": 6062,
+        "realidx": 6062,
+        "question": "Which of these factors increases the risk for lung cancer?\n Options: (A) Saturated fat (H) Obesity (G) Vitamin D deficiency (C) Eating citrus fruits (J) Drinking green tea (I) High dose \u00df-carotene supplements (E) Lack of physical activity (D) Alcohol (B) High fiber diet (F) Low protein intake",
+        "answer_idx": "I",
+        "answer": "High dose \u00df-carotene supplements",
+        "options": {
+            "A": "Saturated fat",
+            "B": "High fiber diet",
+            "C": "Eating citrus fruits",
+            "D": "Alcohol",
+            "E": "Lack of physical activity",
+            "F": "Low protein intake",
+            "G": "Vitamin D deficiency",
+            "H": "Obesity",
+            "I": "High dose \u00df-carotene supplements",
+            "J": "Drinking green tea"
+        },
+        "predicted_answer": "I",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 5111,
+            "completion_tokens": 817
+        },
+        "time_elapsed": 21.086573600769043
+    },
+    {
+        "idx": 6064,
+        "realidx": 6064,
+        "question": "Which diseases are not less frequent among vegetarians?\n Options: (E) Respiratory diseases (B) Hypertension (G) Ischaemic heart disease (F) Stroke (I) Diverticular disease (H) Obesity (C) Kidney stones (D) Diabetes (A) Colorectal cancer",
+        "answer_idx": "E",
+        "answer": "Respiratory diseases",
+        "options": {
+            "A": "Colorectal cancer",
+            "B": "Hypertension",
+            "C": "Kidney stones",
+            "D": "Diabetes",
+            "E": "Respiratory diseases",
+            "F": "Stroke",
+            "G": "Ischaemic heart disease",
+            "H": "Obesity",
+            "I": "Diverticular disease"
+        },
+        "predicted_answer": "E",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 5227,
+            "completion_tokens": 753
+        },
+        "time_elapsed": 12.073477983474731
+    },
+    {
         "idx": 6067,
         "realidx": 6067,
         "question": "How are new polyomaviruses detailed Options: (C) Deep pyro sequencing (NGS) (B) Cultivation in human neural cells (A) Shot gun sequencing (D) Monoclonal antibody techniques",
@@ -471,6 +650,32 @@
         "time_elapsed": 10.168237447738647
     },
     {
+        "idx": 6072,
+        "realidx": 6072,
+        "question": "For a very weak base, the pKb of a solution would likely be: Options: (A) Near 14 at 25\u00baC (H) Higher than the pOH (E) Near 0 at 25\u00baC (I) Equal to the pKa (B) Lower than the pOH (J) Equal to the pH (D) Equal to the pOH (F) Higher than the pH (C) Lower than the pH (G) Near 7 at 25\u00baC",
+        "answer_idx": "H",
+        "answer": "Higher than the pOH",
+        "options": {
+            "A": "Near 14 at 25\u00baC",
+            "B": "Lower than the pOH",
+            "C": "Lower than the pH",
+            "D": "Equal to the pOH",
+            "E": "Near 0 at 25\u00baC",
+            "F": "Higher than the pH",
+            "G": "Near 7 at 25\u00baC",
+            "H": "Higher than the pOH",
+            "I": "Equal to the pKa",
+            "J": "Equal to the pH"
+        },
+        "predicted_answer": "A",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 5867,
+            "completion_tokens": 948
+        },
+        "time_elapsed": 16.262819528579712
+    },
+    {
         "idx": 6074,
         "realidx": 6074,
         "question": "A segment of DNA from a lab mouse is determined to be 5\u2019 \u2013 GGATCCTCATG \u2013 3\u2019. Which of the following DNA segments would be the result of this original DNA sequence experiencing both a point mutation and a deletion? Options: (H) 5' - GGATCCTCAT - 3' (A) 5' - GGATCCTCA - 3' (I) 5' - GGATCCTCAG - 3' (B) 5\u2019 \u2013 TGATCCCAG \u2013 3\u2019 (J) 5\u2019 \u2013 GCATCCTCATG \u2013 3\u2019 (F) 5' - GGATCCGCATG - 3' (G) 5' - GGATCTCATG - 3' (D) 5' - GGATCCTCGT - 3' (E) 5\u2019 \u2013 GGTCCTCATC \u2013 3\u2019 (C) 5\u2019 \u2013 GGATCCATG \u2013 3\u2019",
@@ -495,6 +700,32 @@
             "completion_tokens": 1068
         },
         "time_elapsed": 18.871946573257446
+    },
+    {
+        "idx": 6079,
+        "realidx": 6079,
+        "question": "The World Systems Theory divides the world as a unit into three subcategories: core countries, periphery countries, and semi-periphery countries. Which of the following answers correlates best with semi-periphery countries? Options: (I) A diversified and developed economy. (B) Highly industrialized and technologically advanced nations. (D) Strong central government. (H) Countries with no natural resources. (J) An economy centralized around one natural resource. (F) Economies dependent on foreign aid. (A) Small percentage of very high class individuals. (E) High rates of urbanization. (G) Low income, agrarian societies. (C) Countries with a high rate of population growth.",
+        "answer_idx": "I",
+        "answer": "A diversified and developed economy.",
+        "options": {
+            "A": "Small percentage of very high class individuals.",
+            "B": "Highly industrialized and technologically advanced nations.",
+            "C": "Countries with a high rate of population growth.",
+            "D": "Strong central government.",
+            "E": "High rates of urbanization.",
+            "F": "Economies dependent on foreign aid.",
+            "G": "Low income, agrarian societies.",
+            "H": "Countries with no natural resources.",
+            "I": "A diversified and developed economy.",
+            "J": "An economy centralized around one natural resource."
+        },
+        "predicted_answer": "J",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 6141,
+            "completion_tokens": 1018
+        },
+        "time_elapsed": 16.47938871383667
     },
     {
         "idx": 6087,
@@ -523,6 +754,32 @@
         "time_elapsed": 13.525470733642578
     },
     {
+        "idx": 6092,
+        "realidx": 6092,
+        "question": "With respect to job training, younger workers Options: (I) Perform better on the job than trained older workers (H) Are not interested in job training (G) Receive more opportunities than older workers (A) Have less experience and therefore need more training (C) Are less open to feedback than older workers (B) Do not benefit from training as much as older workers do (F) Always perform worse on the job than trained older workers (D) Prefer to have classes by themselves (E) Always learn faster than older workers (J) Prefer online training over traditional classroom learning",
+        "answer_idx": "G",
+        "answer": "Receive more opportunities than older workers",
+        "options": {
+            "A": "Have less experience and therefore need more training",
+            "B": "Do not benefit from training as much as older workers do",
+            "C": "Are less open to feedback than older workers",
+            "D": "Prefer to have classes by themselves",
+            "E": "Always learn faster than older workers",
+            "F": "Always perform worse on the job than trained older workers",
+            "G": "Receive more opportunities than older workers",
+            "H": "Are not interested in job training",
+            "I": "Perform better on the job than trained older workers",
+            "J": "Prefer online training over traditional classroom learning"
+        },
+        "predicted_answer": "A",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 5884,
+            "completion_tokens": 907
+        },
+        "time_elapsed": 12.844138145446777
+    },
+    {
         "idx": 6093,
         "realidx": 6093,
         "question": "Older adults are most likely to be involved in a traffic accident when they are Options: (D) On a highway (B) Driving during peak traffic hours (A) Alone (I) Driving a new vehicle (H) Riding a bicycle (G) A passenger in a younger person's car (E) Driving at night (C) In a parking lot (J) Driving in a new location (F) On foot",
@@ -547,6 +804,84 @@
             "completion_tokens": 733
         },
         "time_elapsed": 15.587212562561035
+    },
+    {
+        "idx": 6105,
+        "realidx": 6105,
+        "question": "A 67-year-old man with Parkinson disease is admitted to the hospital for treatment of pneumonia. The patient's daughter, who is visiting the patient, says he has had increased lethargy for the past day and decreased ambulation during the past 6 months. She also says that there are times during the day when his tremors increase in severity, although he continues to care for himself at home. Medical history is also remarkable for hypertension. Medications include hydrochlorothiazide, atenolol, levodopa, and carbidopa. He is 168 cm (5 ft 6 in) tall and weighs 78 kg (172 lb); BMI is 28 kg/m2 . Vital signs are temperature 38.9\u00b0C (102.0\u00b0F), pulse 60/min supine and 68/min standing, respirations 22/min, and blood pressure 100/60 mm Hg supine and 80/50 mm Hg standing. The patient appears ill and older than his stated age. He is fully oriented but lethargic. Auscultation of the chest discloses rhonchi in the right mid lung field. Abdominal examination discloses no abnormalities. Neurologic examination discloses masked facies, bradykinesia, and cogwheel rigidity; gait was not assessed on admission. Chest x-ray shows a right lower lobe infiltrate. ECG shows no abnormalities. Appropriate intravenous antibiotic therapy is initiated. Prior to discharge, which of the following is the most appropriate step? Options: (E) Discontinue levodopa and carbidopa (C) Administer influenza vaccine (I) Obtain a swallowing evaluation (J) Start patient on anticoagulant therapy (A) Begin corticosteroid treatment (H) Obtain CT scan of the chest (F) Arrange for home oxygen therapy (D) Prescribe fludrocortisone (B) Place a percutaneous endoscopic gastrostomy (PEG) tube (G) Initiate physical therapy",
+        "answer_idx": "I",
+        "answer": "Obtain a swallowing evaluation",
+        "options": {
+            "A": "Begin corticosteroid treatment",
+            "B": "Place a percutaneous endoscopic gastrostomy (PEG) tube",
+            "C": "Administer influenza vaccine",
+            "D": "Prescribe fludrocortisone",
+            "E": "Discontinue levodopa and carbidopa",
+            "F": "Arrange for home oxygen therapy",
+            "G": "Initiate physical therapy",
+            "H": "Obtain CT scan of the chest",
+            "I": "Obtain a swallowing evaluation",
+            "J": "Start patient on anticoagulant therapy"
+        },
+        "predicted_answer": "I",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 367909,
+            "completion_tokens": 7078
+        },
+        "time_elapsed": 132.77550840377808
+    },
+    {
+        "idx": 6108,
+        "realidx": 6108,
+        "question": "A 30-year-old woman, gravida 2, para 0, aborta 1, at 28 weeks' gestation comes to the office for a prenatal visit. She has had one previous pregnancy resulting in a spontaneous abortion at 12 weeks' gestation. Today, her vital signs are within normal limits. Physical examination shows a uterus consistent in size with a 28-week gestation. Fetal ultrasonography shows a male fetus with no abnormalities. Her blood group is O, Rh-negative. The father's blood group is B, Rh-positive. The physician recommends administration of Rho Options: (D) Formation of antibodies to RhO (A) Development of polycythemia (I) Formation of antibodies to RhC (J) Development of natural killer cells (E) immune globulin to the patient. This treatment is most likely to prevent which of the following in this mother? (H) Development of anemia (G) Formation of antibodies to RhD (F) Development of leukocytosis (C) Development of lymphocytosis (B) Formation of antibodies to RhB",
+        "answer_idx": "A",
+        "answer": "Development of polycythemia",
+        "options": {
+            "A": "Development of polycythemia",
+            "B": "Formation of antibodies to RhB",
+            "C": "Development of lymphocytosis",
+            "D": "Formation of antibodies to RhO",
+            "E": "immune globulin to the patient. This treatment is most likely to prevent which of the following in this mother?",
+            "F": "Development of leukocytosis",
+            "G": "Formation of antibodies to RhD",
+            "H": "Development of anemia",
+            "I": "Formation of antibodies to RhC",
+            "J": "Development of natural killer cells"
+        },
+        "predicted_answer": "G",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 5689,
+            "completion_tokens": 722
+        },
+        "time_elapsed": 15.613475561141968
+    },
+    {
+        "idx": 6109,
+        "realidx": 6109,
+        "question": "A 30-year-old woman, gravida 2, para 0, aborta 1, at 28 weeks' gestation comes to the office for a prenatal visit. She has had one previous pregnancy resulting in a spontaneous abortion at 12 weeks' gestation. Today, her vital signs are within normal limits. Physical examination shows a uterus consistent in size with a 28-week gestation. Fetal ultrasonography shows a male fetus with no abnormalities. Her blood group is O, Rh-negative. The father's blood group is B, Rh-positive. The physician recommends administration of Rho Options: (F) Development of leukocytosis (G) Formation of antibodies to RhD (A) Development of polycythemia (I) Formation of antibodies to RhC (J) Development of natural killer cells (H) Development of anemia (C) Development of lymphocytosis (B) Formation of antibodies to RhB (D) Formation of antibodies to RhO (E) immune globulin to the patient. This treatment is most likely to prevent which of the following in this mother?",
+        "answer_idx": "A",
+        "answer": "Development of polycythemia",
+        "options": {
+            "A": "Development of polycythemia",
+            "B": "Formation of antibodies to RhB",
+            "C": "Development of lymphocytosis",
+            "D": "Formation of antibodies to RhO",
+            "E": "immune globulin to the patient. This treatment is most likely to prevent which of the following in this mother?",
+            "F": "Development of leukocytosis",
+            "G": "Formation of antibodies to RhD",
+            "H": "Development of anemia",
+            "I": "Formation of antibodies to RhC",
+            "J": "Development of natural killer cells"
+        },
+        "predicted_answer": "G",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 5634,
+            "completion_tokens": 719
+        },
+        "time_elapsed": 13.877606630325317
     },
     {
         "idx": 6127,
@@ -620,6 +955,32 @@
             "completion_tokens": 619
         },
         "time_elapsed": 10.991090536117554
+    },
+    {
+        "idx": 6142,
+        "realidx": 6142,
+        "question": "A patient comes into the hospital after being bit by a dog who he stated was \u201cacting crazy\u201d. The wound is open and bleeding. Animal control captured the dog and said that it was foaming at the mouth and extremely aggressive. Suspecting a rabies infection, the patient is given a serum that contains rabies antibodies that were grown inside a horse. This is an example of what kind of immunity? Options: (D) Natural (J) Active (A) Passive (G) Active natural (B) Acquired (H) Artificial (E) Active artificial (I) Innate (F) Passive artificial (C) Passive natural",
+        "answer_idx": "A",
+        "answer": "Passive",
+        "options": {
+            "A": "Passive",
+            "B": "Acquired",
+            "C": "Passive natural",
+            "D": "Natural",
+            "E": "Active artificial",
+            "F": "Passive artificial",
+            "G": "Active natural",
+            "H": "Artificial",
+            "I": "Innate",
+            "J": "Active"
+        },
+        "predicted_answer": "F",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 5431,
+            "completion_tokens": 722
+        },
+        "time_elapsed": 11.467193603515625
     },
     {
         "idx": 6145,
@@ -724,6 +1085,32 @@
             "completion_tokens": 613
         },
         "time_elapsed": 9.829521894454956
+    },
+    {
+        "idx": 6154,
+        "realidx": 6154,
+        "question": "The term \"senescence\" refers to Options: (D) Biological aging (B) The process of cellular division (G) The loss of mental abilities (C) The development of disease (F) The acquisition of knowledge and wisdom (H) The process of physical growth (J) The increase in physical strength (I) An increased vulnerability (A) The loss of physical abilities (E) The process of becoming older",
+        "answer_idx": "I",
+        "answer": "An increased vulnerability",
+        "options": {
+            "A": "The loss of physical abilities",
+            "B": "The process of cellular division",
+            "C": "The development of disease",
+            "D": "Biological aging",
+            "E": "The process of becoming older",
+            "F": "The acquisition of knowledge and wisdom",
+            "G": "The loss of mental abilities",
+            "H": "The process of physical growth",
+            "I": "An increased vulnerability",
+            "J": "The increase in physical strength"
+        },
+        "predicted_answer": "D",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 5247,
+            "completion_tokens": 699
+        },
+        "time_elapsed": 12.021881341934204
     },
     {
         "idx": 6157,
@@ -1053,6 +1440,32 @@
         "time_elapsed": 9.92958927154541
     },
     {
+        "idx": 6198,
+        "realidx": 6198,
+        "question": "Which of the following statements about methods of evaluating protein quality in human nutrition is correct?\n Options: (C) The growing rat is a good model for assessing protein quality in human nutrition. (J) The rat protein efficiency ratio assay, (PER), is a good method of assessing protein quality for human nutrition. (E) Animal growth assays underestimate the quality of dietary proteins for human nutrition (G) The rat net protein-utilisation assay, (NPU), is the best method of assessing protein quality for human nutrition. (D) The use of rats in protein quality tests overestimates the quality of dietary proteins for human nutrition. (F) The Chemical Score (CS) is the most accurate method for assessing protein quality in human nutrition. (H) The Protein Digestibility Corrected Amino Acid Score (PDCAAS) is the worst method for assessing protein quality for human nutrition. (A) The Biological Value (BV) of a protein does not affect its quality in human nutrition. (B) The Digestible Indispensable Amino Acid Score (DIAAS) is not a reliable method for assessing protein quality for human nutrition. (I) The Human Amino Acid Requirement Pattern (HAARP) is the most reliable method for assessing protein quality for human nutrition.",
+        "answer_idx": "E",
+        "answer": "Animal growth assays underestimate the quality of dietary proteins for human nutrition",
+        "options": {
+            "A": "The Biological Value (BV) of a protein does not affect its quality in human nutrition.",
+            "B": "The Digestible Indispensable Amino Acid Score (DIAAS) is not a reliable method for assessing protein quality for human nutrition.",
+            "C": "The growing rat is a good model for assessing protein quality in human nutrition.",
+            "D": "The use of rats in protein quality tests overestimates the quality of dietary proteins for human nutrition.",
+            "E": "Animal growth assays underestimate the quality of dietary proteins for human nutrition",
+            "F": "The Chemical Score (CS) is the most accurate method for assessing protein quality in human nutrition.",
+            "G": "The rat net protein-utilisation assay, (NPU), is the best method of assessing protein quality for human nutrition.",
+            "H": "The Protein Digestibility Corrected Amino Acid Score (PDCAAS) is the worst method for assessing protein quality for human nutrition.",
+            "I": "The Human Amino Acid Requirement Pattern (HAARP) is the most reliable method for assessing protein quality for human nutrition.",
+            "J": "The rat protein efficiency ratio assay, (PER), is a good method of assessing protein quality for human nutrition."
+        },
+        "predicted_answer": "D",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 6517,
+            "completion_tokens": 1016
+        },
+        "time_elapsed": 14.26334023475647
+    },
+    {
         "idx": 6199,
         "realidx": 6199,
         "question": "Cholesterol and fatty acids absorbed from the intestinal lumen are packaged into which types of lipoproteins and secreted from the enterocytes into the lymph?\n Options: (B) LDL only (H) HDL and LDL (E) VLDL and HDL (I) Chylomicrons and VLDL (G) LDL and VLDL (D) Chylomicrons and HDL (A) Chylomicrons only (F) HDL only (J) Chylomicrons and LDL (C) VLDL and LDL",
@@ -1339,6 +1752,32 @@
         "time_elapsed": 12.072760820388794
     },
     {
+        "idx": 6224,
+        "realidx": 6224,
+        "question": "In which of the following positions does a patient lie face down? Options: (H) Lateral (B) Erect (J) Lithotomy (A) Supine (I) Semi-Fowler's (C) Trendelenburg (D) Prone (F) Dorsal (E) Sims (G) Jackknife",
+        "answer_idx": "B",
+        "answer": "Erect",
+        "options": {
+            "A": "Supine",
+            "B": "Erect",
+            "C": "Trendelenburg",
+            "D": "Prone",
+            "E": "Sims",
+            "F": "Dorsal",
+            "G": "Jackknife",
+            "H": "Lateral",
+            "I": "Semi-Fowler's",
+            "J": "Lithotomy"
+        },
+        "predicted_answer": "D",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 5611,
+            "completion_tokens": 796
+        },
+        "time_elapsed": 14.741544961929321
+    },
+    {
         "idx": 6225,
         "realidx": 6225,
         "question": "Which sequence describes the systemic circulation? Options: (I) Left ventricle \u2192 aorta \u2192 arteries \u2192capillaries \u2192 veins (A) Left ventricle \u2192 aorta \u2192 capillaries \u2192 arteries \u2192 veins (F) Right atrium \u2192 right ventricle \u2192 pulmonary trunk \u2192 arteries \u2192 capillaries \u2192 veins (C) Right ventricle \u2192 pulmonary trunk \u2192 arteries \u2192 veins \u2192 capillaries (D) Right ventricle \u2192 pulmonary trunk \u2192 capillaries \u2192 arteries \u2192 veins (E) Left atrium \u2192 left ventricle \u2192 aorta \u2192 capillaries \u2192 arteries \u2192 veins (G) Left atrium \u2192 left ventricle \u2192 aorta \u2192 veins \u2192 capillaries \u2192 arteries (H) Left ventricle \u2192 aorta \u2192 arteries \u2192 veins \u2192 capillaries (J) Right atrium \u2192 right ventricle \u2192 pulmonary trunk \u2192 veins \u2192 capillaries \u2192 arteries (B) Right ventricle \u2192 pulmonary trunk \u2192 arteries \u2192 capillaries \u2192veins",
@@ -1363,6 +1802,32 @@
             "completion_tokens": 769
         },
         "time_elapsed": 13.212228775024414
+    },
+    {
+        "idx": 6248,
+        "realidx": 6248,
+        "question": "A 28-year-old man comes to the office because he would like to quit smoking cigarettes. He says, \"I cannot go more than a day without cigarettes because I get so anxious and irritable. I even wake up at night to smoke.\" The patient began smoking cigarettes at age 12 years; he was smoking two packs of cigarettes daily by age 17 years, and he has not curtailed his use since that time. He does not drink alcoholic beverages or use illicit drugs. Medical history is remarkable for childhood febrile seizures. He takes no medications. Vital signs are normal. The patient is interested in using a nicotine patch and bupropion therapy because he says his friend found the treatments to be helpful. In combining these two therapies, this patient is at greatest risk for which of the following? Options: (C) Increased anxiety (B) Heart arrhythmia (D) Polyuria (J) Respiratory distress (I) Seizures (F) Liver toxicity (H) The patient is at no increased risk (A) Hypertension (E) Renal insufficiency (G) Hypoglycemia",
+        "answer_idx": "H",
+        "answer": "The patient is at no increased risk",
+        "options": {
+            "A": "Hypertension",
+            "B": "Heart arrhythmia",
+            "C": "Increased anxiety",
+            "D": "Polyuria",
+            "E": "Renal insufficiency",
+            "F": "Liver toxicity",
+            "G": "Hypoglycemia",
+            "H": "The patient is at no increased risk",
+            "I": "Seizures",
+            "J": "Respiratory distress"
+        },
+        "predicted_answer": "I",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 5470,
+            "completion_tokens": 648
+        },
+        "time_elapsed": 9.710911273956299
     },
     {
         "idx": 6249,
@@ -1415,6 +1880,32 @@
             "completion_tokens": 638
         },
         "time_elapsed": 10.745477199554443
+    },
+    {
+        "idx": 6251,
+        "realidx": 6251,
+        "question": "A 16-year-old girl is brought to the office by her mother because she is concerned that she may have contracted meningitis from her soccer teammate, who was diagnosed with meningococcal meningitis and admitted to the hospital yesterday. The patient's soccer team traveled to a neighboring state to participate in a tournament 1 week ago and she shared a hotel room with the girl who was hospitalized. The patient feels well but is concerned she may have \"caught the same bug.\" Medical history is remarkable for asthma. Medications include inhaled albuterol. Vital signs are temperature 37.2\u00b0C (98.9\u00b0F), pulse 64/min, respirations 16/min, and blood pressure 107/58 mm Hg. Physical examination shows no abnormalities. Which of the following is the most appropriate intervention for this patient at this time? Options: (H) Prescribe doxycycline (B) Prescribe azithromycin (J) No intervention is needed at this time (I) Prescribe rifampin (G) Prescribe amoxicillin (F) Administer the pneumococcal vaccine (A) Administer a tetanus shot (C) Administer the meningococcal vaccine (E) Prescribe penicillin (D) Prescribe ibuprofen",
+        "answer_idx": "I",
+        "answer": "Prescribe rifampin",
+        "options": {
+            "A": "Administer a tetanus shot",
+            "B": "Prescribe azithromycin",
+            "C": "Administer the meningococcal vaccine",
+            "D": "Prescribe ibuprofen",
+            "E": "Prescribe penicillin",
+            "F": "Administer the pneumococcal vaccine",
+            "G": "Prescribe amoxicillin",
+            "H": "Prescribe doxycycline",
+            "I": "Prescribe rifampin",
+            "J": "No intervention is needed at this time"
+        },
+        "predicted_answer": "I",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 5650,
+            "completion_tokens": 704
+        },
+        "time_elapsed": 11.904690265655518
     },
     {
         "idx": 6252,
@@ -1519,6 +2010,110 @@
             "completion_tokens": 762
         },
         "time_elapsed": 15.064555883407593
+    },
+    {
+        "idx": 6269,
+        "realidx": 6269,
+        "question": "The Worldwide HIV/AIDS campaigns have made significant progress over the last years. The HIV infection rates in Europe\n Options: (J) Have been decreasing in some areas and increasing in others (H) Have been significantly decreasing (I) Are inconsistent across different countries (C) Have been increasing (G) Are currently at their highest rates ever (A) Have been sporadically fluctuating (B) Have been steadily decreasing in the past but recently started increasing (E) Have been significantly increasing in certain age groups (F) Are unknown (D) Have been unchanged",
+        "answer_idx": "D",
+        "answer": "Have been unchanged",
+        "options": {
+            "A": "Have been sporadically fluctuating",
+            "B": "Have been steadily decreasing in the past but recently started increasing",
+            "C": "Have been increasing",
+            "D": "Have been unchanged",
+            "E": "Have been significantly increasing in certain age groups",
+            "F": "Are unknown",
+            "G": "Are currently at their highest rates ever",
+            "H": "Have been significantly decreasing",
+            "I": "Are inconsistent across different countries",
+            "J": "Have been decreasing in some areas and increasing in others"
+        },
+        "predicted_answer": "J",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 46817,
+            "completion_tokens": 2235
+        },
+        "time_elapsed": 47.27998685836792
+    },
+    {
+        "idx": 6270,
+        "realidx": 6270,
+        "question": "What is the prevalence of alcoholic myopathy in alcoholics\n Options: (F) 20 to 40% (A) 70 to 90% (D) 30 to 50% (H) 50 to 70% (C) 80 to 100% (G) More than 90% (E) 10 to 30% (J) Less than 10% (I) 60 to 80% (B) 40 to 60%",
+        "answer_idx": "B",
+        "answer": "40 to 60%",
+        "options": {
+            "A": "70 to 90%",
+            "B": "40 to 60%",
+            "C": "80 to 100%",
+            "D": "30 to 50%",
+            "E": "10 to 30%",
+            "F": "20 to 40%",
+            "G": "More than 90%",
+            "H": "50 to 70%",
+            "I": "60 to 80%",
+            "J": "Less than 10%"
+        },
+        "predicted_answer": "B",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 5872,
+            "completion_tokens": 687
+        },
+        "time_elapsed": 17.90609335899353
+    },
+    {
+        "idx": 6272,
+        "realidx": 6272,
+        "question": "Which of the following statements about the protein:energy ratio of the requirement is correct?\n Options: (E) Toddlers need the most protein dense food (B) Young adults need the most protein dense food (C) Infants are most susceptible to protein deficient diets (F) Teenagers are most susceptible to protein deficient diets (D) Adults in their middle age need the most protein dense food (H) The elderly need the most protein dense food (G) The elderly are most susceptible to protein deficient diets (A) Infants and children need the most protein dense food (I) Children are most susceptible to protein deficient diets (J) Pregnant women need the most protein dense food",
+        "answer_idx": "H",
+        "answer": "The elderly need the most protein dense food",
+        "options": {
+            "A": "Infants and children need the most protein dense food",
+            "B": "Young adults need the most protein dense food",
+            "C": "Infants are most susceptible to protein deficient diets",
+            "D": "Adults in their middle age need the most protein dense food",
+            "E": "Toddlers need the most protein dense food",
+            "F": "Teenagers are most susceptible to protein deficient diets",
+            "G": "The elderly are most susceptible to protein deficient diets",
+            "H": "The elderly need the most protein dense food",
+            "I": "Children are most susceptible to protein deficient diets",
+            "J": "Pregnant women need the most protein dense food"
+        },
+        "predicted_answer": "A",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 5545,
+            "completion_tokens": 742
+        },
+        "time_elapsed": 13.824544668197632
+    },
+    {
+        "idx": 6274,
+        "realidx": 6274,
+        "question": "The best available evidence for an association between amount of sugars and risk of dental caries comes from which type of study design?\n Options: (A) Case-control study (C) Non-randomised controlled (F) Meta-analysis (I) Cohort (B) Longitudinal study (J) Ecological study (H) Randomised controlled (D) Cross sectional observational (E) Experimental study (G) Qualitative study",
+        "answer_idx": "I",
+        "answer": "Cohort",
+        "options": {
+            "A": "Case-control study",
+            "B": "Longitudinal study",
+            "C": "Non-randomised controlled",
+            "D": "Cross sectional observational",
+            "E": "Experimental study",
+            "F": "Meta-analysis",
+            "G": "Qualitative study",
+            "H": "Randomised controlled",
+            "I": "Cohort",
+            "J": "Ecological study"
+        },
+        "predicted_answer": "I",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 5893,
+            "completion_tokens": 1042
+        },
+        "time_elapsed": 13.634815454483032
     },
     {
         "idx": 6275,
@@ -1644,6 +2239,58 @@
         "time_elapsed": 15.5574791431427
     },
     {
+        "idx": 6290,
+        "realidx": 6290,
+        "question": "All other things being equal, which of the following persons is likely to live the longest? Options: (G) A Hispanic woman (E) A white man (C) A white woman (F) A Native American man (I) A black man (D) An Asian man (H) A Native American woman (A) A black woman (J) An Asian woman (B) A Hispanic man",
+        "answer_idx": "C",
+        "answer": "A white woman",
+        "options": {
+            "A": "A black woman",
+            "B": "A Hispanic man",
+            "C": "A white woman",
+            "D": "An Asian man",
+            "E": "A white man",
+            "F": "A Native American man",
+            "G": "A Hispanic woman",
+            "H": "A Native American woman",
+            "I": "A black man",
+            "J": "An Asian woman"
+        },
+        "predicted_answer": "J",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 5277,
+            "completion_tokens": 716
+        },
+        "time_elapsed": 9.717499732971191
+    },
+    {
+        "idx": 6291,
+        "realidx": 6291,
+        "question": "Which of the following age differences could be, in part, a cohort effect? Differences in Options: (E) Depression (A) Heart Disease (C) Suicide (F) Schizophrenia (G) Dementia (B) Alcoholism (H) Asthma (I) Obesity (J) Hypertension (D) Diabetes",
+        "answer_idx": "B",
+        "answer": "Alcoholism",
+        "options": {
+            "A": "Heart Disease",
+            "B": "Alcoholism",
+            "C": "Suicide",
+            "D": "Diabetes",
+            "E": "Depression",
+            "F": "Schizophrenia",
+            "G": "Dementia",
+            "H": "Asthma",
+            "I": "Obesity",
+            "J": "Hypertension"
+        },
+        "predicted_answer": "I",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 5229,
+            "completion_tokens": 1092
+        },
+        "time_elapsed": 13.970224380493164
+    },
+    {
         "idx": 6293,
         "realidx": 6293,
         "question": "One reason that older adults may have difficulty in retrieving memories is that Options: (B) The aging brain is less capable of accessing long-term memory (H) Memory retrieval is often affected by external distractions faced by older adults (F) Older adults are less capable of forming new memories (I) The process of memory retrieval slows down significantly with age (A) There are many more memories to search through to find the one that is sought (C) Memory is less well organized as we grow older and finding a memory can be quite difficult (D) Older adults intentionally suppress certain memories (J) Older adults quit searching because they have more important things to do (E) Memory retrieval is physically tiring for older adults (G) Long-term memory often discards older and unused memories",
@@ -1720,6 +2367,32 @@
             "completion_tokens": 680
         },
         "time_elapsed": 9.751813173294067
+    },
+    {
+        "idx": 6299,
+        "realidx": 6299,
+        "question": "A \"dished face\" profile is often associated with Options: (E) a protruding mandible due to reactivation of the condylar cartilage by acromegaly. (H) a protruding forehead due to craniosynostosis. (B) a recessive maxilla due to failure of elongation of the cranial base. (I) a flattened forehead due to plagiocephaly. (J) an enlarged mandible due to gigantism. (C) a sunken cheek due to maxillary hypoplasia. (G) a wide-set eye due to hypertelorism. (F) defective development of the maxillary air sinus. (D) an enlarged frontal bone due to hydrocephaly. (A) a small chin due to micrognathia.",
+        "answer_idx": "B",
+        "answer": "a recessive maxilla due to failure of elongation of the cranial base.",
+        "options": {
+            "A": "a small chin due to micrognathia.",
+            "B": "a recessive maxilla due to failure of elongation of the cranial base.",
+            "C": "a sunken cheek due to maxillary hypoplasia.",
+            "D": "an enlarged frontal bone due to hydrocephaly.",
+            "E": "a protruding mandible due to reactivation of the condylar cartilage by acromegaly.",
+            "F": "defective development of the maxillary air sinus.",
+            "G": "a wide-set eye due to hypertelorism.",
+            "H": "a protruding forehead due to craniosynostosis.",
+            "I": "a flattened forehead due to plagiocephaly.",
+            "J": "an enlarged mandible due to gigantism."
+        },
+        "predicted_answer": "C",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 29964,
+            "completion_tokens": 1975
+        },
+        "time_elapsed": 51.85219860076904
     },
     {
         "idx": 6300,
@@ -1824,5 +2497,31 @@
             "completion_tokens": 907
         },
         "time_elapsed": 15.494898080825806
+    },
+    {
+        "idx": 6308,
+        "realidx": 6308,
+        "question": "A 23-year-old woman comes to the physician for genetic counseling prior to conception. Her brother and maternal uncle had Duchenne muscular dystrophy (DMD) and died at the ages of 28 and 17 years, respectively. Genetic analysis was not performed on either relative prior to death. Serum studies show a muscle creatine kinase concentration of 120 U/L (N=22\u2013 198). The patient's 50-year-old mother has a serum muscle creatine kinase concentration of 300 U/L. Which of the following is the most appropriate assessment of this patient's carrier status for this disease? Options: (A) The patient is not a carrier of the DMD as her muscle creatine kinase concentration is within the normal range (C) The patient is a carrier of the disease based on her family history of DMD (B) The patient's mother is a carrier, hence the patient is definitely a carrier too (F) The patient is a carrier of the disease based on her mother's elevated creatine kinase concentration (H) The patient has a 50% risk of having a child with DMD (J) The patient is not a carrier of the DMD based on her normal creatine kinase concentration (D) The patient's DMD carrier status is uncertain due to lack of genetic analysis on her deceased relatives. (G) The patient's DMD carrier status is certain due to maternal transmission (I) The patient's DMD carrier status is uncertain because of random X inactivation (E) The patient has a 25% risk of having a child with DMD",
+        "answer_idx": "I",
+        "answer": "The patient's DMD carrier status is uncertain because of random X inactivation",
+        "options": {
+            "A": "The patient is not a carrier of the DMD as her muscle creatine kinase concentration is within the normal range",
+            "B": "The patient's mother is a carrier, hence the patient is definitely a carrier too",
+            "C": "The patient is a carrier of the disease based on her family history of DMD",
+            "D": "The patient's DMD carrier status is uncertain due to lack of genetic analysis on her deceased relatives.",
+            "E": "The patient has a 25% risk of having a child with DMD",
+            "F": "The patient is a carrier of the disease based on her mother's elevated creatine kinase concentration",
+            "G": "The patient's DMD carrier status is certain due to maternal transmission",
+            "H": "The patient has a 50% risk of having a child with DMD",
+            "I": "The patient's DMD carrier status is uncertain because of random X inactivation",
+            "J": "The patient is not a carrier of the DMD based on her normal creatine kinase concentration"
+        },
+        "predicted_answer": "D",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 151842,
+            "completion_tokens": 4770
+        },
+        "time_elapsed": 97.54201316833496
     }
 ]

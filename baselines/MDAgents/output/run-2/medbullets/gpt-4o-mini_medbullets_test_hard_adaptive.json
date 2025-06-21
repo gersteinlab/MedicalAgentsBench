@@ -42,6 +42,27 @@
         "time_elapsed": 100.71829080581665
     },
     {
+        "idx": 8,
+        "realidx": 8,
+        "question": "A 67-year-old man presents to the emergency department after fainting. He was outside tending to his lawn for several hours in the heat, when he stood up suddenly from pulling weeds and fainted. He denies any preceding symptoms and returned to baseline within 1 minute. The patient is not aware of any medical problems and just started seeing a primary care physician last week. He recently used a friend's prescription for ondansetron for nausea. His temperature is 99.3\u00b0F (37.4\u00b0C), blood pressure is 142/88 mmHg, pulse is 107/min, respirations are 14/min, and oxygen saturation is 99% on room air. Physical exam reveals intact cranial nerves, normal strength and sensation, and a stable gait. His abdomen is soft and nontender. An ECG is performed as seen in Figure A. Which of the following is the most likely diagnosis based on this patient\u2019s ECG? Options: (B) Hypokalemia (E) Pulmonary embolism (D) Previous myocardial ischemia (A) Acute myocardial infarction (C) Intermittent torsades des pointes",
+        "answer_idx": "D",
+        "answer": "Previous myocardial ischemia",
+        "options": {
+            "A": "Acute myocardial infarction",
+            "B": "Hypokalemia",
+            "C": "Intermittent torsades des pointes",
+            "D": "Previous myocardial ischemia",
+            "E": "Pulmonary embolism"
+        },
+        "predicted_answer": "C",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 488670,
+            "completion_tokens": 7839
+        },
+        "time_elapsed": 151.54836440086365
+    },
+    {
         "idx": 9,
         "realidx": 9,
         "question": "A 34-year-old man is brought to a rural emergency department by ambulance after being involved in a motor vehicle accident. Paramedics report that the patient was driving the car and crashed into a tree at roughly 25 miles per hour. There were no passengers and he was awake but disoriented at the scene. His temperature is 97.9\u00b0F (36.6\u00b0C), blood pressure is 131/88 mmHg, pulse is 89/min, and respirations are 14/min. He is speaking but is confused, opens his eyes to voice commands, and follows simple commands. He has multiple lacerations on his face and arms and smells of alcohol and marijuana. His cardiac exam is normal and his lungs are clear to auscultation bilaterally. He has bruising over his abdomen without any tenderness to palpation, distension, or rigidity. Which of the following is the most appropriate next step in management? Options: (E) Focused abdominal sonography for trauma exam (B) Chest radiograph anterior-posterior and lateral (C) Diagnostic laparoscopy (A) Abdominal and chest CT (D) Diagnostic peritoneal lavage",
@@ -124,6 +145,27 @@
             "completion_tokens": 991
         },
         "time_elapsed": 14.430533647537231
+    },
+    {
+        "idx": 22,
+        "realidx": 22,
+        "question": "A 25-year-old woman is brought to the emergency department by her family. They found her somnolent next to her computer with an empty pill bottle around 3 hours ago. The family cannot recall the types of pill bottles that they found and did not bring them to the ED. The patient's medical history is notable for anxiety, obesity, hypertension, and polycystic ovarian syndrome. She is currently not on any medications. She was given an exercise program but she has not been compliant with these exercises. Her temperature is 99.5\u00b0F (37.5\u00b0C), pulse is 82/min, blood pressure is 125/85 mmHg, respirations are 11/min, and oxygen saturation is 97% on room air. Physical exam is within normal limits. The patient begins communicating with the physician and states that she did take acetaminophen but it was only a few pills. Her parents are certain the bottle was new. Which of the following is the most appropriate next step in management? Options: (A) Blood acetaminophen levels (D) N-acetylcysteine (B) Charcoal (C) Lactated ringer bolus (E) Syrup of ipecac",
+        "answer_idx": "D",
+        "answer": "N-acetylcysteine",
+        "options": {
+            "A": "Blood acetaminophen levels",
+            "B": "Charcoal",
+            "C": "Lactated ringer bolus",
+            "D": "N-acetylcysteine",
+            "E": "Syrup of ipecac"
+        },
+        "predicted_answer": "A",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 9501,
+            "completion_tokens": 989
+        },
+        "time_elapsed": 18.431503295898438
     },
     {
         "idx": 23,
@@ -313,6 +355,27 @@
             "completion_tokens": 2178
         },
         "time_elapsed": 71.85419034957886
+    },
+    {
+        "idx": 56,
+        "realidx": 56,
+        "question": "A 69-year-old man presents to the emergency department with shortness of breath. The patient has presented 3 times this month with similar complaints. He states his shortness of breath started when he was walking from his car to a local restaurant. He does not see a primary care physician and is not currently taking any medications. He drinks alcohol socially and does not smoke. His temperature is 99.5\u00b0F (37.5\u00b0C), pulse is 100/min, blood pressure is 130/90 mmHg, respirations are 18/min, and oxygen saturation is 96% on room air. On physical exam, he appears fatigued and the cardiovascular exam reveals an additional heart sound after S2. A pulmonary exam is notable for bilateral crackles and an abdominal exam reveals an obese abdomen without pain in any of the quadrants. Lower extremity pitting edema is noted bilaterally. Which of the sets of lab values shown in Figure A would most likely be seen in this patient? Options: (C) C (A) A (D) D (E) E (B) B",
+        "answer_idx": "C",
+        "answer": "C",
+        "options": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+        },
+        "predicted_answer": "C",
+        "difficulty": "advanced",
+        "token_usage": {
+            "prompt_tokens": 15332,
+            "completion_tokens": 1962
+        },
+        "time_elapsed": 111.67212963104248
     },
     {
         "idx": 60,
@@ -525,6 +588,27 @@
         "time_elapsed": 14.595739603042603
     },
     {
+        "idx": 92,
+        "realidx": 92,
+        "question": "A 55-year-old man presents to the emergency department after fainting while moving furniture. He states that he has been working in a hot, humid attic all day and forgot his water bottle. He felt dizzy when standing up and then fainted and was unconscious for roughly 1 minute. He awoke at his neurologic baseline afterwards. The patient has a history of hypertension being managed by his primary care doctor. His temperature is 98.7\u00b0F (37.1\u00b0C), blood pressure is 149/82 mmHg, pulse is 86/min, respirations are 15/min, and oxygen saturation is 99% on room air. Physical exam reveals a diaphoretic man. He demonstrates an unremarkable cardiopulmonary exam. The patient walks with a steady gait and his neurologic exam is non-focal. An ECG is performed as seen in Figure A. The patient is given 2 liters of oral fluids and feels back to his baseline. Which of the following conditions is most likely to occur in this patient based on his current history and ECG? Options: (A) Atrial fibrillation (B) Complete heart block (C) Myocardial infarction (D) Stroke (E) Torsades des pointes",
+        "answer_idx": "B",
+        "answer": "Complete heart block",
+        "options": {
+            "A": "Atrial fibrillation",
+            "B": "Complete heart block",
+            "C": "Myocardial infarction",
+            "D": "Stroke",
+            "E": "Torsades des pointes"
+        },
+        "predicted_answer": "E",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 7871,
+            "completion_tokens": 879
+        },
+        "time_elapsed": 14.598078489303589
+    },
+    {
         "idx": 94,
         "realidx": 94,
         "question": "A 54-year-old man is brought to the emergency department following a skiing accident. The patient lost control of his skis and collided with a tree. He lost consciousness for about 30 seconds. When he woke up, he was mildly confused but able to ski down the rest of the mountain. The patient initially denied medical treatment but his wife convinced him to be taken by ambulance to the emergency department for evaluation. The paramedics report that at the scene the patient had a Glasgow Coma Score (GCS) of 15. During the ride, he became gradually more somnolent. His medical history is significant for hypertension, hyperlipidemia, coronary artery disease, and a prior transient ischemic attack. His medications include atorvastatin and lisinopril. In the emergency department, his temperature is 97.8\u00b0F (36.6\u00b0C), blood pressure is 141/84 mmHg, pulse is 71/min, and respirations are 16/min. He is difficult to arouse with a GCS of 7. A head CT is performed and can be seen in Figure A. Which of the following is the most likely cause of this patient\u2019s presentation? Options: (A) Damage to the cerebral bridging veins (D) Ruptured cerebral aneurysm (C) Occlusion of cerebral small penetrating arteries (B) Damage to the sphenoid bone (E) Secondary hemorrhage into prior area of infarction",
@@ -691,6 +775,27 @@
             "completion_tokens": 1752
         },
         "time_elapsed": 93.92822074890137
+    },
+    {
+        "idx": 126,
+        "realidx": 126,
+        "question": "A 65-year-old man presents to the emergency department with anxiety and intermittent palpitations. He began feeling the palpitations 3 days ago while eating dinner. He denies chest pain, shortness of breath, or loss of consciousness. He has a history of hypertension, major depressive disorder, Raynaud disease, and chronic obstructive pulmonary disease (COPD) on 2 liters of oxygen at home. Current medications include lisinopril, inhaled umeclidinium-vilanterol, and as-needed albuterol. He drinks 4 beers a day and has smoked 1 pack of cigarettes a day for 40 years. His temperature is 98.9\u00b0 F (37.2\u00b0 C), blood pressure is 130/85 mmHg, pulse is 125/min, and respirations are 16/min. Physical exam is notable for an irregular pulse and scattered end-expiratory wheezes. An echocardiogram performed 1 month ago showed a left ventricular ejection fraction of 60-65%. The patient requires 3 liters of oxygen today. An ECG is performed as seen in Figure A. Which of the following is the most appropriate treatment for the patient\u2019s tachycardia? Options: (A) Amiodarone (E) Verapamil (D) Metoprolol (B) Clopidogrel (C) Digoxin",
+        "answer_idx": "E",
+        "answer": "Verapamil",
+        "options": {
+            "A": "Amiodarone",
+            "B": "Clopidogrel",
+            "C": "Digoxin",
+            "D": "Metoprolol",
+            "E": "Verapamil"
+        },
+        "predicted_answer": "D",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 38585,
+            "completion_tokens": 2183
+        },
+        "time_elapsed": 48.64857196807861
     },
     {
         "idx": 127,
@@ -1176,6 +1281,48 @@
         "time_elapsed": 51.98305559158325
     },
     {
+        "idx": 226,
+        "realidx": 226,
+        "question": "A 25-year-old man is brought to the emergency department by paramedics for altered mental status. He was found lying down at a bus stop unresponsive. On arrival, the patient has slurred speech and is somnolent. Further is unable to be elicited. His temperature is 98.0\u00b0F (36.7\u00b0C), blood pressure is 130/80 mmHg, pulse is 80/min, and respirations are 12/min with a saturation of 97% on room air. Physical exam reveals a sleeping man with miotic pupils. The patient is easily arousable to voice and sternal rub but falls asleep rapidly. He has decreased bowel sounds. He is able to state his name and knows that he is at the hospital and has an otherwise normal neurologic exam. Which of the following is the most appropriate management? Options: (C) Flumazenil (E) Observation (B) Disulfiram (D) Naloxone (A) Atropine",
+        "answer_idx": "E",
+        "answer": "Observation",
+        "options": {
+            "A": "Atropine",
+            "B": "Disulfiram",
+            "C": "Flumazenil",
+            "D": "Naloxone",
+            "E": "Observation"
+        },
+        "predicted_answer": "D",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 7796,
+            "completion_tokens": 789
+        },
+        "time_elapsed": 11.47384262084961
+    },
+    {
+        "idx": 227,
+        "realidx": 227,
+        "question": "A 32-year-old man presents to the emergency department with pain upon defecation. His symptoms started a few weeks ago but have been worsening. Sometimes he notes blood on the toilet paper. He has to strain to have bowel movements and has trouble defecating secondary to pain. He is generally healthy and does not smoke. The patient is a software engineer and enjoys hiking, going to nightclubs, and dancing. His temperature is 98.1\u00b0F (36.7\u00b0C), blood pressure is 112/83 mmHg, pulse is 83/min, respirations are 13/min, and oxygen saturation is 98% on room air. Physical exam reveals a small, superficial fissure that is lateral to the anus and lateral to the midline. Which of the following is the most appropriate management for this patient? Options: (E) Topical lidocaine, sitz baths, and fiber supplements (A) CT scan of the abdomen and pelvis (C) Surgical excision (D) Testing for HIV, fecal occult blood, and sexually transmitted diseases (B) Incision, drainage, ciprofloxacin, and metronidazole",
+        "answer_idx": "D",
+        "answer": "Testing for HIV, fecal occult blood, and sexually transmitted diseases",
+        "options": {
+            "A": "CT scan of the abdomen and pelvis",
+            "B": "Incision, drainage, ciprofloxacin, and metronidazole",
+            "C": "Surgical excision",
+            "D": "Testing for HIV, fecal occult blood, and sexually transmitted diseases",
+            "E": "Topical lidocaine, sitz baths, and fiber supplements"
+        },
+        "predicted_answer": "E",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 8459,
+            "completion_tokens": 656
+        },
+        "time_elapsed": 39.56676983833313
+    },
+    {
         "idx": 228,
         "realidx": 228,
         "question": "A 31-year-old man presents to the emergency department for fever, malaise, and cough. For the last week, his cough has been progressively worsening, and he has been noticing blood in his sputum. He denies any recent travel or sick contacts and infrequently smokes cigarettes. Approximately 5 weeks ago, he presented with similar symptoms and was found to have a right upper lobe lung infiltrate, a CD4 count of 40/mm^3, and an HIV viral load of 115,000 copies/mL. He was appropriately treated and discharged home. Four weeks after initiation of treatment, his CD4 count was over 400/mm^3 and HIV viral load was negligible. His temperature today is 102\u00b0F (38.9\u00b0C), blood pressure is 130/90 mmHg, pulse is 100/min, and respirations are 20/min. A radiograph of the chest demonstrates new nodules in the left upper lobe and hilar adenopathy. Which of the following is the most appropriate next step in management? Options: (C) Discontinue antimicrobial treatment (D) Obtain a D-dimer level (A) Continue current anti-retroviral treatment, antimicrobial, and anti-tuberculoid therapies (B) Determine drug sensitivities against the patient\u2019s pulmonary infection (E) Start high-dose glucocorticoid treatment and discontinue antiretroviral therapy",
@@ -1510,6 +1657,48 @@
             "completion_tokens": 1559
         },
         "time_elapsed": 121.81517791748047
+    },
+    {
+        "idx": 280,
+        "realidx": 280,
+        "question": "A 57-year-old woman presents to her primary care physician with weakness for the past 6 months with symptoms that have worsened recently. She feels fatigued, depressed, and has gained 10 pounds which she attributes to feeling too weak to go to the gym. She was recently treated for an ear infection with an antibiotic which she completed 3 weeks ago, and experienced a rash which she believes was an allergic reaction to her treatment. The patient has a medical history of diabetes mellitus that is well-controlled with insulin and metformin. She has been admitted multiple times for hypoglycemia secondary to missing meals. Her temperature is 99.5\u00b0F (37.5\u00b0C), blood pressure is 127/68 mmHg, pulse is 80/min, respirations are 17/min, and oxygen saturation is 98% on room air. Physical exam is notable for 2/5 strength in the patient's upper and lower extremities, sparse fine hair on her body, and a rash on her face and arms. Laboratory values are ordered as seen below. Serum: Na+: 139 mEq/L K+: 3.3 mEq/L Cl-: 100 mEq/L HCO3-: 25 mEq/L BUN: 20 mg/dL Glucose: 70 mg/dL Creatinine: 1.1 mg/dL Ca2+: 10.2 mg/dL AST: 12 U/L ALT: 10 U/L A muscle biopsy is obtained as seen in Figure A. Which of the following is the most likely explanation for this patient's presentation? Options: (A) Dermatomyositis (D) Inclusion body myositis (B) Hypokalemia (E) Polymyositis (C) Hypothyroidism",
+        "answer_idx": "D",
+        "answer": "Inclusion body myositis",
+        "options": {
+            "A": "Dermatomyositis",
+            "B": "Hypokalemia",
+            "C": "Hypothyroidism",
+            "D": "Inclusion body myositis",
+            "E": "Polymyositis"
+        },
+        "predicted_answer": "A",
+        "difficulty": "advanced",
+        "token_usage": {
+            "prompt_tokens": 18089,
+            "completion_tokens": 1867
+        },
+        "time_elapsed": 118.4964280128479
+    },
+    {
+        "idx": 281,
+        "realidx": 281,
+        "question": "A 6-month-old girl is brought to the pediatrician by her father for a scheduled check-up. She was in her usual state of health until 6 weeks ago when she was hospitalized for bacterial pneumonia. She received amoxicillin and had a resolution of her symptoms. Her father reports that she seems \u201cback to normal.\u201d She can roll over by herself and can sit up without support. She often babbles but sometimes does make identifiable sounds like \u201cdada\u201d and \u201cbaba.\u201d They recently started feeding her mushy cereal, which she seems to like but occasionally spits up. She has started teething and sometimes becomes \u201cfussy.\u201d Vital signs are within normal limits. A physical examination is unremarkable. The patient\u2019s father brought a 4-week follow-up chest radiograph taken at the hospital, as shown in Figure A. Which of the structures labeled in Figure A would be most likely to change in response to another infectious illness? Options: (A) A (B) B (D) D (C) C (E) E",
+        "answer_idx": "A",
+        "answer": "A",
+        "options": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+        },
+        "predicted_answer": "C",
+        "difficulty": "advanced",
+        "token_usage": {
+            "prompt_tokens": 13787,
+            "completion_tokens": 1962
+        },
+        "time_elapsed": 123.7464165687561
     },
     {
         "idx": 284,

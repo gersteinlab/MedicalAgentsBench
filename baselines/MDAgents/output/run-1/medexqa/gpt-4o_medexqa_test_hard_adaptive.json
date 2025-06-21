@@ -240,6 +240,26 @@
         "time_elapsed": 10.803508281707764
     },
     {
+        "idx": "137_biomedical_engineer",
+        "realidx": "137_biomedical_engineer",
+        "question": "Which of the following are methods of solute removal used only in hemodialysis? Options: (D) Diffusion, Convection (C) Diffusion, Convection, Ultrafiltration (A) Convection, Ultrafiltration (B) Diffusion, Ultrafiltration",
+        "answer_idx": "D",
+        "answer": "Diffusion, Convection",
+        "options": {
+            "A": "Convection, Ultrafiltration",
+            "B": "Diffusion, Ultrafiltration",
+            "C": "Diffusion, Convection, Ultrafiltration",
+            "D": "Diffusion, Convection"
+        },
+        "predicted_answer": "D",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 4259,
+            "completion_tokens": 675
+        },
+        "time_elapsed": 9.586833953857422
+    },
+    {
         "idx": "13_speech_pathologist",
         "realidx": "13_speech_pathologist",
         "question": "Which symptom can accompany a patient with aphasia exhibiting agrammatism? Options: (A) Prosodic impairment (C) Rapid speech rate (D) Motor neglect (B) Echolalia",
@@ -358,6 +378,26 @@
             "completion_tokens": 677
         },
         "time_elapsed": 11.303515911102295
+    },
+    {
+        "idx": "177_occupational_therapist",
+        "realidx": "177_occupational_therapist",
+        "question": "What is the remedial approach? Options: (D) Electrical stimulation therapy (C) Changing the texture of food (B) Lowering the jaw (A) Modifying the size of food bolus",
+        "answer_idx": "D",
+        "answer": "Electrical stimulation therapy",
+        "options": {
+            "A": "Modifying the size of food bolus",
+            "B": "Lowering the jaw",
+            "C": "Changing the texture of food",
+            "D": "Electrical stimulation therapy"
+        },
+        "predicted_answer": "D",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 24164,
+            "completion_tokens": 1939
+        },
+        "time_elapsed": 64.72173643112183
     },
     {
         "idx": "17_biomedical_engineer",
@@ -680,6 +720,46 @@
         "time_elapsed": 53.49634599685669
     },
     {
+        "idx": "252_clinical_laboratory_scientist",
+        "realidx": "252_clinical_laboratory_scientist",
+        "question": "In hematology, when is a 'shift to the left' observed? Options: (A) During an acute bacterial infection (C) In response to severe hemorrhage (B) During chronic lymphocytic leukemia (D) During the recovery phase of anemia",
+        "answer_idx": "C",
+        "answer": "In response to severe hemorrhage",
+        "options": {
+            "A": "During an acute bacterial infection",
+            "B": "During chronic lymphocytic leukemia",
+            "C": "In response to severe hemorrhage",
+            "D": "During the recovery phase of anemia"
+        },
+        "predicted_answer": "A",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 3702,
+            "completion_tokens": 588
+        },
+        "time_elapsed": 9.522136688232422
+    },
+    {
+        "idx": "25_speech_pathologist",
+        "realidx": "25_speech_pathologist",
+        "question": "What is the collaborative teaching model where one expert has primary responsibility for the overall instructional planning and another expert provides individual support by rotating through the classroom? Options: (B) Station Teaching (D) Parallel Teaching (A) Lead-Teach, Support-Teach (C) Team Teaching",
+        "answer_idx": "D",
+        "answer": "Parallel Teaching",
+        "options": {
+            "A": "Lead-Teach, Support-Teach",
+            "B": "Station Teaching",
+            "C": "Team Teaching",
+            "D": "Parallel Teaching"
+        },
+        "predicted_answer": "A",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 4094,
+            "completion_tokens": 718
+        },
+        "time_elapsed": 10.099624395370483
+    },
+    {
         "idx": "266_clinical_laboratory_scientist",
         "realidx": "266_clinical_laboratory_scientist",
         "question": "What is the minimum agglutinin titer of the anti-D reagent used in Rh blood typing? Options: (A) 64-fold (B) 16-fold (D) 32-fold (C) 256-fold",
@@ -698,6 +778,26 @@
             "completion_tokens": 713
         },
         "time_elapsed": 10.394636154174805
+    },
+    {
+        "idx": "269_clinical_laboratory_scientist",
+        "realidx": "269_clinical_laboratory_scientist",
+        "question": "What is the most appropriate temperature for body temperature regulation, which is divided into subjective, productive, and physiological temperature? Options: (D) Perceived temperature (A) Operative temperature (B) Sensory temperature (C) Effective temperature",
+        "answer_idx": "A",
+        "answer": "Operative temperature",
+        "options": {
+            "A": "Operative temperature",
+            "B": "Sensory temperature",
+            "C": "Effective temperature",
+            "D": "Perceived temperature"
+        },
+        "predicted_answer": "C",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 4377,
+            "completion_tokens": 845
+        },
+        "time_elapsed": 11.428757905960083
     },
     {
         "idx": "26_speech_pathologist",
@@ -838,6 +938,26 @@
             "completion_tokens": 659
         },
         "time_elapsed": 10.824394941329956
+    },
+    {
+        "idx": "31_clinical_psychologist",
+        "realidx": "31_clinical_psychologist",
+        "question": "What is a possible interpretation when the shape of the three validity scales (L, F, K) of the MMPI shows a negative (-) slope? Options: (C) Psychologically closed stance (D) Impaired defensive ability (B) Naive but open attitude (A) Sophisticated defense",
+        "answer_idx": "B",
+        "answer": "Naive but open attitude",
+        "options": {
+            "A": "Sophisticated defense",
+            "B": "Naive but open attitude",
+            "C": "Psychologically closed stance",
+            "D": "Impaired defensive ability"
+        },
+        "predicted_answer": "C",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 23511,
+            "completion_tokens": 2077
+        },
+        "time_elapsed": 40.02382779121399
     },
     {
         "idx": "322_clinical_laboratory_scientist",
@@ -1500,6 +1620,26 @@
         "time_elapsed": 12.446274042129517
     },
     {
+        "idx": "60_speech_pathologist",
+        "realidx": "60_speech_pathologist",
+        "question": "Which of the following is the correct interpretation of the results of an electroglottographic waveform test? Options: (C) In falsetto, the glottal closure index is smaller than the glottal opening index. (B) In Fry phonation, the glottal closure index is larger than the glottal opening index. (A) In vocal fold paralysis, the glottal closure index is smaller than the glottal opening index. (D) In adductor spasmodic dysphonia, the glottal closure index is larger than the glottal opening index.",
+        "answer_idx": "B",
+        "answer": "In Fry phonation, the glottal closure index is larger than the glottal opening index.",
+        "options": {
+            "A": "In vocal fold paralysis, the glottal closure index is smaller than the glottal opening index.",
+            "B": "In Fry phonation, the glottal closure index is larger than the glottal opening index.",
+            "C": "In falsetto, the glottal closure index is smaller than the glottal opening index.",
+            "D": "In adductor spasmodic dysphonia, the glottal closure index is larger than the glottal opening index."
+        },
+        "predicted_answer": "D",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 370655,
+            "completion_tokens": 7974
+        },
+        "time_elapsed": 128.6506690979004
+    },
+    {
         "idx": "61_biomedical_engineer",
         "realidx": "61_biomedical_engineer",
         "question": "What is the phenomenon where substances move in only one direction due to the selective permeability of the cell membrane? Options: (A) Osmosis (D) Solvent drag (B) Active transport (C) Diffusion",
@@ -1638,6 +1778,26 @@
             "completion_tokens": 688
         },
         "time_elapsed": 10.01027774810791
+    },
+    {
+        "idx": "66_speech_pathologist",
+        "realidx": "66_speech_pathologist",
+        "question": "What is the role of a speech-language pathologist when applying the response to intervention (RTI) model? Options: (D) Screen children with language disorders early and refer them to specialized institutions. (C) Separate the subjects from the regular curriculum for speech therapy. (B) Support small group and individualized programs. (A) Select and intervene with subjects based on the ability-achievement discrepancy model.",
+        "answer_idx": "A",
+        "answer": "Select and intervene with subjects based on the ability-achievement discrepancy model.",
+        "options": {
+            "A": "Select and intervene with subjects based on the ability-achievement discrepancy model.",
+            "B": "Support small group and individualized programs.",
+            "C": "Separate the subjects from the regular curriculum for speech therapy.",
+            "D": "Screen children with language disorders early and refer them to specialized institutions."
+        },
+        "predicted_answer": "B",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 25847,
+            "completion_tokens": 1981
+        },
+        "time_elapsed": 50.71463871002197
     },
     {
         "idx": "6_speech_pathologist",

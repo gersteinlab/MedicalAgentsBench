@@ -330,6 +330,32 @@
         "time_elapsed": 10.970269918441772
     },
     {
+        "idx": 6050,
+        "realidx": 6050,
+        "question": "Which of the following is a function of biotin?\n Options: (D) Synthesis of purine nucleotides (J) Synthesis of methylene tetrahydrofolate (G) Conversion of phenylalanine to tyrosine (C) Synthesis of methionine from homocysteine (A) Oxidation of glucose to carbon dioxide and water (B) Conversion of pyruvate to lactate (E) Decarboxylation of amino acids to form amine neurotransmitters (F) Synthesis of fatty acids from acetyl-CoA (I) Carboxylation of pyruvate to oxaloacetate (H) Conversion of glucose to glycogen",
+        "answer_idx": "I",
+        "answer": "Carboxylation of pyruvate to oxaloacetate",
+        "options": {
+            "A": "Oxidation of glucose to carbon dioxide and water",
+            "B": "Conversion of pyruvate to lactate",
+            "C": "Synthesis of methionine from homocysteine",
+            "D": "Synthesis of purine nucleotides",
+            "E": "Decarboxylation of amino acids to form amine neurotransmitters",
+            "F": "Synthesis of fatty acids from acetyl-CoA",
+            "G": "Conversion of phenylalanine to tyrosine",
+            "H": "Conversion of glucose to glycogen",
+            "I": "Carboxylation of pyruvate to oxaloacetate",
+            "J": "Synthesis of methylene tetrahydrofolate"
+        },
+        "predicted_answer": "I",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 5158,
+            "completion_tokens": 485
+        },
+        "time_elapsed": 8.953092098236084
+    },
+    {
         "idx": 6051,
         "realidx": 6051,
         "question": "Which of the following is a function of biotin?\n Options: (E) Decarboxylation of amino acids to form amine neurotransmitters (B) Conversion of pyruvate to lactate (D) Synthesis of purine nucleotides (C) Synthesis of methionine from homocysteine (H) Conversion of glucose to glycogen (J) Synthesis of methylene tetrahydrofolate (A) Oxidation of glucose to carbon dioxide and water (G) Conversion of phenylalanine to tyrosine (F) Synthesis of fatty acids from acetyl-CoA (I) Carboxylation of pyruvate to oxaloacetate",
@@ -479,6 +505,57 @@
             "completion_tokens": 1383
         },
         "time_elapsed": 45.93771982192993
+    },
+    {
+        "idx": 6062,
+        "realidx": 6062,
+        "question": "Which of these factors increases the risk for lung cancer?\n Options: (J) Drinking green tea (F) Low protein intake (H) Obesity (C) Eating citrus fruits (D) Alcohol (G) Vitamin D deficiency (B) High fiber diet (E) Lack of physical activity (I) High dose \u00df-carotene supplements (A) Saturated fat",
+        "answer_idx": "I",
+        "answer": "High dose \u00df-carotene supplements",
+        "options": {
+            "A": "Saturated fat",
+            "B": "High fiber diet",
+            "C": "Eating citrus fruits",
+            "D": "Alcohol",
+            "E": "Lack of physical activity",
+            "F": "Low protein intake",
+            "G": "Vitamin D deficiency",
+            "H": "Obesity",
+            "I": "High dose \u00df-carotene supplements",
+            "J": "Drinking green tea"
+        },
+        "predicted_answer": "I",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 393405,
+            "completion_tokens": 8892
+        },
+        "time_elapsed": 157.98274779319763
+    },
+    {
+        "idx": 6064,
+        "realidx": 6064,
+        "question": "Which diseases are not less frequent among vegetarians?\n Options: (C) Kidney stones (D) Diabetes (F) Stroke (B) Hypertension (E) Respiratory diseases (A) Colorectal cancer (H) Obesity (G) Ischaemic heart disease (I) Diverticular disease",
+        "answer_idx": "E",
+        "answer": "Respiratory diseases",
+        "options": {
+            "A": "Colorectal cancer",
+            "B": "Hypertension",
+            "C": "Kidney stones",
+            "D": "Diabetes",
+            "E": "Respiratory diseases",
+            "F": "Stroke",
+            "G": "Ischaemic heart disease",
+            "H": "Obesity",
+            "I": "Diverticular disease"
+        },
+        "predicted_answer": "I",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 286651,
+            "completion_tokens": 5629
+        },
+        "time_elapsed": 217.25610947608948
     },
     {
         "idx": 6067,
@@ -906,6 +983,32 @@
         "time_elapsed": 9.85724687576294
     },
     {
+        "idx": 6145,
+        "realidx": 6145,
+        "question": "In the discharge checklist recommended by the Department of Health (2004), who should be involved in completing the form? Options: (D) The GP, consultant, and named nurse. (A) The ward clerk, GP, and patient. (J) The ward clerk, consultant, and named nurse. (C) The GP, patient, and ward clerk. (G) The nurse, patient, and ward clerk. (B) The nurse, ward clerk, and consultant. (F) The consultant, named nurse, and GP. (E) The consultant, patient, and named nurse. (H) The nurse, GP, and ward clerk. (I) The nurse, consultant, and GP.",
+        "answer_idx": "G",
+        "answer": "The nurse, patient, and ward clerk.",
+        "options": {
+            "A": "The ward clerk, GP, and patient.",
+            "B": "The nurse, ward clerk, and consultant.",
+            "C": "The GP, patient, and ward clerk.",
+            "D": "The GP, consultant, and named nurse.",
+            "E": "The consultant, patient, and named nurse.",
+            "F": "The consultant, named nurse, and GP.",
+            "G": "The nurse, patient, and ward clerk.",
+            "H": "The nurse, GP, and ward clerk.",
+            "I": "The nurse, consultant, and GP.",
+            "J": "The ward clerk, consultant, and named nurse."
+        },
+        "predicted_answer": "F",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 5494,
+            "completion_tokens": 509
+        },
+        "time_elapsed": 15.523682117462158
+    },
+    {
         "idx": 6146,
         "realidx": 6146,
         "question": "Which of the following is true regarding the complications of a large goitre? Options: (E) It causes a more florid thyrotoxicosis than a smaller goitre (G) It causes stridor due to compression of the oesophagus (D) It causes hoarseness due to compression of the trachea (F) It can cause hyperthyroidism due to overproduction of thyroid hormones (B) It causes severe headaches due to increased pressure in the neck area (J) Dysphagia is an indication for surgery (I) It increases the risk of thyroid cancer (H) It leads to a decreased production of thyroid hormones causing hypothyroidism (C) It causes shortness of breath due to compression of the lungs (A) It causes tinnitus due to compression of the auditory canal",
@@ -982,6 +1085,32 @@
             "completion_tokens": 511
         },
         "time_elapsed": 9.883790493011475
+    },
+    {
+        "idx": 6154,
+        "realidx": 6154,
+        "question": "The term \"senescence\" refers to Options: (E) The process of becoming older (H) The process of physical growth (A) The loss of physical abilities (F) The acquisition of knowledge and wisdom (J) The increase in physical strength (G) The loss of mental abilities (C) The development of disease (B) The process of cellular division (I) An increased vulnerability (D) Biological aging",
+        "answer_idx": "I",
+        "answer": "An increased vulnerability",
+        "options": {
+            "A": "The loss of physical abilities",
+            "B": "The process of cellular division",
+            "C": "The development of disease",
+            "D": "Biological aging",
+            "E": "The process of becoming older",
+            "F": "The acquisition of knowledge and wisdom",
+            "G": "The loss of mental abilities",
+            "H": "The process of physical growth",
+            "I": "An increased vulnerability",
+            "J": "The increase in physical strength"
+        },
+        "predicted_answer": "D",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 5040,
+            "completion_tokens": 479
+        },
+        "time_elapsed": 9.279518842697144
     },
     {
         "idx": 6157,
@@ -1389,6 +1518,32 @@
         "time_elapsed": 67.28485941886902
     },
     {
+        "idx": 6201,
+        "realidx": 6201,
+        "question": "Under conditions of metabolic or other stress, which of the following amino acids generally regarded as being dispensable may be required in greater amount than can readily be synthesised in the body?\n Options: (D) Glutamine (H) Cysteine (E) Arginine (A) Glutamate (C) Alanine (I) Aspartate (B) Tyrosine (G) Proline (J) Serine (F) Glycine",
+        "answer_idx": "F",
+        "answer": "Glycine",
+        "options": {
+            "A": "Glutamate",
+            "B": "Tyrosine",
+            "C": "Alanine",
+            "D": "Glutamine",
+            "E": "Arginine",
+            "F": "Glycine",
+            "G": "Proline",
+            "H": "Cysteine",
+            "I": "Aspartate",
+            "J": "Serine"
+        },
+        "predicted_answer": "D",
+        "difficulty": "advanced",
+        "token_usage": {
+            "prompt_tokens": 14728,
+            "completion_tokens": 1081
+        },
+        "time_elapsed": 139.2822768688202
+    },
+    {
         "idx": 6203,
         "realidx": 6203,
         "question": "Which of the following is closest to the amount of retinol formed from \u00df-carotene?\n Options: (E) 0.5 mol retinol /mol \u00df-carotene (B) 0.25 mol retinol /mol \u00df-carotene (F) 3 mol retinol /mol \u00df-carotene (J) 0.1 mol retinol /mol \u00df-carotene (D) 0.15 mol retinol /mol \u00df-carotene (C) 0.05 mol retinol /mol \u00df-carotene (I) 2 mol retinol /mol \u00df-carotene (A) 0.2 mol retinol /mol \u00df-carotene (H) 0.75 mol retinol /mol \u00df-carotene (G) 1 mol retinol /mol \u00df-carotene",
@@ -1545,6 +1700,32 @@
         "time_elapsed": 16.631874084472656
     },
     {
+        "idx": 6219,
+        "realidx": 6219,
+        "question": "A cross between two true breeding lines one with dark blue flowers and one with bright white flowers produces F1 offspring that are light blue. When the F1 progeny are selfed a 1:2:1 ratio of dark blue to light blue to white flowers is observed. What genetic phenomenon is consistent with these results? Options: (J) inbreeding depression (B) polygenic inheritance (D) pleiotropy (H) codominance (I) incomplete dominance (C) epistasis (F) genetic drift (G) genetic linkage (E) lethal alleles (A) overdominance",
+        "answer_idx": "I",
+        "answer": "incomplete dominance",
+        "options": {
+            "A": "overdominance",
+            "B": "polygenic inheritance",
+            "C": "epistasis",
+            "D": "pleiotropy",
+            "E": "lethal alleles",
+            "F": "genetic drift",
+            "G": "genetic linkage",
+            "H": "codominance",
+            "I": "incomplete dominance",
+            "J": "inbreeding depression"
+        },
+        "predicted_answer": "I",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 5304,
+            "completion_tokens": 534
+        },
+        "time_elapsed": 9.726516008377075
+    },
+    {
         "idx": 6222,
         "realidx": 6222,
         "question": "Which one of the following statements about the growth of the mandible is correct? Options: (D) The mandibular foramen shifts position during growth (F) The ossification centre appears about 12 weeks I.U.L medial to Meckel's cartilage (E) The condylar growth cartilage ceases activity at puberty (I) The mandible stops growing at the onset of adolescence (B) The mental symphysis never fully closes (A) The functional matrix acting on the angle of the mandible is the medial pterygoid muscle (C) The ossification centre appears about 8 weeks I.U.L medial to Meckel's cartilage (G) The functional matrix acting on the angle of the mandible is the lateral pterygoid muscle (H) The condylar growth cartilage remains active throughout life (J) The mental symphysis closes at about 1 year postnatally",
@@ -1621,6 +1802,32 @@
             "completion_tokens": 531
         },
         "time_elapsed": 10.91147780418396
+    },
+    {
+        "idx": 6248,
+        "realidx": 6248,
+        "question": "A 28-year-old man comes to the office because he would like to quit smoking cigarettes. He says, \"I cannot go more than a day without cigarettes because I get so anxious and irritable. I even wake up at night to smoke.\" The patient began smoking cigarettes at age 12 years; he was smoking two packs of cigarettes daily by age 17 years, and he has not curtailed his use since that time. He does not drink alcoholic beverages or use illicit drugs. Medical history is remarkable for childhood febrile seizures. He takes no medications. Vital signs are normal. The patient is interested in using a nicotine patch and bupropion therapy because he says his friend found the treatments to be helpful. In combining these two therapies, this patient is at greatest risk for which of the following? Options: (A) Hypertension (C) Increased anxiety (F) Liver toxicity (J) Respiratory distress (H) The patient is at no increased risk (I) Seizures (B) Heart arrhythmia (D) Polyuria (E) Renal insufficiency (G) Hypoglycemia",
+        "answer_idx": "H",
+        "answer": "The patient is at no increased risk",
+        "options": {
+            "A": "Hypertension",
+            "B": "Heart arrhythmia",
+            "C": "Increased anxiety",
+            "D": "Polyuria",
+            "E": "Renal insufficiency",
+            "F": "Liver toxicity",
+            "G": "Hypoglycemia",
+            "H": "The patient is at no increased risk",
+            "I": "Seizures",
+            "J": "Respiratory distress"
+        },
+        "predicted_answer": "I",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 5491,
+            "completion_tokens": 538
+        },
+        "time_elapsed": 9.58624267578125
     },
     {
         "idx": 6249,
@@ -1857,6 +2064,32 @@
         "time_elapsed": 9.779786109924316
     },
     {
+        "idx": 6272,
+        "realidx": 6272,
+        "question": "Which of the following statements about the protein:energy ratio of the requirement is correct?\n Options: (A) Infants and children need the most protein dense food (F) Teenagers are most susceptible to protein deficient diets (C) Infants are most susceptible to protein deficient diets (E) Toddlers need the most protein dense food (H) The elderly need the most protein dense food (J) Pregnant women need the most protein dense food (B) Young adults need the most protein dense food (D) Adults in their middle age need the most protein dense food (I) Children are most susceptible to protein deficient diets (G) The elderly are most susceptible to protein deficient diets",
+        "answer_idx": "H",
+        "answer": "The elderly need the most protein dense food",
+        "options": {
+            "A": "Infants and children need the most protein dense food",
+            "B": "Young adults need the most protein dense food",
+            "C": "Infants are most susceptible to protein deficient diets",
+            "D": "Adults in their middle age need the most protein dense food",
+            "E": "Toddlers need the most protein dense food",
+            "F": "Teenagers are most susceptible to protein deficient diets",
+            "G": "The elderly are most susceptible to protein deficient diets",
+            "H": "The elderly need the most protein dense food",
+            "I": "Children are most susceptible to protein deficient diets",
+            "J": "Pregnant women need the most protein dense food"
+        },
+        "predicted_answer": "C",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 29911,
+            "completion_tokens": 1586
+        },
+        "time_elapsed": 48.72928285598755
+    },
+    {
         "idx": 6274,
         "realidx": 6274,
         "question": "The best available evidence for an association between amount of sugars and risk of dental caries comes from which type of study design?\n Options: (G) Qualitative study (A) Case-control study (J) Ecological study (B) Longitudinal study (H) Randomised controlled (C) Non-randomised controlled (D) Cross sectional observational (E) Experimental study (I) Cohort (F) Meta-analysis",
@@ -1907,6 +2140,32 @@
             "completion_tokens": 2049
         },
         "time_elapsed": 58.74841570854187
+    },
+    {
+        "idx": 6277,
+        "realidx": 6277,
+        "question": "Most pandemics have arisen from influenza viruses from which of the following animals? Options: (F) Horses (J) Bats (H) Cows (D) Humans (A) Wild birds (E) Dogs (B) Cats (I) Chickens (G) Pigs (C) Fish",
+        "answer_idx": "G",
+        "answer": "Pigs",
+        "options": {
+            "A": "Wild birds",
+            "B": "Cats",
+            "C": "Fish",
+            "D": "Humans",
+            "E": "Dogs",
+            "F": "Horses",
+            "G": "Pigs",
+            "H": "Cows",
+            "I": "Chickens",
+            "J": "Bats"
+        },
+        "predicted_answer": "A",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 4927,
+            "completion_tokens": 533
+        },
+        "time_elapsed": 9.857083082199097
     },
     {
         "idx": 6278,
@@ -1980,6 +2239,32 @@
         "time_elapsed": 10.257794618606567
     },
     {
+        "idx": 6290,
+        "realidx": 6290,
+        "question": "All other things being equal, which of the following persons is likely to live the longest? Options: (J) An Asian woman (B) A Hispanic man (C) A white woman (H) A Native American woman (E) A white man (F) A Native American man (I) A black man (D) An Asian man (G) A Hispanic woman (A) A black woman",
+        "answer_idx": "C",
+        "answer": "A white woman",
+        "options": {
+            "A": "A black woman",
+            "B": "A Hispanic man",
+            "C": "A white woman",
+            "D": "An Asian man",
+            "E": "A white man",
+            "F": "A Native American man",
+            "G": "A Hispanic woman",
+            "H": "A Native American woman",
+            "I": "A black man",
+            "J": "An Asian woman"
+        },
+        "predicted_answer": "C",
+        "difficulty": "advanced",
+        "token_usage": {
+            "prompt_tokens": 13765,
+            "completion_tokens": 2030
+        },
+        "time_elapsed": 123.62019371986389
+    },
+    {
         "idx": 6291,
         "realidx": 6291,
         "question": "Which of the following age differences could be, in part, a cohort effect? Differences in Options: (A) Heart Disease (E) Depression (J) Hypertension (I) Obesity (C) Suicide (B) Alcoholism (H) Asthma (F) Schizophrenia (G) Dementia (D) Diabetes",
@@ -2032,6 +2317,32 @@
         "time_elapsed": 51.057379722595215
     },
     {
+        "idx": 6294,
+        "realidx": 6294,
+        "question": "The risk of abnormality in the child of a mother with untreated phenylketonuria is: Options: (H) 30% (F) 1% (J) 90% (I) Almost 100% (D) 60% (G) 10% (C) 75% (B) 15% (A) 25% (E) 50%",
+        "answer_idx": "I",
+        "answer": "Almost 100%",
+        "options": {
+            "A": "25%",
+            "B": "15%",
+            "C": "75%",
+            "D": "60%",
+            "E": "50%",
+            "F": "1%",
+            "G": "10%",
+            "H": "30%",
+            "I": "Almost 100%",
+            "J": "90%"
+        },
+        "predicted_answer": "I",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 5347,
+            "completion_tokens": 557
+        },
+        "time_elapsed": 9.448127269744873
+    },
+    {
         "idx": 6298,
         "realidx": 6298,
         "question": "The proportion of babies that have an abnormality identifiable at birth is _____. Options: (A) 1 in 100 (E) 1 in 1000 (J) 1 in 500 (G) 1 in 25 (C) 1 in 5 (D) 1 in 10 (B) 1 in 50 (F) 1 in 20 (H) 1 in 200 (I) 1 in 40",
@@ -2082,6 +2393,32 @@
             "completion_tokens": 2072
         },
         "time_elapsed": 52.27641296386719
+    },
+    {
+        "idx": 6300,
+        "realidx": 6300,
+        "question": "Which of the following statements is true of the temporomandibular joint? Options: (G) Its articular surfaces are covered by fibrocartilage (D) Proprioceptive information is carried by the masseteric and auriculotemporal nerves. (J) It is a pivot type of synovial joint (C) It is a hinge type of synovial joint (E) Proprioceptive information is carried by the glossopharyngeal and vagus nerves. (I) It has an articular disc of hyaline cartilage (B) Proprioceptive information is carried by the chorda tympani and deep temporal nerves (H) Proprioceptive information is carried by the facial and trigeminal nerves (A) It has an articular disc of fibrocartilage (F) Its articular surfaces are covered by hyaline cartilage",
+        "answer_idx": "D",
+        "answer": "Proprioceptive information is carried by the masseteric and auriculotemporal nerves.",
+        "options": {
+            "A": "It has an articular disc of fibrocartilage",
+            "B": "Proprioceptive information is carried by the chorda tympani and deep temporal nerves",
+            "C": "It is a hinge type of synovial joint",
+            "D": "Proprioceptive information is carried by the masseteric and auriculotemporal nerves.",
+            "E": "Proprioceptive information is carried by the glossopharyngeal and vagus nerves.",
+            "F": "Its articular surfaces are covered by hyaline cartilage",
+            "G": "Its articular surfaces are covered by fibrocartilage",
+            "H": "Proprioceptive information is carried by the facial and trigeminal nerves",
+            "I": "It has an articular disc of hyaline cartilage",
+            "J": "It is a pivot type of synovial joint"
+        },
+        "predicted_answer": "G",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 27561,
+            "completion_tokens": 2202
+        },
+        "time_elapsed": 39.9814658164978
     },
     {
         "idx": 6301,

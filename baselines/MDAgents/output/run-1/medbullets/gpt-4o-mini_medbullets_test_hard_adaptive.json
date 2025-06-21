@@ -1,5 +1,26 @@
 [
     {
+        "idx": 0,
+        "realidx": 0,
+        "question": "A 64-year-old man presents to the emergency room with a headache and nausea. He reports that he was rocking his grandson to sleep when the symptoms began. He states the pain is constant and is primarily located on his right side. When asked to indicate the area of pain, he says that it surrounds his eye and upper forehead. He had one episode of vomiting. The patient also reports difficulty seeing out of his right eye, which he attributes to excessive tearing. The patient\u2019s past medical history is significant for hypertension. His medications include hydrochlorothiazide. His temperature is 98.6\u00b0F (37\u00b0C), blood pressure is 135/91 mmHg, pulse is 72/min, and respirations are 12/min. The patient\u2019s right eye is shown in Figure A. Upon physical examination, the right pupil is minimally responsive to light and the globe feels firm. A right-sided carotid bruit is appreciated. Which of the following is the most appropriate prophylaxis for this patient\u2019s condition? Options: (A) Acetazolamide (D) Epinephrine (C) Clopidogrel (E) Verapamil (B) Amitriptyline",
+        "answer_idx": "A",
+        "answer": "Acetazolamide",
+        "options": {
+            "A": "Acetazolamide",
+            "B": "Amitriptyline",
+            "C": "Clopidogrel",
+            "D": "Epinephrine",
+            "E": "Verapamil"
+        },
+        "predicted_answer": "A",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 7851,
+            "completion_tokens": 629
+        },
+        "time_elapsed": 12.372464656829834
+    },
+    {
         "idx": 5,
         "realidx": 5,
         "question": "A 9-year-old girl presents to the emergency department with a fever and a change in her behavior. She presented with similar symptoms 6 weeks ago and was treated for an Escherchia coli infection. She also was treated for a urinary tract infection 10 weeks ago. Her mother says that last night her daughter felt ill, and her condition has been worsening. Her daughter experienced a severe headache and had a stiff neck. This morning she was minimally responsive, vomited several times, and produced a small amount of dark cloudy urine. The patient was born at 39 weeks and met all her developmental milestones. She is currently up to date on her vaccinations and did not have infections during early childhood. Her parents are divorced and her father has noted she does not seem to get sick when he takes care of her. Her temperature is 99.5\u00b0F (37.5\u00b0C), blood pressure is 60/35 mmHg, pulse is 190/min, respirations are 33/min, and oxygen saturation is 98% on room air. The patient is started on intravenous fluids, vasopressors, and broad-spectrum antibiotics. Which of the following is the most appropriate underlying explanation for this patient's presentation? Options: (E) Urinary tract infection (D) Meningitis (A) Gastroenteritis (B) Immunodeficiency (C) Intentional contamination",
@@ -19,6 +40,27 @@
             "completion_tokens": 1513
         },
         "time_elapsed": 100.3072943687439
+    },
+    {
+        "idx": 8,
+        "realidx": 8,
+        "question": "A 67-year-old man presents to the emergency department after fainting. He was outside tending to his lawn for several hours in the heat, when he stood up suddenly from pulling weeds and fainted. He denies any preceding symptoms and returned to baseline within 1 minute. The patient is not aware of any medical problems and just started seeing a primary care physician last week. He recently used a friend's prescription for ondansetron for nausea. His temperature is 99.3\u00b0F (37.4\u00b0C), blood pressure is 142/88 mmHg, pulse is 107/min, respirations are 14/min, and oxygen saturation is 99% on room air. Physical exam reveals intact cranial nerves, normal strength and sensation, and a stable gait. His abdomen is soft and nontender. An ECG is performed as seen in Figure A. Which of the following is the most likely diagnosis based on this patient\u2019s ECG? Options: (C) Intermittent torsades des pointes (B) Hypokalemia (D) Previous myocardial ischemia (E) Pulmonary embolism (A) Acute myocardial infarction",
+        "answer_idx": "D",
+        "answer": "Previous myocardial ischemia",
+        "options": {
+            "A": "Acute myocardial infarction",
+            "B": "Hypokalemia",
+            "C": "Intermittent torsades des pointes",
+            "D": "Previous myocardial ischemia",
+            "E": "Pulmonary embolism"
+        },
+        "predicted_answer": "C",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 7638,
+            "completion_tokens": 1072
+        },
+        "time_elapsed": 13.131154298782349
     },
     {
         "idx": 9,
@@ -313,6 +355,27 @@
             "completion_tokens": 1979
         },
         "time_elapsed": 56.79167318344116
+    },
+    {
+        "idx": 56,
+        "realidx": 56,
+        "question": "A 69-year-old man presents to the emergency department with shortness of breath. The patient has presented 3 times this month with similar complaints. He states his shortness of breath started when he was walking from his car to a local restaurant. He does not see a primary care physician and is not currently taking any medications. He drinks alcohol socially and does not smoke. His temperature is 99.5\u00b0F (37.5\u00b0C), pulse is 100/min, blood pressure is 130/90 mmHg, respirations are 18/min, and oxygen saturation is 96% on room air. On physical exam, he appears fatigued and the cardiovascular exam reveals an additional heart sound after S2. A pulmonary exam is notable for bilateral crackles and an abdominal exam reveals an obese abdomen without pain in any of the quadrants. Lower extremity pitting edema is noted bilaterally. Which of the sets of lab values shown in Figure A would most likely be seen in this patient? Options: (A) A (D) D (B) B (C) C (E) E",
+        "answer_idx": "C",
+        "answer": "C",
+        "options": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+        },
+        "predicted_answer": "B",
+        "difficulty": "advanced",
+        "token_usage": {
+            "prompt_tokens": 14375,
+            "completion_tokens": 2022
+        },
+        "time_elapsed": 118.87821817398071
     },
     {
         "idx": 60,
@@ -672,6 +735,48 @@
         "time_elapsed": 57.91914343833923
     },
     {
+        "idx": 121,
+        "realidx": 121,
+        "question": "A 24-year-old woman presents to clinic for a routine annual exam. She has generally been feeling well, but notes feeling intermittent palpitations over the past few months. Her past medical history is unremarkable and she is not currently taking any medications. She denies drinking alcohol, smoking cigarettes, or using recreational drugs. She attributes her palpitations to recently drinking more caffeine, but would like to obtain an electrocardiogram since her symptoms are worrisome and affecting her ability to concentrate on her career as a fitness instructor. Her temperature is 36.9\u00b0C (98.4\u00b0F), blood pressure is 116/76 mmHg, pulse is 55/min, respirations are 12/min, and oxygen saturation is 98% on room air. Her electrocardiogram is shown in Figure A. Which of the following is the most likely diagnosis? Options: (D) Sinus bradycardia (B) Second degree atrioventricular block, Mobitz type I (C) Second degree atrioventricular block, Mobitz type II (A) First degree atrioventricular block (E) Third degree atrioventricular block",
+        "answer_idx": "B",
+        "answer": "Second degree atrioventricular block, Mobitz type I",
+        "options": {
+            "A": "First degree atrioventricular block",
+            "B": "Second degree atrioventricular block, Mobitz type I",
+            "C": "Second degree atrioventricular block, Mobitz type II",
+            "D": "Sinus bradycardia",
+            "E": "Third degree atrioventricular block"
+        },
+        "predicted_answer": "C",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 35245,
+            "completion_tokens": 1979
+        },
+        "time_elapsed": 41.392152547836304
+    },
+    {
+        "idx": 125,
+        "realidx": 125,
+        "question": "A 59-year-old man presents to his primary care physician for fatigue. In general, he has been in good health; however, he recently has experienced weight loss, abdominal pain, and general fatigue. He has a medical history of anxiety, diabetes, a fracture of his foot sustained when he tripped, and a recent cold that caused him to miss work for 1 week. His current medications include metformin, insulin, buspirone, vitamin D, calcium, and sodium docusate. His temperature is 99.5\u00b0F (37.5\u00b0C), blood pressure is 150/100 mmHg, pulse is 90/min, respirations are 18/min, and oxygen saturation is 98% on room air. Physical exam reveals a calm gentleman. A mild systolic murmur is heard in the left upper sternal region. The rest of the physical exam is within normal limits. Laboratory values are ordered as seen below. Hemoglobin: 12 g/dL Hematocrit: 36% Leukocyte count: 66,500/mm^3 with normal differential Platelet count: 177,000/mm^3 Leukocyte alkaline phosphatase: elevated Serum: Na+: 139 mEq/L Cl-: 100 mEq/L K+: 4.3 mEq/L BUN: 20 mg/dL Glucose: 120 mg/dL Creatinine: 1.1 mg/dL Ca2+: 10.9 mEq/L AST: 12 U/L ALT: 10 U/L Which of the following is the most likely diagnosis? Options: (A) Acute lymphoblastic lymphoma (B) Chronic lymphocytic leukemia (E) Multiple myeloma (C) Chronic myeloid leukemia (D) Leukemoid reaction",
+        "answer_idx": "D",
+        "answer": "Leukemoid reaction",
+        "options": {
+            "A": "Acute lymphoblastic lymphoma",
+            "B": "Chronic lymphocytic leukemia",
+            "C": "Chronic myeloid leukemia",
+            "D": "Leukemoid reaction",
+            "E": "Multiple myeloma"
+        },
+        "predicted_answer": "C",
+        "difficulty": "advanced",
+        "token_usage": {
+            "prompt_tokens": 15752,
+            "completion_tokens": 1435
+        },
+        "time_elapsed": 126.28437995910645
+    },
+    {
         "idx": 126,
         "realidx": 126,
         "question": "A 65-year-old man presents to the emergency department with anxiety and intermittent palpitations. He began feeling the palpitations 3 days ago while eating dinner. He denies chest pain, shortness of breath, or loss of consciousness. He has a history of hypertension, major depressive disorder, Raynaud disease, and chronic obstructive pulmonary disease (COPD) on 2 liters of oxygen at home. Current medications include lisinopril, inhaled umeclidinium-vilanterol, and as-needed albuterol. He drinks 4 beers a day and has smoked 1 pack of cigarettes a day for 40 years. His temperature is 98.9\u00b0 F (37.2\u00b0 C), blood pressure is 130/85 mmHg, pulse is 125/min, and respirations are 16/min. Physical exam is notable for an irregular pulse and scattered end-expiratory wheezes. An echocardiogram performed 1 month ago showed a left ventricular ejection fraction of 60-65%. The patient requires 3 liters of oxygen today. An ECG is performed as seen in Figure A. Which of the following is the most appropriate treatment for the patient\u2019s tachycardia? Options: (C) Digoxin (B) Clopidogrel (A) Amiodarone (E) Verapamil (D) Metoprolol",
@@ -754,6 +859,27 @@
             "completion_tokens": 2122
         },
         "time_elapsed": 50.80009126663208
+    },
+    {
+        "idx": 144,
+        "realidx": 144,
+        "question": "A 27-year-old man presents to his primary care physician for a checkup. He has no health concerns and has not seen a physician in years. The patient has a medical history of depression treated with fluoxetine and lithium. His temperature is 99.5\u00b0F (37.5\u00b0C), blood pressure is 122/78 mmHg, pulse is 90/min, respirations are 13/min, and oxygen saturation is 98% on room air. Physical exam is notable for the finding in Figure A. Which of the following represents the most likely risk factor for this patient's presenting condition? Options: (A) Alcohol consumption (E) Sexual intercourse (B) Antibiotic use (C) Intravenous drug use (D) Poor dental hygiene",
+        "answer_idx": "A",
+        "answer": "Alcohol consumption",
+        "options": {
+            "A": "Alcohol consumption",
+            "B": "Antibiotic use",
+            "C": "Intravenous drug use",
+            "D": "Poor dental hygiene",
+            "E": "Sexual intercourse"
+        },
+        "predicted_answer": "D",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 313244,
+            "completion_tokens": 5659
+        },
+        "time_elapsed": 152.5704894065857
     },
     {
         "idx": 145,
@@ -1155,6 +1281,27 @@
         "time_elapsed": 111.12875390052795
     },
     {
+        "idx": 226,
+        "realidx": 226,
+        "question": "A 25-year-old man is brought to the emergency department by paramedics for altered mental status. He was found lying down at a bus stop unresponsive. On arrival, the patient has slurred speech and is somnolent. Further is unable to be elicited. His temperature is 98.0\u00b0F (36.7\u00b0C), blood pressure is 130/80 mmHg, pulse is 80/min, and respirations are 12/min with a saturation of 97% on room air. Physical exam reveals a sleeping man with miotic pupils. The patient is easily arousable to voice and sternal rub but falls asleep rapidly. He has decreased bowel sounds. He is able to state his name and knows that he is at the hospital and has an otherwise normal neurologic exam. Which of the following is the most appropriate management? Options: (B) Disulfiram (D) Naloxone (C) Flumazenil (A) Atropine (E) Observation",
+        "answer_idx": "E",
+        "answer": "Observation",
+        "options": {
+            "A": "Atropine",
+            "B": "Disulfiram",
+            "C": "Flumazenil",
+            "D": "Naloxone",
+            "E": "Observation"
+        },
+        "predicted_answer": "D",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 6588,
+            "completion_tokens": 772
+        },
+        "time_elapsed": 23.105127096176147
+    },
+    {
         "idx": 227,
         "realidx": 227,
         "question": "A 32-year-old man presents to the emergency department with pain upon defecation. His symptoms started a few weeks ago but have been worsening. Sometimes he notes blood on the toilet paper. He has to strain to have bowel movements and has trouble defecating secondary to pain. He is generally healthy and does not smoke. The patient is a software engineer and enjoys hiking, going to nightclubs, and dancing. His temperature is 98.1\u00b0F (36.7\u00b0C), blood pressure is 112/83 mmHg, pulse is 83/min, respirations are 13/min, and oxygen saturation is 98% on room air. Physical exam reveals a small, superficial fissure that is lateral to the anus and lateral to the midline. Which of the following is the most appropriate management for this patient? Options: (E) Topical lidocaine, sitz baths, and fiber supplements (A) CT scan of the abdomen and pelvis (C) Surgical excision (B) Incision, drainage, ciprofloxacin, and metronidazole (D) Testing for HIV, fecal occult blood, and sexually transmitted diseases",
@@ -1470,6 +1617,27 @@
         "time_elapsed": 121.51213502883911
     },
     {
+        "idx": 278,
+        "realidx": 278,
+        "question": "A 16-year-old girl who recently immigrated to the United States from Bolivia presents to her primary care physician with a chief complaint of inattentiveness in school. The patient's teacher describes her as occasionally \"daydreaming\" for periods of time during where the patient does not respond or participate in school activities. Nothing has helped the patient change her behavior, including parent-teacher conferences or punishment. The patient has no other concerns. The only other concern that the patient's mother has is that, upon awakening, she notices that sometimes the patient's arm will jerk back and forth. The patient states she is not doing this intentionally. The patient has an unknown medical history and is currently not on any medications. She is not sexually active and does not intend to become pregnant in the near future. Her temperature is 98.6\u00b0F (37\u00b0C), blood pressure is 112/74 mmHg, pulse is 63/min, and respirations are 11/min. On physical exam, you note a young, healthy girl whose neurological exam is within normal limits. Which of the following is the most appropriate initial treatment? Options: (B) Cognitive behavioral therapy (D) Lamotrigine (A) Carbamazepine (E) Valproic acid (C) Ethosuximide",
+        "answer_idx": "E",
+        "answer": "Valproic acid",
+        "options": {
+            "A": "Carbamazepine",
+            "B": "Cognitive behavioral therapy",
+            "C": "Ethosuximide",
+            "D": "Lamotrigine",
+            "E": "Valproic acid"
+        },
+        "predicted_answer": "C",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 34278,
+            "completion_tokens": 1812
+        },
+        "time_elapsed": 41.61460018157959
+    },
+    {
         "idx": 279,
         "realidx": 279,
         "question": "A 31-year-old man presents to the emergency department for fever, malaise, and cough. For the last week, his cough has been progressively worsening, and he has been noticing blood in his sputum. He denies any recent travel or sick contacts and infrequently smokes cigarettes. Approximately 5 weeks ago, he presented with similar symptoms and was found to have a right upper lobe lung infiltrate, a CD4 count of 40/mm^3, and an HIV viral load of 115,000 copies/mL. He was appropriately treated and discharged home. Four weeks after initiation of treatment, his CD4 count was over 400/mm^3 and HIV viral load was negligible. His temperature today is 102\u00b0F (38.9\u00b0C), blood pressure is 130/90 mmHg, pulse is 100/min, and respirations are 20/min. A radiograph of the chest demonstrates new nodules in the left upper lobe and hilar adenopathy. Which of the following is the most appropriate next step in management? Options: (C) Discontinue antimicrobial treatment (B) Determine drug sensitivities against the patient\u2019s pulmonary infection (A) Continue current anti-retroviral treatment, antimicrobial, and anti-tuberculoid therapies (E) Start high-dose glucocorticoid treatment and discontinue antiretroviral therapy (D) Obtain a D-dimer level",
@@ -1510,6 +1678,27 @@
             "completion_tokens": 2099
         },
         "time_elapsed": 120.01212763786316
+    },
+    {
+        "idx": 281,
+        "realidx": 281,
+        "question": "A 6-month-old girl is brought to the pediatrician by her father for a scheduled check-up. She was in her usual state of health until 6 weeks ago when she was hospitalized for bacterial pneumonia. She received amoxicillin and had a resolution of her symptoms. Her father reports that she seems \u201cback to normal.\u201d She can roll over by herself and can sit up without support. She often babbles but sometimes does make identifiable sounds like \u201cdada\u201d and \u201cbaba.\u201d They recently started feeding her mushy cereal, which she seems to like but occasionally spits up. She has started teething and sometimes becomes \u201cfussy.\u201d Vital signs are within normal limits. A physical examination is unremarkable. The patient\u2019s father brought a 4-week follow-up chest radiograph taken at the hospital, as shown in Figure A. Which of the structures labeled in Figure A would be most likely to change in response to another infectious illness? Options: (B) B (A) A (E) E (D) D (C) C",
+        "answer_idx": "A",
+        "answer": "A",
+        "options": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+        },
+        "predicted_answer": "C",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 346079,
+            "completion_tokens": 6723
+        },
+        "time_elapsed": 128.71535634994507
     },
     {
         "idx": 284,

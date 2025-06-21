@@ -260,6 +260,26 @@
         "time_elapsed": 13.843852758407593
     },
     {
+        "idx": "19567e6c-e0f7-4201-816d-23b58786f586",
+        "realidx": "19567e6c-e0f7-4201-816d-23b58786f586",
+        "question": "Patient with PPF transfusion complaint of breathing difficulty, tachycardic, tachypnia, Had Batwing sign present in X-ray. What will be the possible reason? Options: (C) Acute renal tubular acidosis (D) Hemoglobinuria (A) Transfusion related lung injury (B) Due to overload of PPF",
+        "answer_idx": "B",
+        "answer": "Due to overload of PPF",
+        "options": {
+            "A": "Transfusion related lung injury",
+            "B": "Due to overload of PPF",
+            "C": "Acute renal tubular acidosis",
+            "D": "Hemoglobinuria"
+        },
+        "predicted_answer": "A",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 23413,
+            "completion_tokens": 1868
+        },
+        "time_elapsed": 48.905256032943726
+    },
+    {
         "idx": "1bcbe056-96b4-41aa-a7aa-044d7d2ac555",
         "realidx": "1bcbe056-96b4-41aa-a7aa-044d7d2ac555",
         "question": "A young patient is diagnosed to have irreparable tear of the rotator cuff. Treatment of choice will be: Options: (D) Acromioplasty (B) Total shoulder replacement (A) Tendon transfer (C) Reverse c shoulder replacement",
@@ -338,6 +358,26 @@
             "completion_tokens": 727
         },
         "time_elapsed": 10.905481815338135
+    },
+    {
+        "idx": "27c3f1c6-a7e4-44fc-9e48-085254585c08",
+        "realidx": "27c3f1c6-a7e4-44fc-9e48-085254585c08",
+        "question": "The hormone having the maximum effect on granulation wound healing is: Options: (D) Epinephrine (A) Thyroxine (B) Cortisone (C) Parathormone",
+        "answer_idx": "B",
+        "answer": "Cortisone",
+        "options": {
+            "A": "Thyroxine",
+            "B": "Cortisone",
+            "C": "Parathormone",
+            "D": "Epinephrine"
+        },
+        "predicted_answer": "A",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 4111,
+            "completion_tokens": 791
+        },
+        "time_elapsed": 10.597989559173584
     },
     {
         "idx": "29e07bd0-f864-4738-bdbc-491f1205287f",
@@ -440,6 +480,26 @@
         "time_elapsed": 18.390856742858887
     },
     {
+        "idx": "3419bb2a-2a24-4ddc-b217-ee00b981afeb",
+        "realidx": "3419bb2a-2a24-4ddc-b217-ee00b981afeb",
+        "question": "Optimal location for intra osseous anesthesia for mandibular second molars is Options: (D) Apical perforation and injection (B) Mesial to the molar (C) In the furcation area (A) Distal to the molar",
+        "answer_idx": "B",
+        "answer": "Mesial to the molar",
+        "options": {
+            "A": "Distal to the molar",
+            "B": "Mesial to the molar",
+            "C": "In the furcation area",
+            "D": "Apical perforation and injection"
+        },
+        "predicted_answer": "B",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 51493,
+            "completion_tokens": 3081
+        },
+        "time_elapsed": 59.55620002746582
+    },
+    {
         "idx": "36eda6ec-6654-41ba-937b-60a3052e6c49",
         "realidx": "36eda6ec-6654-41ba-937b-60a3052e6c49",
         "question": "A patient believes he is the most impoant person in the world than anyone so his neighbors and family is trying to harm him as they are jealous of him. His wife says otherwise and says he behaves like this recently only before he was working as a school-teacher peacefully and brought to OPD. He is suffering from: Options: (D) Delusion of grandiosity, persecution and reference (A) Delusion of grandiosity (B) Delusion of persecution (C) Delusion of grandiosity and persecution",
@@ -478,6 +538,46 @@
             "completion_tokens": 3461
         },
         "time_elapsed": 76.89290380477905
+    },
+    {
+        "idx": "3b150083-1a5e-49ef-bc36-41a06b677b32",
+        "realidx": "3b150083-1a5e-49ef-bc36-41a06b677b32",
+        "question": "Major aim of phase 1 clinical trials is: Options: (C) Dose (D) Pharmacokinetics (B) Efficacy (A) Safety",
+        "answer_idx": "C",
+        "answer": "Dose",
+        "options": {
+            "A": "Safety",
+            "B": "Efficacy",
+            "C": "Dose",
+            "D": "Pharmacokinetics"
+        },
+        "predicted_answer": "A",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 4556,
+            "completion_tokens": 921
+        },
+        "time_elapsed": 19.68578577041626
+    },
+    {
+        "idx": "3b514c9e-965c-463a-b141-9dcecd91c957",
+        "realidx": "3b514c9e-965c-463a-b141-9dcecd91c957",
+        "question": "Initial calcification of crown represents Which Nolla's stage: Options: (C) Stage 3 (A) Stage 1 (D) Stage 4 (B) Stage 2",
+        "answer_idx": "B",
+        "answer": "Stage 2",
+        "options": {
+            "A": "Stage 1",
+            "B": "Stage 2",
+            "C": "Stage 3",
+            "D": "Stage 4"
+        },
+        "predicted_answer": "C",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 3932,
+            "completion_tokens": 564
+        },
+        "time_elapsed": 15.336453199386597
     },
     {
         "idx": "3bb33f16-ca92-481f-bb39-b5278156c63d",
@@ -718,6 +818,26 @@
             "completion_tokens": 694
         },
         "time_elapsed": 10.662228345870972
+    },
+    {
+        "idx": "5ce754b8-b358-4270-9bd1-8828700a19b1",
+        "realidx": "5ce754b8-b358-4270-9bd1-8828700a19b1",
+        "question": "Which of the following blade angle is appropriate for scaling and root planing Options: (A) A (B) B (D) D (C) C",
+        "answer_idx": "B",
+        "answer": "B",
+        "options": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D"
+        },
+        "predicted_answer": "C",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 4353,
+            "completion_tokens": 654
+        },
+        "time_elapsed": 10.651330471038818
     },
     {
         "idx": "611828ae-4acf-4177-bc88-fd78e72a9a3e",
@@ -1100,6 +1220,26 @@
         "time_elapsed": 11.868433713912964
     },
     {
+        "idx": "81a24a92-4459-4999-9c49-6ee91a6182a3",
+        "realidx": "81a24a92-4459-4999-9c49-6ee91a6182a3",
+        "question": "Concentric teeth bite mark on forearm, what to do next? Options: (C) Complete description of injury as seen (D) Prepare cast using vinyl polysiloxane (B) Keep scale for measuring below the mark and take photo in the plane of bite (A) 2 swab technique for saliva collection",
+        "answer_idx": "C",
+        "answer": "Complete description of injury as seen",
+        "options": {
+            "A": "2 swab technique for saliva collection",
+            "B": "Keep scale for measuring below the mark and take photo in the plane of bite",
+            "C": "Complete description of injury as seen",
+            "D": "Prepare cast using vinyl polysiloxane"
+        },
+        "predicted_answer": "B",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 25893,
+            "completion_tokens": 1885
+        },
+        "time_elapsed": 54.69267725944519
+    },
+    {
         "idx": "845fbff7-6332-49ce-8ecb-d62616e2ae9a",
         "realidx": "845fbff7-6332-49ce-8ecb-d62616e2ae9a",
         "question": "Keyhole-shaped visual field defect is seen in lesion involving which of the following regions? Options: (A) Optic disk (D) Occipital lobe (C) Lateral geniculate body (B) Optic chiasma",
@@ -1400,6 +1540,46 @@
         "time_elapsed": 16.087717533111572
     },
     {
+        "idx": "cb8ad6b2-009b-443e-9237-85b46e3a87a5",
+        "realidx": "cb8ad6b2-009b-443e-9237-85b46e3a87a5",
+        "question": "What is the name of the given instrument, used for harvesting the graft from healthy area in split thickness skin graft? Options: (D) Humby knife (A) Dermatome (B) Silver's knife (C) Catlin amputating knife",
+        "answer_idx": "D",
+        "answer": "Humby knife",
+        "options": {
+            "A": "Dermatome",
+            "B": "Silver's knife",
+            "C": "Catlin amputating knife",
+            "D": "Humby knife"
+        },
+        "predicted_answer": "A",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 3891,
+            "completion_tokens": 631
+        },
+        "time_elapsed": 10.551205396652222
+    },
+    {
+        "idx": "d321d320-c06f-4d18-9aa2-dae718851dfd",
+        "realidx": "d321d320-c06f-4d18-9aa2-dae718851dfd",
+        "question": "For how long should NiTi files be submerged in NaOCl at 122-degree F to prevent damage to file corrosion Options: (A) 20 mins (D) 2 hours (B) 45 mins (C) 60 mins",
+        "answer_idx": "C",
+        "answer": "60 mins",
+        "options": {
+            "A": "20 mins",
+            "B": "45 mins",
+            "C": "60 mins",
+            "D": "2 hours"
+        },
+        "predicted_answer": "A",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 3648,
+            "completion_tokens": 684
+        },
+        "time_elapsed": 11.68328309059143
+    },
+    {
         "idx": "d4e13d7b-8ca9-447e-b93d-e8b86afd017a",
         "realidx": "d4e13d7b-8ca9-447e-b93d-e8b86afd017a",
         "question": "Classify the class of recession: Options: (C) Class 3 (B) Class 2 (A) Class 1 (D) Class 4",
@@ -1458,6 +1638,26 @@
             "completion_tokens": 814
         },
         "time_elapsed": 11.818598508834839
+    },
+    {
+        "idx": "ddb3f2a6-295a-4d4b-8478-5c15049b62a8",
+        "realidx": "ddb3f2a6-295a-4d4b-8478-5c15049b62a8",
+        "question": "Which of the following committees has recommended a 3-year bachelor degree in medical education for rural health service? Options: (B) Central bureau of health investigation (C) Srivastava committee (A) High level expe group of universal health program for india (D) Sundar committee",
+        "answer_idx": "A",
+        "answer": "High level expe group of universal health program for india",
+        "options": {
+            "A": "High level expe group of universal health program for india",
+            "B": "Central bureau of health investigation",
+            "C": "Srivastava committee",
+            "D": "Sundar committee"
+        },
+        "predicted_answer": "C",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 3809,
+            "completion_tokens": 635
+        },
+        "time_elapsed": 10.482283115386963
     },
     {
         "idx": "de4374af-70ba-41e4-b46a-5159e73a690e",
@@ -1678,6 +1878,26 @@
             "completion_tokens": 689
         },
         "time_elapsed": 10.781519174575806
+    },
+    {
+        "idx": "ef09a789-e189-42dc-a0fb-70da2c5ca170",
+        "realidx": "ef09a789-e189-42dc-a0fb-70da2c5ca170",
+        "question": "The best finish line for anterior metal ceramic crown is Options: (C) Shoulder (A) Chamfer with bevel (D) Shoulder with bevel (B) Heavy chamfer",
+        "answer_idx": "D",
+        "answer": "Shoulder with bevel",
+        "options": {
+            "A": "Chamfer with bevel",
+            "B": "Heavy chamfer",
+            "C": "Shoulder",
+            "D": "Shoulder with bevel"
+        },
+        "predicted_answer": "C",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 4009,
+            "completion_tokens": 820
+        },
+        "time_elapsed": 15.098196506500244
     },
     {
         "idx": "f3a56182-648b-4ca9-9e60-6ef497b1b54f",

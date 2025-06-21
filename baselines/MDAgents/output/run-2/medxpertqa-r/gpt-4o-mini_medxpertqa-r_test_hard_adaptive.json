@@ -312,6 +312,32 @@
         "time_elapsed": 83.91194081306458
     },
     {
+        "idx": "Text-111",
+        "realidx": "Text-111",
+        "question": "A 50-year-old male presents with a 2-week history of progressively worsening right-sided chest pain that began after a bicycle fall. The pain intensifies with deep breaths. His past medical history is unremarkable. On physical examination, the following findings are noted:  \n\n- Normal heart and lung examination  \n- Free cephalad rib movement during inspiration, but restricted caudad movement of ribs 4\u20136 during exhalation on the right  \n- Tenderness and tissue texture changes at the costochondral junction of ribs 4\u20136 on the right  \n\nWhich rib type and motion should be the focus of osteopathic manipulative treatment for this patient's somatic dysfunction?\nAnswer Choices: (A) a false rib that primarily moves in a bucket handle motion (B) a floating rib with restricted inhalation motion (C) a floating rib with restricted exhalation motion (D) a false rib with restricted exhalation motion (E) a false rib that primarily moves in a pump handle motion (F) a true rib that primarily moves in a pump handle motion (G) a true rib with restricted caliper motion (H) a true rib that primarily moves in a bucket handle motion (I) a false rib with restricted inhalation motion (J) a true rib with restricted torsional motion Options: (D) a false rib with restricted exhalation motion (C) a floating rib with restricted exhalation motion (H) a true rib that primarily moves in a bucket handle motion (A) a false rib that primarily moves in a bucket handle motion (E) a false rib that primarily moves in a pump handle motion (J) a true rib with restricted torsional motion (I) a false rib with restricted inhalation motion (B) a floating rib with restricted inhalation motion (G) a true rib with restricted caliper motion (F) a true rib that primarily moves in a pump handle motion",
+        "answer_idx": "H",
+        "answer": "a true rib that primarily moves in a bucket handle motion",
+        "options": {
+            "A": "a false rib that primarily moves in a bucket handle motion",
+            "B": "a floating rib with restricted inhalation motion",
+            "C": "a floating rib with restricted exhalation motion",
+            "D": "a false rib with restricted exhalation motion",
+            "E": "a false rib that primarily moves in a pump handle motion",
+            "F": "a true rib that primarily moves in a pump handle motion",
+            "G": "a true rib with restricted caliper motion",
+            "H": "a true rib that primarily moves in a bucket handle motion",
+            "I": "a false rib with restricted inhalation motion",
+            "J": "a true rib with restricted torsional motion"
+        },
+        "predicted_answer": "D",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 68307,
+            "completion_tokens": 2014
+        },
+        "time_elapsed": 51.08104872703552
+    },
+    {
         "idx": "Text-114",
         "realidx": "Text-114",
         "question": "A 19-year-old woman reports a 5-day history of worsening neck pain, stating that it has become too painful to wear her necktie for work. She also describes experiencing anxiety, palpitations, and fatigue over the past 10 days. Her medical history includes a recent 3-day episode of flu-like symptoms that resolved spontaneously about 20 days ago. She does not smoke and occasionally consumes alcohol. Vital signs show a blood pressure of 110/80 mm Hg and a pulse of 118/min. Physical examination reveals warm, sweaty extremities and severe bilateral tenderness with mild swelling of the thyroid gland, without palpable nodules. An ECG demonstrates sinus tachycardia. Laboratory studies indicate low thyroid-stimulating hormone (TSH), elevated T4 and T3 levels, and an erythrocyte sedimentation rate (ESR) of 30 mm/h. What is the most appropriate treatment for this patient\u2019s likely diagnosis?\nAnswer Choices: (A) Methimazole initiation (B) Antibiotics administration (C) Radioactive iodine ablation (D) Increase dietary intake of iodine (E) Levothyroxine administration (F) Beta-blocker therapy alone (G) Reassurance (H) Corticosteroid therapy (I) Thyroidectomy (J) Aspirin Options: (F) Beta-blocker therapy alone (C) Radioactive iodine ablation (E) Levothyroxine administration (G) Reassurance (A) Methimazole initiation (J) Aspirin (H) Corticosteroid therapy (I) Thyroidectomy (B) Antibiotics administration (D) Increase dietary intake of iodine",
@@ -1092,6 +1118,32 @@
         "time_elapsed": 121.65048837661743
     },
     {
+        "idx": "Text-27",
+        "realidx": "Text-27",
+        "question": "Which condition listed below is linked to bone enlargement?\nAnswer Choices: (A) Lytic Paget disease (B) Osteochondroma (C) Osteoid osteoma (D) Fibrous dysplasia (E) Melorheostosis (F) Type II neurofibromatosis (G) Hyperparathyroidism (H) Giant cell tumor (I) Osteopetrosis (J) Aneurysmal bone cyst Options: (A) Lytic Paget disease (J) Aneurysmal bone cyst (G) Hyperparathyroidism (H) Giant cell tumor (I) Osteopetrosis (D) Fibrous dysplasia (F) Type II neurofibromatosis (C) Osteoid osteoma (E) Melorheostosis (B) Osteochondroma",
+        "answer_idx": "C",
+        "answer": "Osteoid osteoma",
+        "options": {
+            "A": "Lytic Paget disease",
+            "B": "Osteochondroma",
+            "C": "Osteoid osteoma",
+            "D": "Fibrous dysplasia",
+            "E": "Melorheostosis",
+            "F": "Type II neurofibromatosis",
+            "G": "Hyperparathyroidism",
+            "H": "Giant cell tumor",
+            "I": "Osteopetrosis",
+            "J": "Aneurysmal bone cyst"
+        },
+        "predicted_answer": "I",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 15470,
+            "completion_tokens": 907
+        },
+        "time_elapsed": 13.172082901000977
+    },
+    {
         "idx": "Text-28",
         "realidx": "Text-28",
         "question": "A 45-year-old man presents with a 2-day history of headache and exertional breathlessness. He also reports two episodes of vomiting and anuria during this time. Over the past 2 years, he has experienced progressive pain and stiffness in his fingers. He denies any history of serious illness, medications, smoking, or alcohol use. On examination, he appears moderately distressed. His temperature is 37.2\u00b0C (98.9\u00b0F), pulse is 88/min, respirations are 24/min, and blood pressure is 170/100 mm Hg. Oxygen saturation on room air is 91%. Physical findings include pallor, 2+ pretibial edema, jugular venous distention, coarse and thickened skin on the arms, chest, and upper back, diffuse hyperpigmentation, hypopigmented patches with perifollicular hypopigmentation, and contractures of the proximal interphalangeal joints. Auscultation of the chest reveals diffuse crackles, with dullness to percussion and decreased breath sounds at the lung bases. Cardiac examination reveals normal S1 and S2 with an S3 gallop at the apex. Laboratory results show a hemoglobin concentration of 8.1 g/dL and a serum creatinine concentration of 5.3 mg/dL. Further evaluation is most likely to reveal which of the following?\nAnswer Choices: (A) Elevated anti-RNA polymerase III antibodies (B) Decreased serum complement concentration (C) Increased anti-CCP antibody titers (D) Increased anticentromere antibody titers (E) Decreased serum haptoglobin concentration (F) Increased serum aldosterone levels (G) Elevated anti-Scl-70 antibodies (H) Elevated anti-PM/Scl antibodies (I) Increased serum erythropoietin levels (J) Increased serum ferritin concentration Options: (B) Decreased serum complement concentration (I) Increased serum erythropoietin levels (C) Increased anti-CCP antibody titers (G) Elevated anti-Scl-70 antibodies (F) Increased serum aldosterone levels (D) Increased anticentromere antibody titers (H) Elevated anti-PM/Scl antibodies (A) Elevated anti-RNA polymerase III antibodies (E) Decreased serum haptoglobin concentration (J) Increased serum ferritin concentration",
@@ -1246,6 +1298,32 @@
             "completion_tokens": 1414
         },
         "time_elapsed": 117.3240487575531
+    },
+    {
+        "idx": "Text-33",
+        "realidx": "Text-33",
+        "question": "A 52-year-old paralegal comes to the clinic reporting chronic low back pain that has gradually worsened over two years. She describes an achy pain rated at 7/10 and spends considerable time at her computer desk. She experiences numbness, tingling, and radiating pain down her right leg during prolonged sitting or standing. Her examination reveals:\n\n- No urinary/bowel incontinence or perineal numbness\n- Right lower extremity strength of 4/5\n- Decreased sensation in right leg\n- Right patellar reflex grade 1/4\n- Positive straight leg raise test on right side\n\nWhich nerve root levels are most likely involved in this presentation?\nAnswer Choices: (A) L1-L2 (B) L5-S1 (C) L2-L3 (D) S2-S3 (E) L4-L5 (F) L4-S1 (G) L3-L4 (H) S1-S2 (I) T12-L1 (J) L5-S2 Options: (J) L5-S2 (B) L5-S1 (H) S1-S2 (I) T12-L1 (E) L4-L5 (C) L2-L3 (F) L4-S1 (D) S2-S3 (G) L3-L4 (A) L1-L2",
+        "answer_idx": "G",
+        "answer": "L3-L4",
+        "options": {
+            "A": "L1-L2",
+            "B": "L5-S1",
+            "C": "L2-L3",
+            "D": "S2-S3",
+            "E": "L4-L5",
+            "F": "L4-S1",
+            "G": "L3-L4",
+            "H": "S1-S2",
+            "I": "T12-L1",
+            "J": "L5-S2"
+        },
+        "predicted_answer": "B",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 493137,
+            "completion_tokens": 6536
+        },
+        "time_elapsed": 131.49219918251038
     },
     {
         "idx": "Text-34",
@@ -1846,6 +1924,32 @@
         "time_elapsed": 94.0802903175354
     },
     {
+        "idx": "Text-65",
+        "realidx": "Text-65",
+        "question": "A 43-year-old woman visits the primary care clinic for her annual checkup. Four days ago, she had a tooth extraction due to an infection and has since been taking amoxicillin-clavulanate. She was also prescribed hydrocodone-acetaminophen 5 mg tablets and has taken two doses per day for the past two days. Her medical history includes diabetes mellitus, mild gastroesophageal reflux disease, and iron deficiency anemia caused by heavy menstrual periods. Her current medications include metformin, ferrous sulfate, and magnesium hydroxide as needed for reflux. She reports feeling well overall but mentions that she has not had a bowel movement in six days, which is unusual for her. Which of the following medications is most likely contributing to her decreased bowel movement frequency?\nAnswer Choices: (A) Ferrous sulfate (B) Phenformin (C) Levofloxacin (D) Cefdinir (E) Metformin (F) Amoxicillin-clavulanate (G) Magnesium hydroxide (H) Magnesium citrate (I) Hydrocodone-acetaminophen (J) Oxycodone Options: (E) Metformin (I) Hydrocodone-acetaminophen (D) Cefdinir (F) Amoxicillin-clavulanate (J) Oxycodone (A) Ferrous sulfate (H) Magnesium citrate (B) Phenformin (G) Magnesium hydroxide (C) Levofloxacin",
+        "answer_idx": "C",
+        "answer": "Levofloxacin",
+        "options": {
+            "A": "Ferrous sulfate",
+            "B": "Phenformin",
+            "C": "Levofloxacin",
+            "D": "Cefdinir",
+            "E": "Metformin",
+            "F": "Amoxicillin-clavulanate",
+            "G": "Magnesium hydroxide",
+            "H": "Magnesium citrate",
+            "I": "Hydrocodone-acetaminophen",
+            "J": "Oxycodone"
+        },
+        "predicted_answer": "I",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 67113,
+            "completion_tokens": 1768
+        },
+        "time_elapsed": 48.77655243873596
+    },
+    {
         "idx": "Text-66",
         "realidx": "Text-66",
         "question": "A 15-year-old boy comes to the clinic with a 3-year history of chronic back pain that has not been previously evaluated. His review of systems is notable for occasional dyspnea. His vital signs show:\n\n| Temperature | 37\u00baC (98.6\u00baF) |\n| --- | --- |\n| Blood pressure | 110/70 mm Hg |\n| Heart rate | 76/min |\n| Respiratory rate | 20/min |\n| Oxygen saturation | 99% on room air |\n\nPhysical examination reveals an alert patient with asymmetric hip movement during ambulation. Lung auscultation demonstrates clear but shallow breath sounds. Standing examination shows left shoulder elevation compared to the right, with the left scapula positioned more posteriorly. The patient is referred for orthopedic surgical consultation. What is the most likely Cobb angle measurement in this patient?\nAnswer Choices: (A) 50\u00ba (B) 32\u00ba (C) 45\u00ba (D) 29\u00ba (E) 25\u00ba (F) 20\u00ba (G) 40\u00ba (H) 14\u00ba (I) 35\u00ba (J) 58\u00ba Options: (F) 20\u00ba (J) 58\u00ba (I) 35\u00ba (H) 14\u00ba (G) 40\u00ba (C) 45\u00ba (B) 32\u00ba (E) 25\u00ba (D) 29\u00ba (A) 50\u00ba",
@@ -1922,6 +2026,32 @@
             "completion_tokens": 714
         },
         "time_elapsed": 14.431193590164185
+    },
+    {
+        "idx": "Text-69",
+        "realidx": "Text-69",
+        "question": "A 45-year-old male visits the clinic for a routine follow-up and reports no current health concerns. His medical history includes type II diabetes mellitus and hypertension, and he is taking metformin and lisinopril. His father had a myocardial infarction, and the patient smokes one pack of cigarettes daily but denies alcohol or drug use. Vital signs are as follows: temperature 37.0\u00b0C (98.6\u00b0F), pulse 90/min, respirations 17/min, and blood pressure 125/82 mmHg. Physical examination reveals no abnormalities. Laboratory results are provided below. What is the most appropriate next step in this patient\u2019s management?  \n\n| **Laboratory Value** | **Results** |\n| --- | --- |\n| Low-density lipoproteins (LDL) | 190 mg/dL |\n| High-density lipoprotein (HDL) | 35 mg/dL |\n| Triglyceride (TG) | 100 mg/dL |\n| Hemoglobin A1c | 6.4% |\n| Serum creatinine | 1.2 mg/dL |\nAnswer Choices: (A) Counsel the patient on smoking cessation without initiating pharmacotherapy (B) Reduce lisinopril dose to minimize cardiovascular risk factors (C) Refer the patient for coronary artery calcium scoring (D) Schedule patient for a follow-up visit in 12-months (E) Initiate fenofibrate therapy (F) Add ezetimibe to the patient\u2019s regimen (G) Prescribe vitamin E supplements (H) Perform liver function testing (I) Initiate atorvastatin therapy (J) Replace metformin with glimepiride Options: (I) Initiate atorvastatin therapy (A) Counsel the patient on smoking cessation without initiating pharmacotherapy (H) Perform liver function testing (G) Prescribe vitamin E supplements (E) Initiate fenofibrate therapy (D) Schedule patient for a follow-up visit in 12-months (C) Refer the patient for coronary artery calcium scoring (J) Replace metformin with glimepiride (B) Reduce lisinopril dose to minimize cardiovascular risk factors (F) Add ezetimibe to the patient\u2019s regimen",
+        "answer_idx": "H",
+        "answer": "Perform liver function testing",
+        "options": {
+            "A": "Counsel the patient on smoking cessation without initiating pharmacotherapy",
+            "B": "Reduce lisinopril dose to minimize cardiovascular risk factors",
+            "C": "Refer the patient for coronary artery calcium scoring",
+            "D": "Schedule patient for a follow-up visit in 12-months",
+            "E": "Initiate fenofibrate therapy",
+            "F": "Add ezetimibe to the patient\u2019s regimen",
+            "G": "Prescribe vitamin E supplements",
+            "H": "Perform liver function testing",
+            "I": "Initiate atorvastatin therapy",
+            "J": "Replace metformin with glimepiride"
+        },
+        "predicted_answer": "I",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 65143,
+            "completion_tokens": 2004
+        },
+        "time_elapsed": 46.89759564399719
     },
     {
         "idx": "Text-7",
@@ -2390,6 +2520,32 @@
             "completion_tokens": 1357
         },
         "time_elapsed": 123.66147518157959
+    },
+    {
+        "idx": "Text-93",
+        "realidx": "Text-93",
+        "question": "A 25-year-old female is brought to the emergency department in a somnolent state after being discovered by family members next to her computer approximately 3 hours ago, with an empty pill bottle nearby. The family is unable to identify the specific medication but did not bring the bottle. Her past medical history includes anxiety, obesity, hypertension, and polycystic ovarian syndrome. She is not currently taking any medications and has been non-compliant with prescribed exercises. Her vital signs show: temperature 99.5\u00b0F (37.5\u00b0C), pulse 82/min, blood pressure 125/85 mmHg, respiratory rate 11/min, and oxygen saturation 97% on room air. Physical examination reveals no abnormalities. Upon becoming communicative, the patient admits to taking \"a few\" acetaminophen pills, though her parents believe the bottle was full. What is the most appropriate immediate step in management?\nAnswer Choices: (A) Liver function tests only (B) Blood acetaminophen levels (C) Empiric flumazenil administration (D) N-acetylcysteine (E) Lactated ringer bolus (F) Charcoal (G) Psychiatric consultation (H) Comprehensive toxicology screen (I) Gastric lavage and observation (J) Serial neurological examinations Options: (D) N-acetylcysteine (G) Psychiatric consultation (H) Comprehensive toxicology screen (A) Liver function tests only (C) Empiric flumazenil administration (J) Serial neurological examinations (E) Lactated ringer bolus (I) Gastric lavage and observation (F) Charcoal (B) Blood acetaminophen levels",
+        "answer_idx": "D",
+        "answer": "N-acetylcysteine",
+        "options": {
+            "A": "Liver function tests only",
+            "B": "Blood acetaminophen levels",
+            "C": "Empiric flumazenil administration",
+            "D": "N-acetylcysteine",
+            "E": "Lactated ringer bolus",
+            "F": "Charcoal",
+            "G": "Psychiatric consultation",
+            "H": "Comprehensive toxicology screen",
+            "I": "Gastric lavage and observation",
+            "J": "Serial neurological examinations"
+        },
+        "predicted_answer": "D",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 14995,
+            "completion_tokens": 885
+        },
+        "time_elapsed": 12.028111696243286
     },
     {
         "idx": "Text-96",

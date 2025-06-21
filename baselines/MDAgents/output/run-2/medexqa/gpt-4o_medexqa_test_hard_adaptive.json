@@ -180,6 +180,26 @@
         "time_elapsed": 10.401859998703003
     },
     {
+        "idx": "130_biomedical_engineer",
+        "realidx": "130_biomedical_engineer",
+        "question": "What are the conditions that must be met for biomaterials to satisfy biocompatibility? Options: (A) The biomaterial should not cause inflammation or allergies in the surrounding tissues (D) The biomaterial should not inhibit biological functions (C) The biomaterial should have sufficient mechanical strength to perform its function (B) The biomaterial should not exhibit toxicity within the body",
+        "answer_idx": "C",
+        "answer": "The biomaterial should have sufficient mechanical strength to perform its function",
+        "options": {
+            "A": "The biomaterial should not cause inflammation or allergies in the surrounding tissues",
+            "B": "The biomaterial should not exhibit toxicity within the body",
+            "C": "The biomaterial should have sufficient mechanical strength to perform its function",
+            "D": "The biomaterial should not inhibit biological functions"
+        },
+        "predicted_answer": "A",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 405282,
+            "completion_tokens": 7930
+        },
+        "time_elapsed": 139.9444785118103
+    },
+    {
         "idx": "131_clinical_laboratory_scientist",
         "realidx": "131_clinical_laboratory_scientist",
         "question": "Which of the following statements about IRMA is correct? Options: (B) The radioactive isotope is labeled on the antigen. (D) There is no need to separate the bound and free forms. (C) Uses 99mTc. (A) It is a non-competitive method.",
@@ -358,6 +378,26 @@
             "completion_tokens": 638
         },
         "time_elapsed": 10.209100246429443
+    },
+    {
+        "idx": "177_occupational_therapist",
+        "realidx": "177_occupational_therapist",
+        "question": "What is the remedial approach? Options: (C) Changing the texture of food (B) Lowering the jaw (A) Modifying the size of food bolus (D) Electrical stimulation therapy",
+        "answer_idx": "D",
+        "answer": "Electrical stimulation therapy",
+        "options": {
+            "A": "Modifying the size of food bolus",
+            "B": "Lowering the jaw",
+            "C": "Changing the texture of food",
+            "D": "Electrical stimulation therapy"
+        },
+        "predicted_answer": "C",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 3852,
+            "completion_tokens": 783
+        },
+        "time_elapsed": 14.584283113479614
     },
     {
         "idx": "17_biomedical_engineer",
@@ -680,6 +720,46 @@
         "time_elapsed": 11.300273180007935
     },
     {
+        "idx": "252_clinical_laboratory_scientist",
+        "realidx": "252_clinical_laboratory_scientist",
+        "question": "In hematology, when is a 'shift to the left' observed? Options: (C) In response to severe hemorrhage (A) During an acute bacterial infection (D) During the recovery phase of anemia (B) During chronic lymphocytic leukemia",
+        "answer_idx": "C",
+        "answer": "In response to severe hemorrhage",
+        "options": {
+            "A": "During an acute bacterial infection",
+            "B": "During chronic lymphocytic leukemia",
+            "C": "In response to severe hemorrhage",
+            "D": "During the recovery phase of anemia"
+        },
+        "predicted_answer": "A",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 3896,
+            "completion_tokens": 739
+        },
+        "time_elapsed": 10.682443380355835
+    },
+    {
+        "idx": "25_speech_pathologist",
+        "realidx": "25_speech_pathologist",
+        "question": "What is the collaborative teaching model where one expert has primary responsibility for the overall instructional planning and another expert provides individual support by rotating through the classroom? Options: (D) Parallel Teaching (C) Team Teaching (A) Lead-Teach, Support-Teach (B) Station Teaching",
+        "answer_idx": "D",
+        "answer": "Parallel Teaching",
+        "options": {
+            "A": "Lead-Teach, Support-Teach",
+            "B": "Station Teaching",
+            "C": "Team Teaching",
+            "D": "Parallel Teaching"
+        },
+        "predicted_answer": "A",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 3983,
+            "completion_tokens": 636
+        },
+        "time_elapsed": 9.681178092956543
+    },
+    {
         "idx": "266_clinical_laboratory_scientist",
         "realidx": "266_clinical_laboratory_scientist",
         "question": "What is the minimum agglutinin titer of the anti-D reagent used in Rh blood typing? Options: (D) 32-fold (C) 256-fold (A) 64-fold (B) 16-fold",
@@ -698,6 +778,26 @@
             "completion_tokens": 600
         },
         "time_elapsed": 10.967833280563354
+    },
+    {
+        "idx": "269_clinical_laboratory_scientist",
+        "realidx": "269_clinical_laboratory_scientist",
+        "question": "What is the most appropriate temperature for body temperature regulation, which is divided into subjective, productive, and physiological temperature? Options: (C) Effective temperature (D) Perceived temperature (B) Sensory temperature (A) Operative temperature",
+        "answer_idx": "A",
+        "answer": "Operative temperature",
+        "options": {
+            "A": "Operative temperature",
+            "B": "Sensory temperature",
+            "C": "Effective temperature",
+            "D": "Perceived temperature"
+        },
+        "predicted_answer": "A",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 23198,
+            "completion_tokens": 1876
+        },
+        "time_elapsed": 41.48569178581238
     },
     {
         "idx": "26_speech_pathologist",
@@ -858,6 +958,26 @@
             "completion_tokens": 751
         },
         "time_elapsed": 11.229416847229004
+    },
+    {
+        "idx": "31_clinical_psychologist",
+        "realidx": "31_clinical_psychologist",
+        "question": "What is a possible interpretation when the shape of the three validity scales (L, F, K) of the MMPI shows a negative (-) slope? Options: (D) Impaired defensive ability (C) Psychologically closed stance (A) Sophisticated defense (B) Naive but open attitude",
+        "answer_idx": "B",
+        "answer": "Naive but open attitude",
+        "options": {
+            "A": "Sophisticated defense",
+            "B": "Naive but open attitude",
+            "C": "Psychologically closed stance",
+            "D": "Impaired defensive ability"
+        },
+        "predicted_answer": "C",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 23767,
+            "completion_tokens": 1893
+        },
+        "time_elapsed": 47.37034893035889
     },
     {
         "idx": "322_clinical_laboratory_scientist",
@@ -1260,6 +1380,26 @@
         "time_elapsed": 13.69392991065979
     },
     {
+        "idx": "49_speech_pathologist",
+        "realidx": "49_speech_pathologist",
+        "question": "What is the correct order of difficulty levels in auditory training for children with hearing impairments, from easier listening situations to more difficult ones? Options: (D) Soft sounds \u2192 Loud sounds (B) Far from hearing aid \u2192 Close to hearing aid (A) Tasks with visual cues \u2192 Tasks without visual cues (C) Background noise present \u2192 No background noise",
+        "answer_idx": "D",
+        "answer": "Soft sounds \u2192 Loud sounds",
+        "options": {
+            "A": "Tasks with visual cues \u2192 Tasks without visual cues",
+            "B": "Far from hearing aid \u2192 Close to hearing aid",
+            "C": "Background noise present \u2192 No background noise",
+            "D": "Soft sounds \u2192 Loud sounds"
+        },
+        "predicted_answer": "A",
+        "difficulty": "basic",
+        "token_usage": {
+            "prompt_tokens": 4153,
+            "completion_tokens": 723
+        },
+        "time_elapsed": 11.829549312591553
+    },
+    {
         "idx": "4_speech_pathologist",
         "realidx": "4_speech_pathologist",
         "question": "Which of the following is a correct description of the perceptual evaluation method for voice? Options: (D) The higher the CAPE-V score, the closer to a normal voice. (A) CAPE-V uses a 0-100 mm equal interval scale. (C) The GRBAS scale is a 3-point Likert scale. (B) CAPE-V can assess voice tremor.",
@@ -1498,6 +1638,26 @@
             "completion_tokens": 640
         },
         "time_elapsed": 9.750637531280518
+    },
+    {
+        "idx": "60_speech_pathologist",
+        "realidx": "60_speech_pathologist",
+        "question": "Which of the following is the correct interpretation of the results of an electroglottographic waveform test? Options: (B) In Fry phonation, the glottal closure index is larger than the glottal opening index. (C) In falsetto, the glottal closure index is smaller than the glottal opening index. (A) In vocal fold paralysis, the glottal closure index is smaller than the glottal opening index. (D) In adductor spasmodic dysphonia, the glottal closure index is larger than the glottal opening index.",
+        "answer_idx": "B",
+        "answer": "In Fry phonation, the glottal closure index is larger than the glottal opening index.",
+        "options": {
+            "A": "In vocal fold paralysis, the glottal closure index is smaller than the glottal opening index.",
+            "B": "In Fry phonation, the glottal closure index is larger than the glottal opening index.",
+            "C": "In falsetto, the glottal closure index is smaller than the glottal opening index.",
+            "D": "In adductor spasmodic dysphonia, the glottal closure index is larger than the glottal opening index."
+        },
+        "predicted_answer": "D",
+        "difficulty": "intermediate",
+        "token_usage": {
+            "prompt_tokens": 395266,
+            "completion_tokens": 9584
+        },
+        "time_elapsed": 156.48412990570068
     },
     {
         "idx": "61_biomedical_engineer",
